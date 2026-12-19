@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://chiarea.com/sitemap.xml

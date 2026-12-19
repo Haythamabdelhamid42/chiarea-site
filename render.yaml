@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: chiarea-site
+    runtime: static
+    staticPublishPath: .
+    routes:
+      - type: rewrite
+        source: /en
+        destination: /en/index.html
+    headers:
+      - path: /assets/fonts/*
+        name: Cache-Control
+        value: public, max-age=31536000, immutable
