@@ -100,42 +100,145 @@ C['en']['home'] = dict(
 )
 
 C['it']['nutri'] = dict(
- title='KAYAN Nutri — Il gestionale per studi di nutrizione e cliniche | Chiarea',
- desc='Agenda, cartella paziente, piani alimentari, documenti, fatture sanitarie e Sistema TS, WhatsApp dello studio e app per il paziente con il tuo marchio.',
- eyebrow='KAYAN Nutri', h1='Lo studio, il paziente e la clinica. In un posto solo.',
- lead='Il gestionale per nutrizionisti, dietologi e cliniche: agenda, cartella, piani, fatture e un’app per il paziente con il marchio dello studio. Ogni mattina la giornata e il pannello «Da gestire» ti dicono da dove cominciare.',
- b1='Richiedi una demo', b2='Scrivici su WhatsApp', hero_img='nutri-oggi.jpg', hero_alt='La giornata dello studio e il pannello «Da gestire»',
- chips=['Nutrizionisti e dietologi','Studi con più sedi','Cliniche e poliambulatori','Segreterie'],
- feats=[
-  ('Un’agenda per ogni sede e ogni specialista.','Giorno, settimana, mese. Tutte le sedi o una sola. Nuova visita in tre campi, con il paziente cercato per nome, email o codice.','nutri-agenda.jpg','L’agenda del giorno con tre specialisti'),
-  ('Tutto il paziente in una scheda.','Aderenza degli ultimi 7 giorni, peso, acqua, prossima visita. Piano in corso, diario, misure, documenti, prescrizioni, fatture: un tab ciascuno, niente di nascosto.','nutri-paziente.jpg','La scheda di un paziente'),
-  ('Il piano alimentare, giorno per giorno.','Programmi a cicli di 7 giorni, pasti con alimenti e calorie, oltre 7.000 alimenti in banca dati. Il paziente lo spunta dall’app e tu vedi cosa ha fatto davvero.','nutri-piano.jpg','Il piano settimanale con i pasti del giorno 1'),
-  ('Fatture sanitarie e Sistema TS, nello stesso posto.','Fattura in PDF esente IVA, numerazione per professionista, pagamenti, bozze. Le fatture da inviare al Sistema TS sono già segnate.','nutri-fatture.jpg','L’elenco delle fatture sanitarie'),
-  ('Il WhatsApp dello studio, dentro il gestionale.','Un numero per tutto lo studio. Il paziente viene riconosciuto dal numero, i colleghi si passano la conversazione con una nota interna, gli esami finiscono nei documenti.','nutri-whatsapp.jpg','La conversazione WhatsApp con la scheda del paziente accanto'),
+ title='KAYAN Nutri — Il gestionale per studi di nutrizione e cliniche, con l’app per il paziente | Chiarea',
+ desc='Agenda multi-sede, scheda paziente, piani alimentari, fatture sanitarie e Sistema TS, WhatsApp dello studio, portale clinica e un’app per il paziente con il marchio dello studio.',
+ eyebrow='KAYAN Nutri · per studi di nutrizione e cliniche',
+ h1='Tra una visita<br>e l’altra,<br>lo studio c’è.',
+ lead='Il gestionale per lo studio e un’app con il suo marchio per il paziente. Quello che lo studio scrive arriva nell’app; quello che il paziente fa arriva nella scheda.',
+ b1='Segua il giro di una visita', b2='Lo provi qui',
+ facts=[('Per lo studio','Gestionale dal browser'),('Per il paziente','App con il marchio dello studio'),('Per la clinica','Un portale dedicato')],
+ badge_dash='Il gestionale dello studio', badge_link_h='Collegati', badge_link_p='Il paziente spunta il pranzo: lo studio lo ritrova nel diario della scheda.',
+ badge_video='L’app in 15 secondi', video_alt='L’app del paziente: Oggi, Nutrizione, Acqua e peso, Conferma, Visite',
+ hero_dash_alt='Gestionale KAYAN Nutri: la giornata e il pannello «Da gestire»',
+ c_eye='01 · Il giro di una visita', c_h='Un dato solo, due schermi.',
+ c_p='Segua Stefano, paziente dello studio, dal piano alla visita di controllo. Cinque passaggi: quello che fa uno, l’altro lo vede subito.',
+ c_hint='Scorra: il giro avanza.', legend=('Lo studio','Il paziente'), actors={'studio':'Lo studio','paziente':'Il paziente'},
+ g_studio='Lo studio vede', g_paz='Stefano vede', g_app='L’app del paziente', g_dash='Il gestionale dello studio', g_section='Sezione',
+ g_of='di', g_restart='Ricomincia', g_prev='Passaggio precedente', to_app='studio → app', to_studio='app → studio',
+ steps=[
+  ('studio','Lunedì','Il piano','Il piano parte dallo studio.','La dottoressa prepara la settimana di Stefano: 7 giorni, 5 pasti, le calorie di ogni alimento. Poi glielo scrive.','Il piano settimanale, giorno per giorno, con le calorie di ogni pasto.','Il messaggio: «Ho caricato il nuovo piano da 1.800 kcal».','Piani alimentari','app-chat','dash-piano','app','L’app del paziente: chat con la nutrizionista','Il gestionale: piano alimentare settimanale'),
+  ('paziente','Ogni giorno','I pasti','A casa lo segue, pasto per pasto.','Stefano spunta quello che mangia. A pranzo ha segnato 3 alimenti su 4, con il promemoria delle 13:00.','Il diario degli ultimi 7 giorni, nella scheda di Stefano.','I pasti del giorno, con grammi, calorie e promemoria.','Scheda paziente','app-pranzo','dash-paziente','studio','L’app del paziente: pranzo spuntato, 3 di 4','Il gestionale: la scheda di Stefano'),
+  ('paziente','Giovedì','La richiesta','La visita si chiede dall’app.','Sceglie sede, specialista e orario: sabato 21 novembre alle 10:30. La richiesta arriva allo studio.','La richiesta: accetta, propone un altro orario o rifiuta, con un clic.','Gli orari liberi di ogni specialista, sede per sede.','Richieste dai pazienti','app-prenota','dash-richieste','studio','L’app del paziente: prenota una visita','Il gestionale: richieste dai pazienti'),
+  ('paziente','La sera prima','La conferma','«Ci sarai?» arriva da sola.','La sera prima, ogni visita del giorno dopo riceve la richiesta di conferma. Nessuna telefonata.','In agenda, la spunta di chi ha confermato e a chi chiedere ancora.','«Sì, ci sarò» oppure «Non posso venire».','Agenda · Conferme','app-conferma','dash-conferme','studio','L’app del paziente: ci sarai domani alle 11:00?','Il gestionale: agenda con le conferme di domani'),
+  ('studio','Alla visita','La visita','Alla visita, lo studio sa già tutto.','Aderenza, peso, acqua e visite chieste: la scheda si è aggiornata con quello che Stefano ha fatto nell’app.','Aderenza al 69%, −6,2 kg dall’inizio, l’acqua registrata dall’app.','Il suo peso dal primo giorno e quanto manca all’obiettivo.','Scheda · Panoramica','app-peso','dash-panoramica','studio','L’app del paziente: peso e misure','Il gestionale: panoramica della scheda di Stefano'),
  ],
- app_eye='L’app per il paziente', app_h='Lo studio in tasca, con il tuo marchio.',
- app_p='Il paziente vede il tuo nome e i tuoi colori. Ogni giorno: il prossimo pasto, l’acqua, il peso, il messaggio della nutrizionista. Il giorno prima della visita l’app chiede «Ci sarai?» e tu hai la conferma in agenda.',
- app_shots=[('nutri-app-oggi.jpg','Oggi: saluto, messaggio e colazione'),('nutri-app-conferma.jpg','La richiesta di conferma della visita'),('nutri-app-salute.jpg','Acqua, peso e prossima visita')],
- more_h='E poi', more=[('Portale clinica','Ogni clinica ha la sua dashboard: richieste di ricovero, segreteria, hotellerie, documenti.'),('Lista d’attesa','Quando si libera un posto, il sistema ti dice a chi va bene.'),('Documenti e modelli','Referti, consensi, lettere: da modello, firmati, archiviati nella scheda.'),('Assistenza 7/7','Quando serve, rispondiamo. Anche la sera, anche la domenica.')],
+ p_eye='02 · Provalo qui', p_h='Apra lo studio, senza installare nulla.',
+ p_p='Scelga una sezione: la schermata cambia come nel gestionale e nell’app veri. Dati di prova, studio demo «Aurora».',
+ p_app='L’app del paziente', p_dash='Il gestionale dello studio',
+ app_tabs=[
+  ('Oggi','app-oggi','La giornata del paziente','Il messaggio della nutrizionista e il prossimo pasto, già pesato.'),
+  ('Nutrizione','app-pranzo','Il piano, pasto per pasto','Alimenti con grammi e calorie, il promemoria all’ora del pasto, «Segna tutto».'),
+  ('Peso','app-peso','Peso e misure','Il grafico dal primo giorno, l’obiettivo e quanto manca.'),
+  ('Visite','app-visite','Le visite','La prossima visita, quelle in programma e «Prenota una nuova visita».'),
+  ('Chat','app-chat','Chat con lo studio','I messaggi con chi lo segue, con la conferma di lettura.'),
+  ('Prescrizioni','app-prescrizioni','Prescrizioni','Gli integratori di oggi con «Segna preso», e gli esami richiesti.'),
+ ],
+ dash_tabs=[
+  ('Oggi','dash-oggi','La giornata e «Da gestire»','Le visite di oggi con i tempi liberi, e le cose da fare: subito, oggi, quando puoi.'),
+  ('Agenda','dash-agenda','Agenda dello studio','Una colonna per specialista, il filtro per sede, la nuova visita a lato.'),
+  ('Scheda paziente','dash-paziente','Scheda paziente','Aderenza, peso, acqua, prossima visita e il diario degli ultimi 7 giorni.'),
+  ('Fatture e TS','dash-fatture','Fatture sanitarie e Sistema TS','PDF esente IVA, bozze, pagamenti e le fatture da inviare al Sistema TS.'),
+  ('WhatsApp','dash-whatsapp','Il WhatsApp dello studio','Il paziente riconosciuto dal numero, le note interne con @, gli esami salvati nei documenti.'),
+  ('Clinica','dash-clinica','Portale clinica','Richieste, documenti condivisi e date proposte dalla clinica.'),
+ ],
+ m_eye='03 · Cosa c’è dentro', m_h='Lo studio, il paziente e la clinica.<br>In un posto solo.',
+ m_p='Il gestionale per chi lavora nello studio, l’app per il paziente, il portale per la clinica: lo stesso paziente, gli stessi dati.',
+ cols=[
+  ('Il gestionale dello studio','dal browser','dark',[
+   ('sun','Oggi e «Da gestire»','Le visite del giorno e le cose da fare, ognuna con il suo pulsante.'),
+   ('calendar','Agenda multi-sede','Una colonna per specialista, una sede o tutte.'),
+   ('user','Scheda paziente','Aderenza, peso, diario, documenti e fatture in un posto.'),
+   ('leaf','Piani alimentari','Cicli di 7 giorni, pasti con grammi e calorie.'),
+   ('receipt','Fatture e Sistema TS','Fatture sanitarie esenti IVA, pronte per il Sistema TS.'),
+   ('chat','WhatsApp dello studio','Un numero per tutto lo studio, dentro il gestionale.'),
+   ('pill','Prescrizioni','Integratori ed esami, in A4 con l’intestazione dello studio.'),
+   ('list','Lista d’attesa','Si libera un posto? Il sistema propone a chi va bene.')]),
+  ('L’app del paziente','con il marchio dello studio','tint',[
+   ('sun','Oggi','Il messaggio della nutrizionista e il prossimo pasto.'),
+   ('check','Piano e diario','Spunta i pasti; lo studio vede l’aderenza.'),
+   ('drop','Acqua e peso','Un bicchiere alla volta, il peso dal primo giorno.'),
+   ('calendar','Visite e conferme','Chiede una visita e risponde a «Ci sarai?».'),
+   ('chat','Chat e notifiche','Lo studio a un messaggio di distanza.'),
+   ('pill','Prescrizioni e documenti','«Segna preso» ogni giorno, esami e referti in un posto.')]),
+  ('Il portale della clinica','per le cliniche partner','line',[
+   ('swap','Richieste nei due sensi','Certificati, ricoveri e documenti, ognuno con il suo stato.'),
+   ('doc','Documenti condivisi','Solo con il consenso del paziente, revocabile.'),
+   ('phone','Segreteria','L’agenda della sua sede, in sola lettura, esportabile in PDF.'),
+   ('bed','Hotellerie','Camere e sale prenotate dallo studio, confermate dalla clinica.')]),
+ ],
+ team_k='E dietro, il team', team_h='Assistenza 7 giorni su 7.', team_p='Quando serve, rispondiamo. Anche la sera, anche la domenica.',
+ d_eye='Demo di 30 minuti · Assistenza 7 giorni su 7', d_h='Lo vediamo con l’agenda del suo studio?', d_p='Le sue sedi, i suoi specialisti, i suoi orari. Senza impegno.', d_b='Prenota la demo',
 )
+
 C['en']['nutri'] = dict(
- title='KAYAN Nutri — Practice management for nutrition studios and clinics | Chiarea',
- desc='Agenda, patient records, meal plans, documents, healthcare invoicing and Sistema TS, the studio’s WhatsApp and a patient app under your brand.',
- eyebrow='KAYAN Nutri', h1='The studio, the patient and the clinic. In one place.',
- lead='Practice management for nutritionists, dietitians and clinics: agenda, records, plans, invoices and a patient app under the studio’s own brand. Every morning the day view and the “To handle” panel tell you where to start.',
- b1='Request a demo', b2='Write to us on WhatsApp', hero_img='nutri-oggi.jpg', hero_alt='The studio’s day and the “To handle” panel',
- chips=['Nutritionists and dietitians','Multi-site practices','Clinics and polyclinics','Front desks'],
- feats=[
-  ('One agenda per site and per specialist.','Day, week, month. All sites or one. New visit in three fields, with the patient found by name, email or code.','nutri-agenda.jpg','The day’s agenda with three specialists'),
-  ('The whole patient in one record.','Last 7 days’ adherence, weight, water, next visit. Current plan, diary, measurements, documents, prescriptions, invoices: one tab each, nothing hidden.','nutri-paziente.jpg','A patient record'),
-  ('The meal plan, day by day.','7-day cycle programs, meals with foods and calories, over 7,000 foods in the database. The patient ticks it off in the app and you see what they really did.','nutri-piano.jpg','The weekly plan with day 1 meals'),
-  ('Healthcare invoices and Sistema TS, in the same place.','VAT-exempt PDF invoices, numbering per professional, payments, drafts. Invoices to send to Sistema TS are already flagged.','nutri-fatture.jpg','The list of healthcare invoices'),
-  ('The studio’s WhatsApp, inside the system.','One number for the whole studio. The patient is recognised by number, colleagues hand over a conversation with an internal note, test results land in the documents.','nutri-whatsapp.jpg','The WhatsApp conversation with the patient record beside it'),
+ title='KAYAN Nutri — Practice management for nutrition studios and clinics, with a patient app | Chiarea',
+ desc='Multi-site agenda, patient records, meal plans, healthcare invoicing and Sistema TS, the studio’s WhatsApp, a clinic portal and a patient app under the studio’s own brand.',
+ eyebrow='KAYAN Nutri · for nutrition studios and clinics',
+ h1='Between one visit<br>and the next,<br>the studio is there.',
+ lead='Practice management for the studio and an app under its brand for the patient. What the studio writes reaches the app; what the patient does reaches the record.',
+ b1='Follow one visit, start to finish', b2='Try it here',
+ facts=[('For the studio','Management in the browser'),('For the patient','App under the studio’s brand'),('For the clinic','A dedicated portal')],
+ badge_dash='The studio’s management system', badge_link_h='Connected', badge_link_p='The patient ticks off lunch: the studio finds it in the record’s diary.',
+ badge_video='The app in 15 seconds', video_alt='The patient app: Today, Nutrition, Water and weight, Confirmation, Visits',
+ hero_dash_alt='KAYAN Nutri: the day and the “To handle” panel',
+ c_eye='01 · One visit, start to finish', c_h='One piece of data, two screens.',
+ c_p='Follow Stefano, a patient of the studio, from the meal plan to his check-up. Five steps: what one side does, the other sees straight away.',
+ c_hint='Scroll: the cycle moves on.', legend=('The studio','The patient'), actors={'studio':'The studio','paziente':'The patient'},
+ g_studio='The studio sees', g_paz='Stefano sees', g_app='The patient app', g_dash='The studio’s system', g_section='Section',
+ g_of='of', g_restart='Start again', g_prev='Previous step', to_app='studio → app', to_studio='app → studio',
+ steps=[
+  ('studio','Monday','The plan','The plan starts at the studio.','The doctor prepares Stefano’s week: 7 days, 5 meals, the calories of every food. Then she tells him.','The weekly plan, day by day, with the calories of each meal.','The message: “I’ve uploaded your new 1,800 kcal plan”.','Meal plans','app-chat','dash-piano','app','The patient app: chat with the nutritionist','The system: weekly meal plan'),
+  ('paziente','Every day','The meals','At home he follows it, meal by meal.','Stefano ticks off what he eats. At lunch he has marked 3 foods out of 4, with the 1 pm reminder.','The last 7 days of the diary, in Stefano’s record.','The day’s meals, with grams, calories and reminders.','Patient record','app-pranzo','dash-paziente','studio','The patient app: lunch ticked off, 3 of 4','The system: Stefano’s record'),
+  ('paziente','Thursday','The request','Visits are requested from the app.','He picks site, specialist and time: Saturday 21 November at 10:30. The request reaches the studio.','The request: accept, suggest another time or decline, in one click.','Each specialist’s free slots, site by site.','Patient requests','app-prenota','dash-richieste','studio','The patient app: book a visit','The system: patient requests'),
+  ('paziente','The evening before','The confirmation','“Will you be there?” goes out by itself.','The evening before, every visit for the next day gets a confirmation request. No phone calls.','In the agenda, a tick for who has confirmed and who still needs asking.','“Yes, I’ll be there” or “I can’t come”.','Agenda · Confirmations','app-conferma','dash-conferme','studio','The patient app: will you be there tomorrow at 11:00?','The system: agenda with tomorrow’s confirmations'),
+  ('studio','At the visit','The visit','At the visit, the studio already knows.','Adherence, weight, water and requested visits: the record has updated itself with what Stefano did in the app.','69% adherence, −6.2 kg since the start, water logged from the app.','His weight since day one and how far he is from the goal.','Record · Overview','app-peso','dash-panoramica','studio','The patient app: weight and measurements','The system: overview of Stefano’s record'),
  ],
- app_eye='The patient app', app_h='The studio in their pocket, under your brand.',
- app_p='The patient sees your name and your colours. Every day: the next meal, water, weight, the nutritionist’s message. The day before a visit the app asks “Will you be there?” and you get the confirmation in the agenda.',
- app_shots=[('nutri-app-oggi.jpg','Today: greeting, message and breakfast'),('nutri-app-conferma.jpg','The visit confirmation request'),('nutri-app-salute.jpg','Water, weight and next visit')],
- more_h='And then', more=[('Clinic portal','Each clinic has its own dashboard: admission requests, front desk, hospitality, documents.'),('Waiting list','When a slot frees up, the system tells you who it suits.'),('Documents and templates','Reports, consents, letters: from a template, signed, filed in the record.'),('Support 7/7','When it matters, we answer. Evenings and Sundays too.')],
+ p_eye='02 · Try it here', p_h='Open the studio, nothing to install.',
+ p_p='Pick a section: the screen changes as in the real system and app. Sample data, demo studio “Aurora”. Screens are in Italian.',
+ p_app='The patient app', p_dash='The studio’s system',
+ app_tabs=[
+  ('Today','app-oggi','The patient’s day','The nutritionist’s message and the next meal, already weighed out.'),
+  ('Nutrition','app-pranzo','The plan, meal by meal','Foods with grams and calories, a reminder at mealtime, “Mark all”.'),
+  ('Weight','app-peso','Weight and measurements','The chart since day one, the goal and how far to go.'),
+  ('Visits','app-visite','Visits','The next visit, the ones scheduled and “Book a new visit”.'),
+  ('Chat','app-chat','Chat with the studio','Messages with whoever follows them, with read receipts.'),
+  ('Prescriptions','app-prescrizioni','Prescriptions','Today’s supplements with “Mark as taken”, and the tests requested.'),
+ ],
+ dash_tabs=[
+  ('Today','dash-oggi','The day and “To handle”','Today’s visits with the free time in between, and what to do: now, today, when you can.'),
+  ('Agenda','dash-agenda','The studio’s agenda','One column per specialist, a filter by site, a new visit on the side.'),
+  ('Patient record','dash-paziente','Patient record','Adherence, weight, water, next visit and the last 7 days of the diary.'),
+  ('Invoices & TS','dash-fatture','Healthcare invoices and Sistema TS','VAT-exempt PDFs, drafts, payments and the invoices to send to Sistema TS.'),
+  ('WhatsApp','dash-whatsapp','The studio’s WhatsApp','The patient recognised by number, internal notes with @, test results saved to documents.'),
+  ('Clinic','dash-clinica','Clinic portal','Requests, shared documents and dates proposed by the clinic.'),
+ ],
+ m_eye='03 · What’s inside', m_h='The studio, the patient and the clinic.<br>In one place.',
+ m_p='The management system for the studio team, the app for the patient, the portal for the clinic: the same patient, the same data.',
+ cols=[
+  ('The studio’s system','in the browser','dark',[
+   ('sun','Today and “To handle”','The day’s visits and what to do, each with its own button.'),
+   ('calendar','Multi-site agenda','One column per specialist, one site or all of them.'),
+   ('user','Patient record','Adherence, weight, diary, documents and invoices in one place.'),
+   ('leaf','Meal plans','7-day cycles, meals with grams and calories.'),
+   ('receipt','Invoices and Sistema TS','VAT-exempt healthcare invoices, ready for Sistema TS.'),
+   ('chat','The studio’s WhatsApp','One number for the whole studio, inside the system.'),
+   ('pill','Prescriptions','Supplements and tests, on A4 with the studio’s letterhead.'),
+   ('list','Waiting list','A slot frees up? The system suggests who it suits.')]),
+  ('The patient app','under the studio’s brand','tint',[
+   ('sun','Today','The nutritionist’s message and the next meal.'),
+   ('check','Plan and diary','Tick off meals; the studio sees adherence.'),
+   ('drop','Water and weight','One glass at a time, weight since day one.'),
+   ('calendar','Visits and confirmations','Request a visit and answer “Will you be there?”.'),
+   ('chat','Chat and notifications','The studio one message away.'),
+   ('pill','Prescriptions and documents','“Mark as taken” every day, tests and reports in one place.')]),
+  ('The clinic portal','for partner clinics','line',[
+   ('swap','Requests both ways','Certificates, admissions and documents, each with its status.'),
+   ('doc','Shared documents','Only with the patient’s consent, revocable.'),
+   ('phone','Front desk','Its site’s agenda, read-only, exportable to PDF.'),
+   ('bed','Hospitality','Rooms booked by the studio, confirmed by the clinic.')]),
+ ],
+ team_k='And behind it, the team', team_h='Support 7 days a week.', team_p='When it matters, we answer. Evenings and Sundays too.',
+ d_eye='30-minute demo · Support 7 days a week', d_h='Shall we look at it with your studio’s agenda?', d_p='Your sites, your specialists, your hours. No commitment.', d_b='Book the demo',
 )
 
 C['it']['fitness'] = dict(
@@ -755,7 +858,136 @@ def p_fitness(lang, t):
     body = hero + giornata + provalo + moduli + demo
     return shell(lang, 'fitness', t, body, '<script src="/js/fitness.js" defer></script>')
 
-BUILDERS = {'home':p_home,'fitness':p_fitness,'projects':p_projects,'custom':p_custom,'about':p_about,'contact':p_contact,'privacy':p_privacy}
+NX_ICONS = {
+ 'sun':'<path d="M12 16a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6l1.4 1.4M17 17l1.4 1.4M5.6 18.4L7 17M17 7l1.4-1.4"/>',
+ 'calendar':'<path d="M4 6.5h16v13H4zM4 10.5h16M8.5 4v4M15.5 4v4"/>',
+ 'user':'<path d="M12 11a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7zM5 20a7 7 0 0 1 14 0"/>',
+ 'leaf':'<path d="M5 19c0-8 5-13 14-14-1 9-6 14-14 14zM5 19l7-7"/>',
+ 'receipt':'<path d="M6 3.5h12v17l-2-1.4-2 1.4-2-1.4-2 1.4-2-1.4-2 1.4zM9 8h6M9 11.5h6M9 15h4"/>',
+ 'chat':'<path d="M4 5h16v10H9l-5 4V5z"/>',
+ 'pill':'<path d="M8.5 15.5l7-7a3.5 3.5 0 0 0-5-5l-7 7a3.5 3.5 0 0 0 5 5zM7 7l5 5"/>',
+ 'list':'<path d="M9 6h11M9 12h11M9 18h11M4.5 6h.01M4.5 12h.01M4.5 18h.01"/>',
+ 'check':'<path d="M5 12.5l4 4 10-10"/>',
+ 'drop':'<path d="M12 3.5c3.5 4.2 6 7.5 6 10.5a6 6 0 0 1-12 0c0-3 2.5-6.3 6-10.5z"/>',
+ 'doc':'<path d="M7 3.5h7l4 4v13H7zM14 3.5v4h4M9.5 12h6M9.5 15.5h6"/>',
+ 'swap':'<path d="M5 8h13l-3-3M19 16H6l3 3"/>',
+ 'phone':'<path d="M7 3.5h10v17H7zM11 17.5h2"/>',
+ 'bed':'<path d="M3.5 18V7M3.5 14h17v4M20.5 14v-2.5a3 3 0 0 0-3-3H11v5.5M7.5 12a1.8 1.8 0 1 0 0-3.6 1.8 1.8 0 0 0 0 3.6z"/>',
+}
+
+def p_nutri(lang, t):
+    F = lambda name: f'/assets/nutri/{name}.webp'
+    PW, PH = 460, 1000
+    phone = lambda src, alt, cls='', extra='': f'<img class="{cls}" src="{src}" alt="{esc(alt)}" width="{PW}" height="{PH}" {extra}>'
+    browser = lambda inner, cls='': f'<div class="nx-browser {cls}"><div class="nx-bar" aria-hidden="true"><i></i><i></i><i></i></div>{inner}</div>'
+    facts = ''.join(f'<div><p class="fx-k">{k}</p><p>{v}</p></div>' for k, v in t['facts'])
+    loop = ['app-pranzo', 'app-acqua', 'app-conferma', 'app-visite']
+    loop_imgs = ''.join(f'<img class="fx-loop" src="{F(n)}" alt="" width="{PW}" height="{PH}" style="animation-delay:{3*(i+1)}s" loading="lazy" decoding="async">' for i, n in enumerate(loop))
+    hero = f'''<section class="fx-hero nx"><div class="wrap">
+  <div class="fx-hero-copy">
+    <p class="fx-eye"><span class="dot"></span>{t['eyebrow']}</p>
+    <h1>{t['h1']}</h1>
+    <p class="fx-lead">{t['lead']}</p>
+    <div class="hero-actions"><a class="btn" href="#cerchio">{t['b1']}</a><a class="btn ghost" href="#provalo">{t['b2']}</a></div>
+    <div class="fx-facts">{facts}</div>
+  </div>
+  <div class="fx-hero-art nx-hero-art">
+    <div class="fx-grid" aria-hidden="true"></div>
+    {browser(f'<img src="{F("dash-oggi")}" alt="{esc(t["hero_dash_alt"])}" width="1393" height="1000" fetchpriority="high">', 'nx-hero-dash')}
+    <div class="nx-phone nx-hero-phone" role="img" aria-label="{esc(t['video_alt'])}"><div class="nx-screen">
+      <img src="{F('app-oggi')}" alt="" width="{PW}" height="{PH}" fetchpriority="high">{loop_imgs}
+    </div></div>
+    <p class="fx-pill fx-pill-dash"><span class="dot"></span>{t['badge_dash']}</p>
+    <div class="fx-note"><p class="fx-k">{t['badge_link_h']}</p><p>{t['badge_link_p']}</p></div>
+    <p class="fx-pill fx-pill-video nx-pill-video"><span class="play" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12"><path d="M8 5 L19 12 L8 19 Z" fill="currentColor"/></svg></span>{t['badge_video']}</p>
+  </div>
+</div></section>'''
+
+    import math
+    steps = t['steps']; n = len(steps); R = 116; C2 = 2 * math.pi * R
+    nodes, labels, centers, copies, scenes = '', '', '', '', ''
+    for i, (actor, when, label, title, text, st_studio, st_paz, section, app, dash, flow, app_alt, dash_alt) in enumerate(steps):
+        ang = -math.pi / 2 + i * 2 * math.pi / n
+        cx, cy = 150 + R * math.cos(ang), 150 + R * math.sin(ang)
+        right, left = math.cos(ang) > 0.2, math.cos(ang) < -0.2
+        on = ' on' if i == 0 else ''
+        nodes += f'<button type="button" class="nx-node {actor}{on}" data-step="{i}" style="left:{cx/3:.2f}%;top:{cy/3:.2f}%" aria-label="{i+1} · {esc(label)}" aria-controls="nx-copy-{i}">{i+1}</button>'
+        lx = cx + 30 if right else (cx - 30 if left else cx)
+        ly = cy - 40 if i == 0 else cy
+        side = 'r' if right else ('l' if left else 'c')
+        labels += f'<span class="nx-label {side}{on}" data-step="{i}" style="left:{lx/3:.2f}%;top:{ly/3:.2f}%">{label}</span>'
+        centers += f'<div class="nx-center{on}" data-step="{i}"><p class="fx-k">{t["actors"][actor]}</p><p class="nx-when">{when}</p><p class="nx-count">{i+1} {t["g_of"]} {n}</p></div>'
+        nxt = steps[i + 1][1] + ' →' if i < n - 1 else t['g_restart']
+        copies += f'''<article class="nx-copy{on}" id="nx-copy-{i}" data-step="{i}">
+  <h3>{title}</h3>
+  <p class="fx-text">{text}</p>
+  <dl class="fx-sees"><div><dt>{t['g_studio']}</dt><dd>{st_studio}</dd></div><div><dt>{t['g_paz']}</dt><dd>{st_paz}</dd></div></dl>
+  <div class="fx-nav"><button type="button" class="fx-prev" data-go="{(i-1) % n}" aria-label="{t['g_prev']}">←</button><button type="button" class="btn sm fx-next" data-go="{(i+1) % n}">{nxt}</button></div>
+</article>'''
+        flow_cls, flow_lab = ('to-app', t['to_app']) if flow == 'app' else ('to-studio', t['to_studio'])
+        scenes += f'''<div class="nx-scene{on}" data-step="{i}">
+  <div class="nx-phone"><div class="nx-screen">{phone(F(app), app_alt, '', 'loading="lazy" decoding="async"')}</div></div>
+  <div class="nx-link {flow_cls}" aria-hidden="true"><i></i><span>{flow_lab}</span></div>
+  <figure class="nx-dash">{browser(f'<img src="{F(dash)}" alt="{esc(dash_alt)}" loading="lazy" decoding="async">')}<figcaption><span>{t['g_section']}</span>{section}</figcaption></figure>
+</div>'''
+    cerchio = f'''<section class="nx-loop-sec" id="cerchio"><div class="wrap nx-loop-head">
+  <div class="fx-head"><div><p class="eyebrow">{t['c_eye']}</p><h2>{t['c_h']}</h2></div><p class="muted">{t['c_p']}<span class="fx-hint"> {t['c_hint']}</span></p></div>
+</div><div class="nx-track" style="--steps:{n}"><div class="nx-sticky"><div class="wrap">
+  <div class="nx-loop">
+    <div class="nx-side">
+      <div class="nx-ring" data-c="{C2:.1f}">
+        <svg viewBox="0 0 300 300" aria-hidden="true"><circle cx="150" cy="150" r="{R}" class="nx-track-c"/><circle cx="150" cy="150" r="{R}" class="nx-arc" stroke-dasharray="0 {C2:.1f}" transform="rotate(-90 150 150)"/></svg>
+        {centers}{nodes}{labels}
+      </div>
+      <p class="nx-legend"><span><i class="studio"></i>{t['legend'][0]}</span><span><i class="paziente"></i>{t['legend'][1]}</span></p>
+      <div class="nx-copies" aria-live="polite">{copies}</div>
+    </div>
+    <div class="nx-stage">
+      <p class="nx-tag l"><i class="paziente"></i>{t['g_app']}</p><p class="nx-tag r"><i class="studio"></i>{t['g_dash']}</p>
+      {scenes}
+    </div>
+  </div>
+</div></div></div></section>'''
+
+    def tabs(lst, kind):
+        return ''.join(f'<button type="button" class="fx-tab{" on" if i == 0 else ""}" aria-pressed="{"true" if i == 0 else "false"}" data-src="{F(img)}" data-title="{esc(ti)}" data-desc="{esc(de)}" data-alt="{esc((t["p_app"] if kind=="app" else t["p_dash"]) + ": " + lab)}">{lab}</button>' for i, (lab, img, ti, de) in enumerate(lst))
+    a0, d0 = t['app_tabs'][0], t['dash_tabs'][0]
+    provalo = f'''<section class="fx-try nx" id="provalo"><div class="wrap">
+  <div class="fx-head"><div><p class="eyebrow">{t['p_eye']}</p><h2>{t['p_h']}</h2></div><p class="muted">{t['p_p']}</p></div>
+  <div class="fx-try-grid">
+    <div class="fx-panel" data-tabs>
+      <div class="fx-panel-top"><p class="fx-k">{t['p_app']}</p><p class="fx-count"><span data-n>1</span> / {len(t['app_tabs'])}</p></div>
+      <div class="fx-shot"><div class="nx-phone nx-try-phone"><div class="nx-screen"><img data-img src="{F(a0[1])}" alt="{esc(t['p_app'] + ': ' + a0[0])}" width="{PW}" height="{PH}" loading="lazy" decoding="async"></div></div></div>
+      <div class="fx-cap"><p data-title>{a0[2]}</p><p data-desc class="muted">{a0[3]}</p></div>
+      <div class="fx-tabs">{tabs(t['app_tabs'], 'app')}</div>
+    </div>
+    <div class="fx-panel" data-tabs>
+      <div class="fx-panel-top"><p class="fx-k">{t['p_dash']}</p><p class="fx-count"><span data-n>1</span> / {len(t['dash_tabs'])}</p></div>
+      <div class="fx-shot fx-shot-dash nx-shot-dash">{browser(f'<div class="nx-fit"><img data-img src="{F(d0[1])}" alt="{esc(t["p_dash"] + ": " + d0[0])}" loading="lazy" decoding="async"></div>')}</div>
+      <div class="fx-cap"><p data-title>{d0[2]}</p><p data-desc class="muted">{d0[3]}</p></div>
+      <div class="fx-tabs">{tabs(t['dash_tabs'], 'dash')}</div>
+    </div>
+  </div>
+</div></section>'''
+
+    cols = ''
+    for head, sub, style, items in t['cols']:
+        rows = ''.join(f'<div class="nx-mod"><span class="nx-ico {style}">{icon(NX_ICONS[ic], 21, 1.6)}</span><div><h3>{h}</h3><p class="muted">{d}</p></div></div>' for ic, h, d in items)
+        extra = f'<div class="nx-team"><p class="fx-k">{t["team_k"]}</p><p class="nx-team-h">{t["team_h"]}</p><p>{t["team_p"]}</p></div>' if style == 'line' else ''
+        cols += f'<div class="nx-col"><p class="fx-col"><span>{head}</span><span class="nx-sub">{sub}</span></p>{rows}{extra}</div>'
+    moduli = f'''<section class="fx-mods nx"><div class="wrap">
+  <div class="fx-head"><div><p class="eyebrow">{t['m_eye']}</p><h2>{t['m_h']}</h2></div><p class="muted">{t['m_p']}</p></div>
+  <div class="nx-cols">{cols}</div>
+</div></section>'''
+
+    demo = f'''<section class="fx-demo nx-demo"><div class="wrap">
+  <div><p class="fx-k">{t['d_eye']}</p><h2>{t['d_h']}</h2><p>{t['d_p']}</p></div>
+  <div class="band-actions"><a class="btn light" href="{href(lang,'contact')}">{t['d_b']}</a><a class="btn ghost-light" href="https://wa.me/{WA}" target="_blank" rel="noopener">{I['wa']}{S[lang]['wa_label']}</a></div>
+</div></section>'''
+    body = '<div class="nx-page">' + hero + cerchio + provalo + moduli + demo + '</div>'
+    return shell(lang, 'nutri', t, body, '<script src="/js/nutri.js" defer></script>')
+
+BUILDERS = {'home':p_home,'fitness':p_fitness,'nutri':p_nutri,'projects':p_projects,'custom':p_custom,'about':p_about,'contact':p_contact,'privacy':p_privacy}
 
 import sys, re as _re
 def relativize(htmltext, depth):
@@ -772,8 +1004,7 @@ if __name__ == '__main__':
     for lang in ('it','en'):
         for key,(it,en) in PAGES.items():
             t = C[lang][key]
-            if key == 'nutri': out = p_product(lang,key,t)
-            else: out = BUILDERS[key](lang,t)
+            out = BUILDERS[key](lang,t)
             folder = it if lang=='it' else en
             path = OUT / folder / 'index.html'
             path.parent.mkdir(parents=True, exist_ok=True)
