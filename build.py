@@ -139,36 +139,101 @@ C['en']['nutri'] = dict(
 )
 
 C['it']['fitness'] = dict(
- title='KAYAN Fitness — L’app per personal trainer e palestre | Chiarea',
- desc='Schede, 575 esercizi in 3D, calendario e prenotazioni, sfide e medaglie, notifiche push e un’app con il marchio della palestra.',
- eyebrow='KAYAN Fitness', h1='La palestra sul telefono di ogni socio.',
- lead='Dashboard per chi gestisce e allena, app per chi si allena. Schede, corsi, prenotazioni, nutrizione, sfide: tutto con il tuo marchio, e la settimana in un colpo d’occhio.',
- b1='Richiedi una demo', b2='Scrivici su WhatsApp', hero_img='fit-panoramica.jpg', hero_alt='La panoramica della dashboard: KPI, prenotazioni della settimana e mix corsi',
- chips=['Palestre e club','Personal trainer','Studi di pilates e yoga','Box CrossFit'],
- feats=[
-  ('Schede in minuti, esercizi in 3D.','575 esercizi con animazione 3D, filtri per muscolo e attrezzo. Il coach crea la scheda, la assegna, e il socio la trova nell’app con i video da seguire.','fit-schede.jpg','Le schede di allenamento nella dashboard'),
-  ('Calendario, sale, prenotazioni.','Lezioni di gruppo, sessioni PT, workshop, eventi. Il socio prenota dall’app, il check-in è un tocco, le liste d’attesa si riempiono da sole.','fit-calendario.jpg','Il calendario settimanale delle sessioni'),
+ title='KAYAN Fitness — L’app per palestre e club, con la dashboard per lo staff | Chiarea',
+ desc='Un’app con il marchio del club per i soci e una dashboard web per lo staff: schede, esercizi in 3D, corsi e prenotazioni, nutrizione, sfide, abbonamenti e finanze.',
+ eyebrow='KAYAN Fitness · per palestre e club',
+ h1='Il suo club,<br>sul telefono<br>di ogni socio.',
+ lead='Un’app con il marchio del club per i soci e una dashboard web per lo staff. Schede, corsi, nutrizione, sfide e incassi: un solo sistema, sempre allineato.',
+ b1='Guardi una giornata al club', b2='Lo provi qui',
+ facts=[('Per i soci','App per smartphone'),('Per lo staff','Dashboard dal browser'),('Il marchio','Nome e logo del club')],
+ badge_dash='Dashboard dello staff', badge_link_h='Collegati', badge_link_p='Quello che il socio fa nell’app, lo staff lo ritrova nella dashboard.',
+ badge_video='L’app in 15 secondi', video_alt='L’app KAYAN Fitness: Home, scheda, corsi, nutrizione e statistiche',
+ hero_dash_alt='Dashboard KAYAN Fitness: la home dello staff',
+ g_eye='01 · Una giornata al club', g_h='Dalle 7 alle 21, l’app e la dashboard lavorano insieme.',
+ g_p='Segua Sofia, socia del club. Ogni cosa che fa sul telefono, lo staff la ritrova nella dashboard.',
+ g_socio='Sofia vede', g_staff='Lo staff vede', g_app='L’app del socio', g_dash='La dashboard del club', g_section='Sezione',
+ g_of='di', g_next='Ore', g_restart='Ricomincia', g_prev='Momento precedente', g_hint='Scorra: la giornata avanza.',
+ steps=[
+  ('07:00','Il piano','Il piano di oggi è già sul telefono','Sofia apre l’app: la scheda del giorno è pronta, esercizio per esercizio.','Gambe &amp; Glutei: 6 esercizi, 54 minuti.','Le schede del club, pronte da assegnare a ogni socio.','Schede','app-scheda','dash-schede','La scheda del giorno nell’app','Le schede di allenamento nella dashboard'),
+  ('09:00','Il corso','Un posto prenotato in due tocchi','Sofia sceglie il corso e si prenota dall’app.','Le lezioni di oggi, con la sua già prenotata.','Le prenotazioni di ogni lezione, con i check-in.','Prenotazioni','app-corsi','dash-prenotazioni','I corsi del club nell’app','Le prenotazioni nella dashboard'),
+  ('13:00','Il pranzo','Il pranzo nel diario, senza fatica','Sofia registra il pasto: calorie e macro si aggiornano da sole.','Le calorie rimaste e i pasti della giornata.','I piani alimentari, creati per ogni socio.','Nutrizione','app-nutrizione','dash-nutrizione','Il piano nutrizione nell’app','I piani alimentari nella dashboard'),
+  ('18:00','La medaglia','Una medaglia nuova, un motivo per tornare','Allenamento finito: la sfida avanza e arriva una medaglia.','Le medaglie forgiate: 16 su 96.','Le sfide del club, create e seguite dalla dashboard.','Sfide','app-medaglie','dash-sfide','Le medaglie nell’app','Le sfide nella dashboard'),
+  ('21:00','I conti','La giornata si chiude con i numeri chiari','Sofia guarda passi e calorie; il club, i suoi incassi.','Passi, calorie e chilometri della giornata.','Ricavi, spese e fatture insolute del club.','Finanze','app-statistiche','dash-finanze','Le statistiche nell’app','La panoramica finanziaria nella dashboard'),
  ],
- app_eye='L’app per il socio', app_h='Con il logo della palestra, non con il nostro.',
- app_p='Piano del giorno, medaglie, sfide, progressi. Corsi in evidenza e prenotazione in due tocchi. Dieci palette di colori pronte: la tua palestra sceglie la sua.',
- app_shots=[('fit-app-home.jpg','Home: piano, medaglie, sfide e progressi'),('fit-app-esercizi.jpg','Una scheda con gli esercizi'),('fit-app-sfide.jpg','Le sfide con i punti del giorno')],
- more_h='E poi', more=[('Abbonamenti e pass','Scadenze, rinnovi, pass d’ingresso con QR nell’app.'),('Nutrizione','Piani alimentari e diario dei pasti, come in KAYAN Nutri.'),('Notifiche push','Nuova scheda, chat, medaglia, sfida in partenza, abbonamento in scadenza: in automatico.'),('Community e chat','Bacheca del club, chat con il coach, classifiche.')],
+ p_eye='02 · Provalo qui', p_h='Lo tocchi con mano, senza installare nulla.',
+ p_p='Scelga una sezione: la schermata cambia come nell’app e nella dashboard vere. Dati di prova, club demo «Olimpia».',
+ p_app='L’app del socio', p_dash='La dashboard del club',
+ app_tabs=[
+  ('Home','app-home','La giornata del socio','Piano di oggi, medaglie, sfide attive e progressi in una schermata.'),
+  ('Allenamento','app-scheda','La scheda del giorno','Esercizi, minuti e calorie della seduta di oggi.'),
+  ('Esercizi 3D','app-esercizi','Gli esercizi della scheda','Serie, ripetizioni e peso, con l’anteprima 3D di ogni movimento.'),
+  ('Corsi','app-corsi','Corsi e lezioni','Le lezioni del giorno, per disciplina, da prenotare dall’app.'),
+  ('Chat','app-chat','Chat con il coach','Domande e risposte dentro l’app.'),
+  ('Statistiche','app-statistiche','Statistiche','Passi, calorie, chilometri e giorni attivi di fila.'),
+ ],
+ dash_tabs=[
+  ('Home','dash-home','La home dello staff','Soci, fatturato, prenotazioni e lezioni appena si accede.'),
+  ('Clienti','dash-clienti','Clienti','Ogni socio con il suo abbonamento e la scadenza.'),
+  ('Abbonamenti','dash-abbonamenti','Abbonamenti','Iscritti attivi, in scadenza e scaduti, filtrati in un clic.'),
+  ('Schede','dash-schede','Schede','Le schede di allenamento, pronte da assegnare.'),
+  ('Promozioni','dash-promozioni','Promozioni','Codici e offerte a tempo, con i riscatti.'),
+  ('Finanze','dash-finanze','Finanze','Ricavi, spese e fatture insolute del club.'),
+ ],
+ m_eye='03 · Cosa c’è dentro', m_h='Dodici moduli, un solo sistema.',
+ m_p='Sei per i soci nell’app, sei per lo staff nella dashboard, tutti collegati tra loro.',
+ m_app='Nell’app del socio', m_dash='Nella dashboard dello staff',
+ mod_app=[('dumbbell','Schede di allenamento','La scheda del giorno, esercizio per esercizio.'),('cube','Esercizi in 3D','Ogni movimento mostrato su un modello 3D.'),('calendar','Corsi e lezioni','Le lezioni del club, da prenotare dall’app.'),('leaf','Nutrizione','Diario dei pasti con calorie e macro.'),('trophy','Sfide e medaglie','Traguardi, punti e record personali.'),('chat','Chat e community','Il coach e il club, dentro l’app.')],
+ mod_dash=[('users','Clienti','La scheda di ogni socio e il suo storico.'),('card','Abbonamenti','Piani e abbonamenti attivi del club.'),('clock','Scadenze','Chi sta per scadere, prima che sia tardi.'),('clipboard','Schede e coach','Schede da assegnare, coach e sale.'),('megaphone','Promozioni e notifiche','Offerte e messaggi verso l’app dei soci.'),('chart','Finanze e fatture','Entrate, movimenti e fatture del club.')],
+ d_eye='Demo di 30 minuti', d_h='Lo vediamo con i dati del suo club?', d_p='I suoi corsi, i suoi coach, i suoi soci. Senza impegno.', d_b='Prenota la demo',
 )
+
 C['en']['fitness'] = dict(
- title='KAYAN Fitness — The app for personal trainers and gyms | Chiarea',
- desc='Programs, 575 exercises in 3D, calendar and bookings, challenges and medals, push notifications and an app under the gym’s brand.',
- eyebrow='KAYAN Fitness', h1='The gym on every member’s phone.',
- lead='A dashboard for those who run and coach, an app for those who train. Programs, classes, bookings, nutrition, challenges: all under your brand, and the whole week at a glance.',
- b1='Request a demo', b2='Write to us on WhatsApp', hero_img='fit-panoramica.jpg', hero_alt='The dashboard overview: KPIs, weekly bookings and class mix',
- chips=['Gyms and clubs','Personal trainers','Pilates and yoga studios','CrossFit boxes'],
- feats=[
-  ('Programs in minutes, exercises in 3D.','575 exercises with 3D animation, filters by muscle and equipment. The coach builds the program, assigns it, and the member finds it in the app with videos to follow.','fit-schede.jpg','Training programs in the dashboard'),
-  ('Calendar, rooms, bookings.','Group classes, PT sessions, workshops, events. Members book from the app, check-in is one tap, waiting lists fill themselves.','fit-calendario.jpg','The weekly session calendar'),
+ title='KAYAN Fitness — The app for gyms and clubs, with a dashboard for staff | Chiarea',
+ desc='An app under the club’s brand for members and a web dashboard for staff: programs, 3D exercises, classes and bookings, nutrition, challenges, memberships and finances.',
+ eyebrow='KAYAN Fitness · for gyms and clubs',
+ h1='Your club,<br>on every<br>member’s phone.',
+ lead='An app under the club’s brand for members and a web dashboard for staff. Programs, classes, nutrition, challenges and revenue: one system, always in sync.',
+ b1='See a day at the club', b2='Try it here',
+ facts=[('For members','Smartphone app'),('For staff','Dashboard in the browser'),('The brand','The club’s name and logo')],
+ badge_dash='Staff dashboard', badge_link_h='Connected', badge_link_p='What members do in the app, staff find in the dashboard.',
+ badge_video='The app in 15 seconds', video_alt='The KAYAN Fitness app: home, program, classes, nutrition and statistics',
+ hero_dash_alt='KAYAN Fitness dashboard: the staff home',
+ g_eye='01 · A day at the club', g_h='From 7 am to 9 pm, the app and the dashboard work together.',
+ g_p='Follow Sofia, a club member. Everything she does on her phone, staff find in the dashboard.',
+ g_socio='Sofia sees', g_staff='Staff see', g_app='The member app', g_dash='The club dashboard', g_section='Section',
+ g_of='of', g_next='', g_restart='Start again', g_prev='Previous moment', g_hint='Scroll: the day moves on.',
+ steps=[
+  ('7:00','The plan','Today’s plan is already on her phone','Sofia opens the app: today’s program is ready, exercise by exercise.','Legs &amp; Glutes: 6 exercises, 54 minutes.','The club’s programs, ready to assign to each member.','Programs','app-scheda','dash-schede','Today’s program in the app','Training programs in the dashboard'),
+  ('9:00','The class','A spot booked in two taps','Sofia picks a class and books it from the app.','Today’s classes, with hers already booked.','Bookings for every class, with check-ins.','Bookings','app-corsi','dash-prenotazioni','The club’s classes in the app','Bookings in the dashboard'),
+  ('13:00','Lunch','Lunch in the diary, effortlessly','Sofia logs her meal: calories and macros update by themselves.','Calories left and the day’s meals.','Meal plans, built for each member.','Nutrition','app-nutrizione','dash-nutrizione','The nutrition plan in the app','Meal plans in the dashboard'),
+  ('18:00','The medal','A new medal, a reason to come back','Workout done: the challenge moves forward and a medal arrives.','Medals earned: 16 of 96.','The club’s challenges, created and tracked in the dashboard.','Challenges','app-medaglie','dash-sfide','Medals in the app','Challenges in the dashboard'),
+  ('21:00','The numbers','The day closes with clear numbers','Sofia checks steps and calories; the club, its revenue.','The day’s steps, calories and kilometres.','The club’s revenue, expenses and unpaid invoices.','Finances','app-statistiche','dash-finanze','Statistics in the app','The financial overview in the dashboard'),
  ],
- app_eye='The member app', app_h='With the gym’s logo, not ours.',
- app_p='Plan of the day, medals, challenges, progress. Featured classes and booking in two taps. Ten ready-made colour palettes: your gym picks its own.',
- app_shots=[('fit-app-home.jpg','Home: plan, medals, challenges and progress'),('fit-app-esercizi.jpg','A program with its exercises'),('fit-app-sfide.jpg','Challenges with today’s points')],
- more_h='And then', more=[('Memberships and passes','Expiries, renewals, entry pass with QR in the app.'),('Nutrition','Meal plans and food diary, as in KAYAN Nutri.'),('Push notifications','New program, chat, medal, challenge starting, membership expiring: automatically.'),('Community and chat','Club board, chat with the coach, leaderboards.')],
+ p_eye='02 · Try it here', p_h='Get your hands on it, nothing to install.',
+ p_p='Pick a section: the screen changes as in the real app and dashboard. Sample data, demo club “Olimpia”. Screens are in Italian.',
+ p_app='The member app', p_dash='The club dashboard',
+ app_tabs=[
+  ('Home','app-home','The member’s day','Today’s plan, medals, active challenges and progress on one screen.'),
+  ('Workout','app-scheda','Today’s program','Exercises, minutes and calories for today’s session.'),
+  ('3D exercises','app-esercizi','The program’s exercises','Sets, reps and weight, with a 3D preview of each movement.'),
+  ('Classes','app-corsi','Classes','Today’s classes by discipline, bookable from the app.'),
+  ('Chat','app-chat','Chat with the coach','Questions and answers inside the app.'),
+  ('Statistics','app-statistiche','Statistics','Steps, calories, kilometres and active-day streaks.'),
+ ],
+ dash_tabs=[
+  ('Home','dash-home','The staff home','Members, revenue, bookings and classes as soon as you log in.'),
+  ('Clients','dash-clienti','Clients','Every member with their membership and expiry.'),
+  ('Memberships','dash-abbonamenti','Memberships','Active, expiring and expired members, filtered in one click.'),
+  ('Programs','dash-schede','Programs','Training programs, ready to assign.'),
+  ('Promotions','dash-promozioni','Promotions','Codes and time-limited offers, with redemptions.'),
+  ('Finances','dash-finanze','Finances','The club’s revenue, expenses and unpaid invoices.'),
+ ],
+ m_eye='03 · What’s inside', m_h='Twelve modules, one system.',
+ m_p='Six for members in the app, six for staff in the dashboard, all connected.',
+ m_app='In the member app', m_dash='In the staff dashboard',
+ mod_app=[('dumbbell','Training programs','Today’s program, exercise by exercise.'),('cube','3D exercises','Every movement shown on a 3D model.'),('calendar','Classes','The club’s classes, bookable from the app.'),('leaf','Nutrition','Meal diary with calories and macros.'),('trophy','Challenges and medals','Goals, points and personal records.'),('chat','Chat and community','The coach and the club, inside the app.')],
+ mod_dash=[('users','Clients','Every member’s profile and history.'),('card','Memberships','The club’s plans and active memberships.'),('clock','Expiries','Who is about to expire, before it’s too late.'),('clipboard','Programs and coaches','Programs to assign, coaches and rooms.'),('megaphone','Promotions and notifications','Offers and messages to the members’ app.'),('chart','Finances and invoices','The club’s revenue, transactions and invoices.')],
+ d_eye='30-minute demo', d_h='Shall we look at it with your club’s data?', d_p='Your classes, your coaches, your members. No commitment.', d_b='Book the demo',
 )
 
 C['it']['projects'] = dict(
@@ -582,7 +647,115 @@ f'''<section class="chaos"><div class="wrap">
 </div></section>''')
     return shell(lang,'projects',t,body,'<script src="/js/projects.js" defer></script>')
 
-BUILDERS = {'home':p_home,'projects':p_projects,'custom':p_custom,'about':p_about,'contact':p_contact,'privacy':p_privacy}
+FX_ICONS = {
+ 'dumbbell':'<path d="M6 8v8M3.5 10v4M18 8v8M20.5 10v4M6 12h12"/>',
+ 'cube':'<path d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3zM12 12l8-4.5M12 12v9M12 12L4 7.5"/>',
+ 'calendar':'<path d="M4 6.5h16v13H4zM4 10.5h16M8.5 4v4M15.5 4v4"/>',
+ 'leaf':'<path d="M5 19c0-8 5-13 14-14-1 9-6 14-14 14zM5 19l7-7"/>',
+ 'trophy':'<path d="M8 4h8v5a4 4 0 0 1-8 0V4zM8 6H5a3 3 0 0 0 3 4M16 6h3a3 3 0 0 1-3 4M12 13v4M8.5 20h7"/>',
+ 'chat':'<path d="M4 5h16v10H9l-5 4V5z"/>',
+ 'users':'<path d="M9 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM3.5 19a5.5 5.5 0 0 1 11 0M16 5.5a3 3 0 0 1 0 5.5M18 14.5a5 5 0 0 1 2.5 4.5"/>',
+ 'card':'<path d="M3.5 6.5h17v11h-17zM3.5 10h17M7 14.5h4"/>',
+ 'clock':'<path d="M12 20a8 8 0 1 0 0-16 8 8 0 0 0 0 16zM12 8v4.5l3 2"/>',
+ 'clipboard':'<path d="M8 4.5h8v3H8zM6 6h-.5A1.5 1.5 0 0 0 4 7.5v12A1.5 1.5 0 0 0 5.5 21h13a1.5 1.5 0 0 0 1.5-1.5v-12A1.5 1.5 0 0 0 18.5 6H18M8 12h8M8 16h5"/>',
+ 'megaphone':'<path d="M4 10v4h3l7 4V6L7 10H4zM17.5 9a4 4 0 0 1 0 6"/>',
+ 'chart':'<path d="M4 20h16M7 16v-5M12 16V7M17 16v-8"/>',
+}
+
+def p_fitness(lang, t):
+    F = lambda name: f'/assets/fit/{name}.webp'
+    facts = ''.join(f'<div><p class="fx-k">{k}</p><p>{v}</p></div>' for k, v in t['facts'])
+    loop = ['app-scheda', 'app-corsi', 'app-nutrizione', 'app-statistiche']
+    loop_imgs = ''.join(f'<img class="fx-loop" src="{F(n)}" alt="" width="560" height="1184" style="animation-delay:{3*(i+1)}s" loading="lazy" decoding="async">' for i, n in enumerate(loop))
+    hero = f'''<section class="fx-hero"><div class="wrap">
+  <div class="fx-hero-copy">
+    <p class="fx-eye"><span class="dot"></span>{t['eyebrow']}</p>
+    <h1>{t['h1']}</h1>
+    <p class="fx-lead">{t['lead']}</p>
+    <div class="hero-actions"><a class="btn" href="#giornata">{t['b1']}</a><a class="btn ghost" href="#provalo">{t['b2']}</a></div>
+    <div class="fx-facts">{facts}</div>
+  </div>
+  <div class="fx-hero-art">
+    <div class="fx-grid" aria-hidden="true"></div>
+    <img class="fx-hero-dash" src="{F('dash-home')}" alt="{esc(t['hero_dash_alt'])}" width="1200" height="789" fetchpriority="high">
+    <div class="fx-hero-phone" role="img" aria-label="{esc(t['video_alt'])}">
+      <img src="{F('app-home')}" alt="" width="560" height="1184" fetchpriority="high">{loop_imgs}
+    </div>
+    <p class="fx-pill fx-pill-dash"><span class="dot"></span>{t['badge_dash']}</p>
+    <div class="fx-note"><p class="fx-k">{t['badge_link_h']}</p><p>{t['badge_link_p']}</p></div>
+    <p class="fx-pill fx-pill-video"><span class="play" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12"><path d="M8 5 L19 12 L8 19 Z" fill="currentColor"/></svg></span>{t['badge_video']}</p>
+  </div>
+</div></section>'''
+
+    n = len(t['steps'])
+    chips = ''.join(f'<button type="button" class="fx-chip{" on" if i == 0 else ""}" data-step="{i}" aria-controls="fx-step-{i}"><span class="fx-chip-n">0{i+1}</span><span class="fx-chip-t">{s[0]}<span class="fx-chip-l"> · {s[1]}</span></span></button>' for i, s in enumerate(t['steps']))
+    panels = ''
+    for i, (time, label, title, text, socio, staff, section, app, dash, app_alt, dash_alt) in enumerate(t['steps']):
+        nxt = t['steps'][i+1][0] if i < n-1 else None
+        next_label = (f"{t['g_next']} {nxt} →".strip() if nxt else t['g_restart'])
+        panels += f'''<article class="fx-step{" on" if i == 0 else ""}" id="fx-step-{i}" data-step="{i}">
+  <div class="fx-step-copy">
+    <div class="fx-time"><p>{time}</p><span>{i+1} {t['g_of']} {n}</span></div>
+    <h3>{title}</h3>
+    <p class="fx-text">{text}</p>
+    <dl class="fx-sees"><div><dt>{t['g_socio']}</dt><dd>{socio}</dd></div><div><dt>{t['g_staff']}</dt><dd>{staff}</dd></div></dl>
+    <div class="fx-nav"><button type="button" class="fx-prev" data-go="{(i-1) % n}" aria-label="{t['g_prev']}">←</button><button type="button" class="btn sm fx-next" data-go="{(i+1) % n}">{next_label}</button></div>
+  </div>
+  <div class="fx-stage">
+    <p class="fx-tag fx-tag-app"><span class="dot"></span>{t['g_app']}</p>
+    <p class="fx-tag fx-tag-dash"><span class="dot ink"></span>{t['g_dash']}</p>
+    <img class="fx-stage-phone" src="{F(app)}" alt="{esc(app_alt)}" width="560" height="1184" loading="lazy" decoding="async">
+    <div class="fx-link" aria-hidden="true"><i></i></div>
+    <figure class="fx-stage-dash"><img src="{F(dash)}" alt="{esc(dash_alt)}" width="1200" height="789" loading="lazy" decoding="async"><figcaption><span>{t['g_section']}</span>{section}</figcaption></figure>
+  </div>
+</article>'''
+    giornata = f'''<section class="fx-day" id="giornata"><div class="wrap fx-day-head">
+  <div class="fx-head"><div><p class="eyebrow">{t['g_eye']}</p><h2>{t['g_h']}</h2></div><p class="muted">{t['g_p']}<span class="fx-hint"> {t['g_hint']}</span></p></div>
+</div><div class="fx-day-track" style="--steps:{n}"><div class="fx-day-sticky"><div class="wrap">
+  <div class="fx-chips" role="group" aria-label="{t['g_eye']}">{chips}</div>
+  <div class="fx-steps" aria-live="polite">{panels}</div>
+</div></div></div></section>'''
+
+    def tabs(lst, kind):
+        btns = ''.join(f'<button type="button" class="fx-tab{" on" if i == 0 else ""}" aria-pressed="{"true" if i == 0 else "false"}" data-src="{F(img)}" data-title="{esc(ti)}" data-desc="{esc(de)}" data-alt="{esc((t["p_app"] if kind=="app" else t["p_dash"]) + ": " + lab)}">{lab}</button>' for i, (lab, img, ti, de) in enumerate(lst))
+        return btns
+    a0, d0 = t['app_tabs'][0], t['dash_tabs'][0]
+    provalo = f'''<section class="fx-try" id="provalo"><div class="wrap">
+  <div class="fx-head"><div><p class="eyebrow">{t['p_eye']}</p><h2>{t['p_h']}</h2></div><p class="muted">{t['p_p']}</p></div>
+  <div class="fx-try-grid">
+    <div class="fx-panel" data-tabs>
+      <div class="fx-panel-top"><p class="fx-k">{t['p_app']}</p><p class="fx-count"><span data-n>1</span> / {len(t['app_tabs'])}</p></div>
+      <div class="fx-shot fx-shot-app"><img data-img src="{F(a0[1])}" alt="{esc(t['p_app'] + ': ' + a0[0])}" width="560" height="1184" loading="lazy" decoding="async"></div>
+      <div class="fx-cap"><p data-title>{a0[2]}</p><p data-desc class="muted">{a0[3]}</p></div>
+      <div class="fx-tabs">{tabs(t['app_tabs'], 'app')}</div>
+    </div>
+    <div class="fx-panel" data-tabs>
+      <div class="fx-panel-top"><p class="fx-k">{t['p_dash']}</p><p class="fx-count"><span data-n>1</span> / {len(t['dash_tabs'])}</p></div>
+      <div class="fx-shot fx-shot-dash"><img data-img src="{F(d0[1])}" alt="{esc(t['p_dash'] + ': ' + d0[0])}" width="1200" height="789" loading="lazy" decoding="async"></div>
+      <div class="fx-cap"><p data-title>{d0[2]}</p><p data-desc class="muted">{d0[3]}</p></div>
+      <div class="fx-tabs">{tabs(t['dash_tabs'], 'dash')}</div>
+    </div>
+  </div>
+</div></section>'''
+
+    def mods(lst, dark):
+        return ''.join(f'<div class="fx-mod"><span class="fx-ico{" dark" if dark else ""}">{icon(FX_ICONS[ic], 22, 1.6)}</span><h3>{h}</h3><p class="muted">{d}</p></div>' for ic, h, d in lst)
+    moduli = f'''<section class="fx-mods"><div class="wrap">
+  <div class="fx-head"><div><p class="eyebrow">{t['m_eye']}</p><h2>{t['m_h']}</h2></div><p class="muted">{t['m_p']}</p></div>
+  <div class="fx-mods-grid">
+    <div><p class="fx-col">{t['m_app']}</p><div class="fx-mod-grid">{mods(t['mod_app'], False)}</div></div>
+    <div><p class="fx-col">{t['m_dash']}</p><div class="fx-mod-grid">{mods(t['mod_dash'], True)}</div></div>
+  </div>
+</div></section>'''
+
+    demo = f'''<section class="fx-demo"><div class="wrap">
+  <div><p class="fx-k">{t['d_eye']}</p><h2>{t['d_h']}</h2><p>{t['d_p']}</p></div>
+  <div class="band-actions"><a class="btn light" href="{href(lang,'contact')}">{t['d_b']}</a><a class="btn ghost-light" href="https://wa.me/{WA}" target="_blank" rel="noopener">{I['wa']}{S[lang]['wa_label']}</a></div>
+</div></section>'''
+    body = hero + giornata + provalo + moduli + demo
+    return shell(lang, 'fitness', t, body, '<script src="/js/fitness.js" defer></script>')
+
+BUILDERS = {'home':p_home,'fitness':p_fitness,'projects':p_projects,'custom':p_custom,'about':p_about,'contact':p_contact,'privacy':p_privacy}
 
 import sys, re as _re
 def relativize(htmltext, depth):
@@ -599,7 +772,7 @@ if __name__ == '__main__':
     for lang in ('it','en'):
         for key,(it,en) in PAGES.items():
             t = C[lang][key]
-            if key in ('nutri','fitness'): out = p_product(lang,key,t)
+            if key == 'nutri': out = p_product(lang,key,t)
             else: out = BUILDERS[key](lang,t)
             folder = it if lang=='it' else en
             path = OUT / folder / 'index.html'
