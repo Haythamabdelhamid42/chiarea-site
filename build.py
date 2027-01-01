@@ -66,15 +66,15 @@ C['it']['home'] = dict(
  prods=[('cal','nutri','KAYAN Nutri','Il gestionale per studi di nutrizione e cliniche: agenda, cartella paziente, piani, documenti, fatture e un’app per il paziente con il marchio dello studio.','Scopri KAYAN Nutri'),
         ('pulse','fitness','KAYAN Fitness','L’app per personal trainer e palestre: schede, esercizi in 3D, progressi del cliente e una dashboard per chi allena.','Scopri KAYAN Fitness'),
         ('lines','custom','Su misura','Un portale clienti, un sito, un’app, un gestionale che non esiste ancora. Partiamo da quello che fai ogni giorno e costruiamo solo quello che serve.','Raccontaci il progetto')],
- try_eye='Lo provi con il suo nome', try_pre='Ecco ', try_post=' dentro KAYAN.', try_default='il suo studio',
- try_p='Scriva il nome dello studio: il gestionale prende il suo nome e il suo colore. Nella pagina Progetti lo prova dal vivo, collegato all’app del paziente.',
- try_f='Nome dello studio', try_ph='Studio Rossi', try_c='Colore', try_b='Provi tutto dal vivo', try_rows=[('09:00','Alessia Mancini','Controllo · Studio 1','Confermata'),('10:00','Federica Lombardi','Prima visita · Studio 2','Confermata'),('11:00','Marco Bellini','Controllo · dall’app','Confermata')], try_today='Oggi, giovedì 19 novembre', try_day='La giornata',
+ try_eye='Lo provi con il suo nome', try_pre='Ecco ', try_post=', con il suo marchio.', try_default='la sua azienda',
+ try_p='Scriva il nome della sua azienda: il gestionale prende il suo nome e il suo colore. Nella pagina Progetti lo prova dal vivo, collegato all’app dei suoi clienti.',
+ try_f='Nome dell’azienda', try_ph='Rossi & Partners', try_c='Colore', try_b='Provi tutto dal vivo', try_rows=[('09:00','Alessia Mancini','Appuntamento · Sala 1','Confermato'),('10:00','Federica Lombardi','Consulenza · Sala 2','Confermato'),('11:00','Marco Bellini','Prenotato dall’app','Confermato')], try_today='Oggi, giovedì 19 novembre', try_day='La giornata',
  met_eye='Come lavoriamo', met_h='Tre passi, nessuna sorpresa.',
  steps=[('Ascoltiamo','Una chiamata di 30 minuti. Ci racconti come lavori oggi, cosa ti fa perdere tempo e cosa vorresti non fare più a mano.'),
         ('Costruiamo','Prima una demo con i tuoi dati veri, poi il prodotto. Vedi tutto in anticipo, su schermo, prima di decidere.'),
         ('Restiamo','Aggiornamenti, assistenza su WhatsApp, piccole modifiche quando cambia il tuo lavoro. Un canone chiaro, senza costi nascosti.')],
  why_eye='Perché Chiarea', why_h='Chiarezza è una scelta di progetto.', why_lead='Il nome viene da «chiaro». Ogni schermata, ogni email, ogni fattura che facciamo deve capirsi senza spiegazioni.',
- why=[('Interfacce pulite','Poche cose per schermata, quelle giuste. Niente menu infiniti.'),('Il tuo marchio, non il nostro','App e portali con il tuo logo e il tuo dominio. Il paziente o il cliente vede te.'),
+ why=[('Interfacce pulite','Poche cose per schermata, quelle giuste. Niente menu infiniti.'),('Il tuo marchio, non il nostro','App e portali con il tuo logo e il tuo dominio. Il tuo cliente vede te.'),
       ('Tre lingue','Italiano, inglese e arabo, nel prodotto e nell’assistenza.'),('Dati in Europa','Server in UE, backup quotidiani, conformità GDPR per i dati sanitari.')],
 )
 C['en']['home'] = dict(
@@ -87,15 +87,15 @@ C['en']['home'] = dict(
  prods=[('cal','nutri','KAYAN Nutri','Practice management for nutrition studios and clinics: agenda, patient records, plans, documents, invoicing and a patient app under the studio’s own brand.','Discover KAYAN Nutri'),
         ('pulse','fitness','KAYAN Fitness','The app for personal trainers and gyms: programs, 3D exercises, client progress and a dashboard for the coach.','Discover KAYAN Fitness'),
         ('lines','custom','Made to measure','A client portal, a website, an app, a management tool that doesn’t exist yet. We start from what you do every day and build only what you need.','Tell us about your project')],
- try_eye='Try it with your own name', try_pre='Here is ', try_post=' inside KAYAN.', try_default='your practice',
- try_p='Type your practice’s name: the dashboard takes your name and your colour. On the Projects page you try it live, connected to the patient app.',
- try_f='Practice name', try_ph='Rossi Clinic', try_c='Colour', try_b='Try everything live', try_rows=[('09:00','Alessia Mancini','Check-up · Room 1','Confirmed'),('10:00','Federica Lombardi','First visit · Room 2','Confirmed'),('11:00','Marco Bellini','Check-up · from the app','Confirmed')], try_today='Today, Thursday 19 November', try_day='The day',
+ try_eye='Try it with your own name', try_pre='Here is ', try_post=', under your brand.', try_default='your company',
+ try_p='Type your company’s name: the dashboard takes your name and your colour. On the Projects page you try it live, connected to your clients’ app.',
+ try_f='Company name', try_ph='Rossi & Partners', try_c='Colour', try_b='Try everything live', try_rows=[('09:00','Alessia Mancini','Appointment · Room 1','Confirmed'),('10:00','Federica Lombardi','Consultation · Room 2','Confirmed'),('11:00','Marco Bellini','Booked from the app','Confirmed')], try_today='Today, Thursday 19 November', try_day='The day',
  met_eye='How we work', met_h='Three steps, no surprises.',
  steps=[('We listen','A 30-minute call. You tell us how you work today, what wastes your time and what you’d rather stop doing by hand.'),
         ('We build','First a demo with your real data, then the product. You see everything on screen before you decide.'),
         ('We stay','Updates, support on WhatsApp, small changes when your work changes. One clear fee, no hidden costs.')],
  why_eye='Why Chiarea', why_h='Clarity is a design decision.', why_lead='The name comes from the Italian «chiaro», clear. Every screen, every email, every invoice we make has to be understood without explanation.',
- why=[('Clean interfaces','Few things per screen, the right ones. No endless menus.'),('Your brand, not ours','Apps and portals with your logo and your domain. The patient or client sees you.'),
+ why=[('Clean interfaces','Few things per screen, the right ones. No endless menus.'),('Your brand, not ours','Apps and portals with your logo and your domain. Your client sees you.'),
       ('Three languages','Italian, English and Arabic, in the product and in support.'),('Data in Europe','EU servers, daily backups, GDPR compliance for health data.')],
 )
 
@@ -340,50 +340,50 @@ C['en']['fitness'] = dict(
 )
 
 C['it']['projects'] = dict(
- title='Progetti — Lo provi con il suo nome | Chiarea', desc='Scriva il nome del suo studio: il gestionale e l’app prendono il suo nome e il suo colore, e li prova dal vivo. Poi i casi: studi, cliniche, palestre.',
+ title='Progetti — Lo provi con il suo nome | Chiarea', desc='Scriva il nome della sua azienda: il gestionale e l’app prendono il suo nome e il suo colore, e li prova dal vivo. Poi i progetti già realizzati.',
  eyebrow='Progetti', h1='Cinque strumenti sparsi. Poi uno.',
- lead='Agenda su un telefono, cartelle in Excel, piani in PDF, WhatsApp personale, fatture altrove. Scorra: entrano tutti in un posto solo.',
- slots=[('AGENDA','Martedì 09:00 · Prima visita','ag'),('CARTELLA','A12 · peso 86,2 · −6,2','xl'),('PIANO','PDF · piano_settimana3.pdf','pdf'),('WHATSAPP DELLO STUDIO','Buonasera dottoressa, posso spostare?','wa'),('FATTURE','33/2026 · 122,00 € · TS da inviare','fa')],
- frame_title='Il suo studio · Oggi', frame_sub='tutto in un posto',
- cfg_eye='Scriva il suo studio', cfg_h_pre='Ecco ', cfg_h_post=' dentro KAYAN.', cfg_default='il suo studio',
+ lead='Agenda su un telefono, clienti in Excel, documenti in PDF, WhatsApp personale, fatture altrove. Scorra: entrano tutti in un posto solo.',
+ slots=[('AGENDA','Martedì 09:00 · Appuntamento','ag'),('CLIENTI','A12 · Rossi Srl · ultimo ordine','xl'),('DOCUMENTI','PDF · preventivo_marzo.pdf','pdf'),('WHATSAPP AZIENDALE','Buonasera, posso spostare l’appuntamento?','wa'),('FATTURE','33/2026 · 122,00 € · da incassare','fa')],
+ frame_title='La sua azienda · Oggi', frame_sub='tutto in un posto',
+ cfg_eye='Scriva la sua azienda', cfg_h_pre='Ecco ', cfg_h_post=', con il suo marchio.', cfg_default='la sua azienda',
  cfg_p='Tre campi. Il gestionale e l’app qui sotto prendono il suo nome e il suo colore. Poi li provi: sono collegati.',
- f_name='Nome dello studio', f_name_ph='Studio Rossi', f_city='Città', f_city_ph='Roma', f_color='Colore',
+ f_name='Nome dell’azienda', f_name_ph='Rossi & Partners', f_city='Città', f_city_ph='Roma', f_color='Colore',
  colors=[('#2E8B7A','Salvia'),('#3F5873','Blu'),('#7A4E9E','Prugna'),('#C2410C','Terracotta'),('#1A1F26','Inchiostro')],
- d_today='Oggi · gestionale', d_day='La giornata', d_new='+ Nuova visita', d_rows=[('09:00','Alessia Mancini','Controllo · Studio 1'),('10:00','Federica Lombardi','Prima visita · Studio 2')],
- d_conf='Confermata', d_wait='In attesa', d_newrow=('11:00','Marco Bellini','Controllo · domani'), d_hint_new='↑ Prema «Nuova visita»: il paziente riceve la richiesta sul telefono.',
- d_manage='Da gestire', d_wa_t='1 chat WhatsApp da leggere', d_wa_s='Marco B. · riconosciuto dal numero · «Posso portare le analisi?»', d_wa_a='Rispondi',
- d_ok_t='Visita confermata dall’app', d_ok_s='Marco B. · domani 11:00 · nessuna telefonata', d_ts_t='3 fatture da inviare al Sistema TS', d_ts_s='già pronte · un clic',
- p_date='GIOVEDÌ 19 NOVEMBRE', p_hi='Buongiorno, <i>Marco</i>.', p_ask_eye='DOMANI · DA CONFERMARE', p_ask='Ci sarai domani alle 11:00?', p_ask_sub='Controllo', p_yes='✓ Sì, ci sarò', p_no='Non posso venire',
- p_next_eye='PROSSIMA VISITA', p_next='11:00 · Controllo', p_next_state='● Confermata', p_meal_eye='PROSSIMO PASTO · 13:00', p_meal='Pranzo · 612 kcal', p_meal_sub='Riso saltato · Broccoli · Pollo',
- p_wa_btn='Scrivi allo studio su WhatsApp', p_wa_msg='Posso portare le analisi di novembre?',
- hints=['Il gestionale e il telefono sono collegati: quello che fa da una parte, appare dall’altra.','Il paziente ha ricevuto la richiesta sul telefono. Tocchi «Sì, ci sarò».','Confermata senza telefonate. Ora provi a scrivere allo studio dal telefono.','Visita confermata e messaggio riconosciuto: nessuna telefonata, niente da ricopiare.'],
+ d_today='Oggi · gestionale', d_day='La giornata', d_new='+ Nuovo appuntamento', d_rows=[('09:00','Alessia Mancini','Appuntamento · Sala 1'),('10:00','Federica Lombardi','Consulenza · Sala 2')],
+ d_conf='Confermato', d_wait='In attesa', d_newrow=('11:00','Marco Bellini','Appuntamento · domani'), d_hint_new='↑ Prema «Nuovo appuntamento»: il cliente riceve la richiesta sul telefono.',
+ d_manage='Da gestire', d_wa_t='1 chat WhatsApp da leggere', d_wa_s='Marco B. · riconosciuto dal numero · «Posso portare i documenti?»', d_wa_a='Rispondi',
+ d_ok_t='Appuntamento confermato dall’app', d_ok_s='Marco B. · domani 11:00 · nessuna telefonata', d_ts_t='3 fatture pronte da inviare', d_ts_s='già compilate · un clic',
+ p_date='GIOVEDÌ 19 NOVEMBRE', p_hi='Buongiorno, <i>Marco</i>.', p_ask_eye='DOMANI · DA CONFERMARE', p_ask='Ci sarai domani alle 11:00?', p_ask_sub='Appuntamento', p_yes='✓ Sì, ci sarò', p_no='Non posso venire',
+ p_next_eye='PROSSIMO APPUNTAMENTO', p_next='11:00 · Appuntamento', p_next_state='● Confermato', p_meal_eye='ULTIMO DOCUMENTO', p_meal='Preventivo n. 14', p_meal_sub='Inviato ieri · da firmare',
+ p_wa_btn='Scrivi su WhatsApp', p_wa_msg='Posso portare i documenti domani?',
+ hints=['Il gestionale e il telefono sono collegati: quello che fa da una parte, appare dall’altra.','Il cliente ha ricevuto la richiesta sul telefono. Tocchi «Sì, ci sarò».','Confermato senza telefonate. Ora provi a scrivere su WhatsApp dal telefono.','Appuntamento confermato e messaggio riconosciuto: nessuna telefonata, niente da ricopiare.'],
  cases_h='Chi l’ha già fatto.',
- cases=[('nutri','nutri-oggi.jpg','KAYAN Nutri','Studio con tre sedi, un’agenda sola.','3 sedi · 4 specialisti · WhatsApp dello studio'),('fitness','fit-panoramica.jpg','KAYAN Fitness','Il club sul telefono di ogni socio.','575 esercizi 3D · 11 corsi · app a nome del club')],
+ cases=[('nutri','nutri-oggi.jpg','KAYAN Nutri','Tre sedi, un’agenda sola.','3 sedi · 4 specialisti · WhatsApp condiviso'),('fitness','fit-panoramica.jpg','KAYAN Fitness','Il club sul telefono di ogni socio.','575 esercizi 3D · 11 corsi · app a nome del club')],
  case_next=('Su misura','Il prossimo potrebbe essere il suo.','Portale clienti, app, gestionale: partiamo da come lavora.'),
- band_pre='Le va di vedere ', band_post=' con i dati veri?', band_p='Una demo con i suoi dati veri, i suoi specialisti, le sue sedi. Trenta minuti.', band_b='Prenota la demo',
+ band_pre='Le va di vedere ', band_post=' con i dati veri?', band_p='Una demo con i suoi dati veri, il suo team, le sue sedi. Trenta minuti.', band_b='Prenota la demo',
 )
 C['en']['projects'] = dict(
- title='Projects — Try it with your own name | Chiarea', desc='Type your practice’s name: the management software and the app take your name and colour, and you try them live. Then the cases: practices, clinics, gyms.',
+ title='Projects — Try it with your own name | Chiarea', desc='Type your company’s name: the management software and the app take your name and colour, and you try them live. Then the projects already delivered.',
  eyebrow='Projects', h1='Five scattered tools. Then one.',
- lead='Agenda on a phone, records in Excel, plans in PDF, personal WhatsApp, invoices elsewhere. Scroll: they all land in one place.',
- slots=[('AGENDA','Tuesday 09:00 · First visit','ag'),('RECORD','A12 · weight 86.2 · −6.2','xl'),('PLAN','PDF · plan_week3.pdf','pdf'),('PRACTICE WHATSAPP','Good evening doctor, can I move it?','wa'),('INVOICES','33/2026 · €122.00 · TS to send','fa')],
- frame_title='Your practice · Today', frame_sub='all in one place',
- cfg_eye='Type your practice', cfg_h_pre='Here is ', cfg_h_post=' inside KAYAN.', cfg_default='your practice',
+ lead='Agenda on a phone, clients in Excel, documents in PDF, personal WhatsApp, invoices elsewhere. Scroll: they all land in one place.',
+ slots=[('AGENDA','Tuesday 09:00 · Appointment','ag'),('CLIENTS','A12 · Rossi Ltd · last order','xl'),('DOCUMENTS','PDF · quote_march.pdf','pdf'),('BUSINESS WHATSAPP','Good evening, can I move my appointment?','wa'),('INVOICES','33/2026 · €122.00 · to collect','fa')],
+ frame_title='Your company · Today', frame_sub='all in one place',
+ cfg_eye='Type your company', cfg_h_pre='Here is ', cfg_h_post=', under your brand.', cfg_default='your company',
  cfg_p='Three fields. The dashboard and the app below take your name and your colour. Then try them: they are connected.',
- f_name='Practice name', f_name_ph='Rossi Clinic', f_city='City', f_city_ph='Rome', f_color='Colour',
+ f_name='Company name', f_name_ph='Rossi & Partners', f_city='City', f_city_ph='Rome', f_color='Colour',
  colors=[('#2E8B7A','Sage'),('#3F5873','Blue'),('#7A4E9E','Plum'),('#C2410C','Terracotta'),('#1A1F26','Ink')],
- d_today='Today · dashboard', d_day='The day', d_new='+ New visit', d_rows=[('09:00','Alessia Mancini','Check-up · Room 1'),('10:00','Federica Lombardi','First visit · Room 2')],
- d_conf='Confirmed', d_wait='Pending', d_newrow=('11:00','Marco Bellini','Check-up · tomorrow'), d_hint_new='↑ Press “New visit”: the patient gets the request on their phone.',
- d_manage='To handle', d_wa_t='1 WhatsApp chat to read', d_wa_s='Marco B. · recognised by number · “Can I bring my test results?”', d_wa_a='Reply',
- d_ok_t='Visit confirmed from the app', d_ok_s='Marco B. · tomorrow 11:00 · no phone call', d_ts_t='3 invoices to send to Sistema TS', d_ts_s='already prepared · one click',
- p_date='THURSDAY 19 NOVEMBER', p_hi='Good morning, <i>Marco</i>.', p_ask_eye='TOMORROW · TO CONFIRM', p_ask='Will you be there tomorrow at 11:00?', p_ask_sub='Check-up', p_yes='✓ Yes, I’ll be there', p_no='I can’t make it',
- p_next_eye='NEXT VISIT', p_next='11:00 · Check-up', p_next_state='● Confirmed', p_meal_eye='NEXT MEAL · 13:00', p_meal='Lunch · 612 kcal', p_meal_sub='Fried rice · Broccoli · Chicken',
- p_wa_btn='Write to the practice on WhatsApp', p_wa_msg='Can I bring November’s test results?',
- hints=['The dashboard and the phone are connected: what you do on one side appears on the other.','The patient received the request on their phone. Tap “Yes, I’ll be there”.','Confirmed with no phone calls. Now try writing to the practice from the phone.','Visit confirmed and message recognised: no calls, nothing to copy over.'],
+ d_today='Today · dashboard', d_day='The day', d_new='+ New appointment', d_rows=[('09:00','Alessia Mancini','Appointment · Room 1'),('10:00','Federica Lombardi','Consultation · Room 2')],
+ d_conf='Confirmed', d_wait='Pending', d_newrow=('11:00','Marco Bellini','Appointment · tomorrow'), d_hint_new='↑ Press “New appointment”: the client gets the request on their phone.',
+ d_manage='To handle', d_wa_t='1 WhatsApp chat to read', d_wa_s='Marco B. · recognised by number · “Can I bring the documents?”', d_wa_a='Reply',
+ d_ok_t='Appointment confirmed from the app', d_ok_s='Marco B. · tomorrow 11:00 · no phone call', d_ts_t='3 invoices ready to send', d_ts_s='already filled in · one click',
+ p_date='THURSDAY 19 NOVEMBER', p_hi='Good morning, <i>Marco</i>.', p_ask_eye='TOMORROW · TO CONFIRM', p_ask='Will you be there tomorrow at 11:00?', p_ask_sub='Appointment', p_yes='✓ Yes, I’ll be there', p_no='I can’t make it',
+ p_next_eye='NEXT APPOINTMENT', p_next='11:00 · Appointment', p_next_state='● Confirmed', p_meal_eye='LATEST DOCUMENT', p_meal='Quote no. 14', p_meal_sub='Sent yesterday · to sign',
+ p_wa_btn='Write on WhatsApp', p_wa_msg='Can I bring the documents tomorrow?',
+ hints=['The dashboard and the phone are connected: what you do on one side appears on the other.','The client received the request on their phone. Tap “Yes, I’ll be there”.','Confirmed with no phone calls. Now try writing on WhatsApp from the phone.','Appointment confirmed and message recognised: no calls, nothing to copy over.'],
  cases_h='Who has already done it.',
- cases=[('nutri','nutri-oggi.jpg','KAYAN Nutri','A practice with three sites, one agenda.','3 sites · 4 specialists · practice WhatsApp'),('fitness','fit-panoramica.jpg','KAYAN Fitness','The club on every member’s phone.','575 3D exercises · 11 classes · app in the club’s name')],
+ cases=[('nutri','nutri-oggi.jpg','KAYAN Nutri','Three sites, one agenda.','3 sites · 4 specialists · shared WhatsApp'),('fitness','fit-panoramica.jpg','KAYAN Fitness','The club on every member’s phone.','575 3D exercises · 11 classes · app in the club’s name')],
  case_next=('Custom software','The next one could be yours.','Client portal, app, management tool: we start from how you work.'),
- band_pre='Would you like to see ', band_post=' with real data?', band_p='A demo with your real data, your specialists, your sites. Thirty minutes.', band_b='Book the demo',
+ band_pre='Would you like to see ', band_post=' with real data?', band_p='A demo with your real data, your team, your sites. Thirty minutes.', band_b='Book the demo',
 )
 
 C['it']['custom'] = dict(
@@ -566,7 +566,7 @@ def p_home(lang, t):
       </div>
       <p><a class="btn" href="{href(lang,'projects')}">{t['try_b']} →</a></p></div>
     <div class="dash">
-      <div class="dash-head"><span class="ini" data-initial>S</span><div><b data-name>{t['try_default']}</b><span class="muted" data-cityline>{t['try_today']}</span></div></div>
+      <div class="dash-head"><span class="ini" data-initial>{t['try_default'].split()[-1][0].upper()}</span><div><b data-name>{t['try_default']}</b><span class="muted" data-cityline>{t['try_today']}</span></div></div>
       <div class="day"><div class="day-head"><b>{t['try_day']}</b></div>{rows}</div>
     </div>
   </div>
@@ -714,7 +714,7 @@ f'''<section class="chaos"><div class="wrap">
   </div>
   <div class="pair" data-step="0">
     <div class="dash">
-      <div class="dash-head"><span class="ini" data-initial>S</span><div><b>{nm}</b><span class="small muted" data-cityline></span></div><span class="small muted right">{t['d_today']}</span></div>
+      <div class="dash-head"><span class="ini" data-initial>{t['cfg_default'].split()[-1][0].upper()}</span><div><b>{nm}</b><span class="small muted" data-cityline></span></div><span class="small muted right">{t['d_today']}</span></div>
       <div class="dash-body">
         <div class="day">
           <div class="day-head"><b>{t['d_day']}</b><button type="button" class="btn sm acc-bg" data-act="visit">{t['d_new']}</button></div>
@@ -731,7 +731,7 @@ f'''<section class="chaos"><div class="wrap">
       </div>
     </div>
     <div class="phone">
-      <div class="ph-head"><span class="ini-o" data-initial>S</span><div><b>{nm}</b><span>{t['p_date']}</span></div></div>
+      <div class="ph-head"><span class="ini-o" data-initial>{t['cfg_default'].split()[-1][0].upper()}</span><div><b>{nm}</b><span>{t['p_date']}</span></div></div>
       <p class="ph-hi">{t['p_hi']}</p>
       <div class="ask" data-show="1"><span class="eye">{t['p_ask_eye']}</span><span class="q">{t['p_ask']}</span><span class="s">{t['p_ask_sub']} · {nm}</span><button type="button" data-act="confirm">{t['p_yes']}</button><button type="button" class="ghost">{t['p_no']}</button></div>
       <div class="next" data-show="2 3"><div class="date acc-bg"><span>VEN</span><b>20</b></div><div><span class="eye">{t['p_next_eye']}</span><span>{t['p_next']}</span><span class="ok">{t['p_next_state']}</span></div></div>

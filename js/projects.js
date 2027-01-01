@@ -14,6 +14,7 @@
   var nameIn = document.getElementById('studioName');
   var cityIn = document.getElementById('studioCity');
   var defName = studio.querySelector('[data-name]').textContent;
+  var defIni = (document.querySelector('[data-initial]') || {}).textContent || 'A';
   var cityDefault = studio.querySelector('[data-cityline]');
   var cityIn = cityIn || {value:'', addEventListener:function(){}};
   var todayText = document.documentElement.lang === 'en' ? 'Today, Thursday 19 November' : 'Oggi, giovedì 19 novembre';
@@ -22,7 +23,7 @@
     var n = (nameIn.value || '').trim() || defName;
     var c = (cityIn.value || '').trim();
     document.querySelectorAll('[data-name]').forEach(function (el) { el.textContent = n; });
-    var ini = nameIn.value.trim() ? (n.replace(/^(studio|clinica|centro|the)\s+/i, '').charAt(0).toUpperCase() || 'S') : 'S';
+    var ini = nameIn.value.trim() ? (n.replace(/^(studio|clinica|centro|the)\s+/i, '').charAt(0).toUpperCase() || defIni) : defIni;
     document.querySelectorAll('[data-initial]').forEach(function (el) { el.textContent = ini; });
     if (cityDefault) cityDefault.textContent = (c ? c + ' · ' : '') + todayText;
   }
