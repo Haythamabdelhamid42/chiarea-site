@@ -110,6 +110,46 @@ C['en']['home'] = dict(
  why=[('Clean interfaces','Few things per screen, the right ones. No endless menus.'),('Your brand, not ours','Apps and portals with your logo and your domain. Your client sees you.'),
       ('Solid technology','Flutter, Node.js, PostgreSQL: widespread and documented. The software stays yours.'),('Data in Europe','EU servers, daily backups, GDPR compliance.')],
 )
+C['it']['home'].update(
+ h1='Il software che serve<br class="hm-br"> alla tua azienda. <span>Lo costruiamo noi.</span>',
+ lead='Gestionali, app mobili, piattaforme web e automazioni: li disegniamo e li sviluppiamo su misura, per aziende di ogni settore. Dall’idea al lancio, e dopo.',
+ art_alt=('Dashboard gestionale realizzata da Chiarea','Fatturazione realizzata da Chiarea','Agenda multi-sede realizzata da Chiarea','App mobile realizzata da Chiarea','App del cliente realizzata da Chiarea'),
+ chips=[('Appuntamento confermato','dall’app · nessuna telefonata'),('Fattura inviata','in un clic'),('Nuova richiesta dal cliente','accetta · proponi · rifiuta')],
+ what_eye='Cosa facciamo', what_h='Dal primo schizzo<br class="hm-br"> al software in produzione.', what_p='Design e sviluppo nello stesso team. Non vendiamo un pacchetto: partiamo da come lavori e costruiamo quello che serve.',
+ sv_l=dict(ok='Confermato', wait='In attesa', inv='Fatturato', a1='Prenotazione', a2='Promemoria', a3='Fattura'),
+ what=[('Gestionali e CRM','Gestionali e CRM','Clienti, agenda, documenti, fatture: il lavoro di ogni giorno in un solo strumento, fatto sul tuo modo di lavorare.'),
+       ('UI/UX design','UI/UX design','Prima si disegna, poi si sviluppa. Ricerca, flussi, prototipi cliccabili e un’interfaccia che si capisce al primo sguardo.'),
+       ('App mobili','App mobili','Per i tuoi clienti o per il tuo team, con il tuo logo, pubblicate sugli store a tuo nome.'),
+       ('Piattaforme e portali','Piattaforme web e portali','Aree riservate dove clienti e partner trovano pratiche, documenti e scadenze.'),
+       ('Prenotazioni','Prenotazioni e agende','Appuntamenti, corsi, sale e risorse: prenotati online, confermati da soli.'),
+       ('Automazioni e integrazioni','Automazioni e integrazioni','WhatsApp, notifiche, fatturazione, promemoria: il software fa da solo quello che oggi fai a mano.'),
+       ('Siti web','Siti web','Chiari, veloci, in più lingue. Come questo.')],
+ proof_h='Non lo promettiamo. <span>Lo abbiamo già costruito.</span>', proof_p='Due piattaforme nostre, progettate e sviluppate da zero. È la stessa squadra che costruirà il tuo software.',
+ case_l='Caso', case_alt=('KAYAN Nutri: agenda e conferme','KAYAN Nutri: app del paziente','KAYAN Fitness: dashboard','KAYAN Fitness: app del socio'),
+ proofs=[('nutri','Salute · Studi e cliniche','KAYAN Nutri','Un gestionale multi-sede per lo studio e un’app con il suo marchio per il paziente, collegati tra loro.',['Gestionale web','App mobile','Fatturazione','WhatsApp','Portale clinica'],'Scopri KAYAN Nutri'),
+         ('fitness','Fitness · Palestre e club','KAYAN Fitness','Un’app con il marchio del club per i soci e una dashboard per lo staff: un solo sistema, sempre allineato.',['Dashboard web','App mobile','Abbonamenti','Corsi e prenotazioni','Finanze'],'Scopri KAYAN Fitness')],
+ next_h='Il prossimo potrebbe essere il tuo.', next_p='Prima di decidere, prova dal vivo un gestionale collegato alla sua app, con il nome della tua azienda.', next_b2='Parliamone',
+)
+C['en']['home'].update(
+ h1='The software<br class="hm-br"> your company needs. <span>We build it.</span>',
+ lead='Management systems, mobile apps, web platforms and automation: we design and build them to measure, for companies in every sector. From the idea to launch, and beyond.',
+ art_alt=('Management dashboard built by Chiarea','Invoicing built by Chiarea','Multi-site agenda built by Chiarea','Mobile app built by Chiarea','Client app built by Chiarea'),
+ chips=[('Appointment confirmed','from the app · no phone call'),('Invoice sent','in one click'),('New client request','accept · propose · decline')],
+ what_eye='What we do', what_h='From the first sketch<br class="hm-br"> to software in production.', what_p='Design and development in the same team. We don’t sell a package: we start from how you work and build what you need.',
+ sv_l=dict(ok='Confirmed', wait='Pending', inv='Invoiced', a1='Booking', a2='Reminder', a3='Invoice'),
+ what=[('Management systems and CRM','Management systems and CRM','Clients, agenda, documents, invoices: everyday work in one tool, shaped around the way you work.'),
+       ('UI/UX design','UI/UX design','Design first, then development. Research, flows, clickable prototypes and an interface people understand at first glance.'),
+       ('Mobile apps','Mobile apps','For your clients or your team, with your logo, published on the stores in your name.'),
+       ('Platforms and portals','Web platforms and portals','Private areas where clients and partners find files, documents and deadlines.'),
+       ('Bookings','Bookings and scheduling','Appointments, classes, rooms and resources: booked online, confirmed automatically.'),
+       ('Automation and integrations','Automation and integrations','WhatsApp, notifications, invoicing, reminders: the software does what you do by hand today.'),
+       ('Websites','Websites','Clear, fast, multilingual. Like this one.')],
+ proof_h='We don’t promise it. <span>We’ve already built it.</span>', proof_p='Two platforms of our own, designed and developed from scratch. The same team will build your software.',
+ case_l='Case', case_alt=('KAYAN Nutri: agenda and confirmations','KAYAN Nutri: patient app','KAYAN Fitness: dashboard','KAYAN Fitness: member app'),
+ proofs=[('nutri','Health · Studios and clinics','KAYAN Nutri','A multi-site management system for the studio and an app under its brand for the patient, connected to each other.',['Web management','Mobile app','Invoicing','WhatsApp','Clinic portal'],'Discover KAYAN Nutri'),
+         ('fitness','Fitness · Gyms and clubs','KAYAN Fitness','An app under the club’s brand for members and a dashboard for staff: one system, always in sync.',['Web dashboard','Mobile app','Memberships','Classes and bookings','Finance'],'Discover KAYAN Fitness')],
+ next_h='The next one could be yours.', next_p='Before you decide, try a live management system connected to its app, with your company’s name on it.', next_b2='Let’s talk',
+)
 
 TRY = {
  'it': dict(eye='Lo provi con il suo nome', pre='Ecco ', c='Colore', b='Provi tutto dal vivo', today='Oggi, giovedì 19 novembre',
@@ -593,32 +633,84 @@ def try_teaser(lang, key):
   </div>
 </div></section>"""
 
+def _ln(w, c='#E2E6E4'):
+    return f'<span class="sv-ln" style="width:{w}%;background:{c}"></span>'
+
+_SVBAR = '<div class="sv-bar"><i></i><i></i><i></i></div>'
+
+def _sv_art(kind, L):
+    if kind == 'gest':
+        rows = ''.join(f'<div class="sv-row"><span class="t">{h}</span>{_ln(w,"#C9D1CE")}<span class="s" style="color:{c}">{L[k]}</span></div>'
+                       for h,w,c,k in [('09:00',70,'#23705F','ok'),('10:00',55,'#23705F','ok'),('11:00',80,'#C2410C','wait'),('12:30',45,'#3F5873','inv')])
+        side = _ln(70,'#1A1F26')+_ln(85)+_ln(60)+_ln(75)+_ln(50)
+        return f'<div class="sv-gest"><div class="sv-side">{side}</div><div class="sv-rows">{rows}</div></div>'
+    if kind == 'ux':
+        sw = ''.join(f'<span style="background:{c}"></span>' for c in ('#2E8B7A','#FBFBF9','#7FC4B5','#3F5873'))
+        return (f'<div class="sv-ux"><div class="sv-wire"><span class="b"></span>{_ln(80,"#5B6670")}{_ln(60,"#5B6670")}<span class="c"></span></div>'
+                f'<span class="sv-arrow">→</span><div class="sv-wire done"><span class="b"></span>{_ln(80,"#1A1F26")}{_ln(60,"#C9D1CE")}<span class="c"></span></div>'
+                f'<div class="sv-sw">{sw}</div></div>')
+    if kind == 'app':
+        return f'<div class="sv-phone"><span class="n"></span><span class="h"></span>{_ln(85)}{_ln(60)}<span class="c"></span></div>'
+    if kind == 'portal':
+        rows = ''.join(f'<div class="sv-doc"><span></span>{_ln(w,"#C9D1CE")}</div>' for w in (70,55,62))
+        return f'<div class="sv-win" style="max-width:250px">{_SVBAR}<div class="sv-docs">{rows}</div></div>'
+    if kind == 'cal':
+        on = {3:'#E3F0EC',9:'#2E8B7A',10:'#2E8B7A',12:'#E3F0EC',17:'#2E8B7A',19:'#E3F0EC',22:'#E3F0EC'}
+        return '<div class="sv-cal">' + ''.join(f'<span style="background:{on.get(i,"#F2F4F3")}"></span>' for i in range(28)) + '</div>'
+    if kind == 'auto':
+        pills = [(L['a1'],''),(L['a2'],' tint'),(L['a3'],''),('WhatsApp',' dark')]
+        return '<div class="sv-flow">' + '<span class="sv-dash"></span>'.join(f'<span class="sv-pill{c}">{t}</span>' for t,c in pills) + '</div>'
+    return (f'<div class="sv-win" style="max-width:300px">{_SVBAR}<div class="sv-site"><div>{_ln(90,"#1A1F26")}{_ln(70,"#1A1F26")}{_ln(55,"#C9D1CE")}<span class="c"></span></div><span class="i"></span></div></div>')
+
+_CHIP_ICONS = ('M5 12.5l4 4 10-10', 'M7 3.5h7l4 4v13H7zM14 3.5v4h4', 'M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15zM10 20.5h4')
+_CHIP_SVG = [icon('<path d="'+d+'"/>', 16, 2) for d in _CHIP_ICONS]
+_SV_LAYOUT = [('gest','w7 tall',''),('ux','w5 tall',' dark'),('app','',''),('portal','',''),('cal','',''),('auto','w7 low',''),('site','w5 low','')]
+
 def p_home(lang, t):
     stats = ''.join(f'<div><p class="n">{n}</p><p>{d}</p></div>' for n,d in t['stats'])
-    what = ''.join(f'<div class="hm-card"><span class="hm-ico">{icon(NX_ICONS[ic], 22, 1.6)}</span><h3>{h}</h3><p>{d}</p></div>' for ic,h,d in t['what'])
-    proofs = ''.join(f'<a class="hm-proof" href="{href(lang,k)}"><div class="hm-proof-shot"><img src="{img}" alt="{esc(h)}" loading="lazy" decoding="async"></div><div class="hm-proof-copy"><h3>{h}</h3><p>{d}</p><span class="more">{m} →</span></div></a>' for k,img,h,d,m in t['proofs'])
+    chips = ''.join(f'<div class="hm-chip c{i+1}"><span class="ic">{_CHIP_SVG[i]}</span><span><b>{h}</b><small>{d}</small></span></div>' for i,(h,d) in enumerate(t['chips']))
+    what = ''.join(f'<a class="hm-sv {cls}{dark}" href="{href(lang,"contact")}"><p class="hm-sv-top"><span>0{i+1} · {lab}</span><i aria-hidden="true">→</i></p><div class="hm-sv-art" aria-hidden="true">{_sv_art(kind, t["sv_l"])}</div><div class="hm-sv-copy"><h3>{h}</h3><p>{d}</p></div></a>'
+                   for i,((kind,cls,dark),(lab,h,d)) in enumerate(zip(_SV_LAYOUT, t['what'])))
+    a = t['art_alt']
+    cases = []
+    for i,(k,sector,h,d,tags,m) in enumerate(t['proofs']):
+        tg = ''.join(f'<span>{x}</span>' for x in tags)
+        if k == 'nutri':
+            art = (f'<div class="nx-browser hm-case-scr"><div class="nx-bar" aria-hidden="true"><i></i><i></i><i></i></div><img src="/assets/nutri/dash-conferme.webp" alt="{esc(t["case_alt"][0])}" width="1400" height="695" loading="lazy" decoding="async"></div>'
+                   f'<div class="hm-ph hm-case-ph"><img src="/assets/nutri/app-oggi.webp" alt="{esc(t["case_alt"][1])}" width="460" height="1000" loading="lazy" decoding="async"></div>')
+        else:
+            art = (f'<img class="hm-case-scr" src="/assets/fit/dash-home.webp" alt="{esc(t["case_alt"][2])}" width="1200" height="789" loading="lazy" decoding="async">'
+                   f'<img class="hm-case-ph" src="/assets/fit/app-home.webp" alt="{esc(t["case_alt"][3])}" width="560" height="1184" loading="lazy" decoding="async">')
+        cases.append(f'<a class="hm-case {k}" href="{href(lang,k)}"><div class="hm-case-art"><div class="hm-case-scene">{art}</div><p class="hm-case-tag"><i></i>{sector}</p></div>'
+                     f'<div class="hm-case-copy"><div class="hm-case-h"><h3>{h}</h3><p>{t["case_l"]} 0{i+1}</p></div><p>{d}</p><div class="hm-tags">{tg}</div><span class="more">{m} →</span></div></a>')
     steps = ''.join(f'<div class="step"><p class="n">0{i+1}</p><h3>{h}</h3><p>{d}</p></div>' for i,(h,d) in enumerate(t['steps']))
     why = ''.join(f'<div><h3>{h}</h3><p>{d}</p></div>' for h,d in t['why'])
-    a = t['art_alt']
     body = f"""
-<section class="hm-hero"><div class="wrap">
-  <div class="hm-hero-copy"><p class="hm-eye"><span class="dot"></span>{t['eyebrow']}</p><h1>{t['h1']}</h1><p class="hm-lead">{t['lead']}</p>
-    <div class="hero-actions"><a class="btn light" href="{href(lang,'contact')}">{t['b1']}</a><a class="btn ghost-light" href="{href(lang,'projects')}">{t['b2']}</a></div></div>
-  <div class="hm-art">
-    <img class="hm-a1" src="/assets/fit/dash-home.webp" alt="{esc(a[0])}" width="1200" height="789" fetchpriority="high">
-    <div class="nx-browser hm-a2"><div class="nx-bar" aria-hidden="true"><i></i><i></i><i></i></div><img src="/assets/nutri/dash-conferme.webp" alt="{esc(a[1])}" width="1400" height="695"></div>
-    <img class="hm-a3" src="/assets/fit/app-home.webp" alt="{esc(a[2])}" width="560" height="1184">
+<section class="hm-hero">
+<div class="wrap hm-hero-copy"><p class="hm-eye"><span class="dot"></span>{t['eyebrow']}</p><h1>{t['h1']}</h1><p class="hm-lead">{t['lead']}</p>
+  <div class="hero-actions"><a class="btn light" href="{href(lang,'contact')}">{t['b1']}</a><a class="btn ghost-light" href="{href(lang,'projects')}">{t['b2']}</a></div></div>
+<div class="hm-stage-wrap"><div class="hm-stage">
+  <div class="hm-glow" aria-hidden="true"></div>
+  <div class="hm-scene">
+    <img class="hm-s-l" src="/assets/fit/dash-home.webp" alt="{esc(a[0])}" width="1200" height="789">
+    <div class="nx-browser hm-s-r"><div class="nx-bar" aria-hidden="true"><i></i><i></i><i></i></div><img src="/assets/nutri/dash-fatture.webp" alt="{esc(a[1])}" width="1130" height="840"></div>
+    <div class="nx-browser hm-s-c"><div class="nx-bar" aria-hidden="true"><i></i><i></i><i></i></div><img src="/assets/nutri/dash-agenda.webp" alt="{esc(a[2])}" width="1130" height="840" fetchpriority="high"></div>
+    <img class="hm-s-p1" src="/assets/fit/app-home.webp" alt="{esc(a[3])}" width="560" height="1184">
+    <div class="hm-ph hm-s-p2"><img src="/assets/nutri/app-conferma.webp" alt="{esc(a[4])}" width="460" height="1000"></div>
   </div>
-</div>
+  {chips}
+</div></div>
 <div class="wrap"><div class="hm-stats">{stats}</div></div></section>
 <section class="section" id="cosa"><div class="wrap">
   <div class="hm-head"><div class="section-head"><p class="eyebrow">{t['what_eye']}</p><h2>{t['what_h']}</h2></div><p class="lead muted">{t['what_p']}</p></div>
-  <div class="hm-grid">{what}</div>
+  <div class="hm-bento">{what}</div>
 </div></section>
 <section class="section hm-proofs"><div class="wrap">
   <div class="hm-head"><div class="section-head"><p class="eyebrow">{t['proof_eye']}</p><h2>{t['proof_h']}</h2></div><p class="lead">{t['proof_p']}</p></div>
-  <div class="hm-proof-grid">{proofs}</div>
-  <p><a class="btn light" href="{href(lang,'projects')}">{t['proof_b']} →</a></p>
+  <div class="hm-proof-grid">{''.join(cases)}</div>
+  <div class="hm-next"><span class="plus" aria-hidden="true">+</span>
+    <div><p class="k">{t['case_l']} 03</p><h3>{t['next_h']}</h3><p>{t['next_p']}</p></div>
+    <div class="hm-next-b"><a class="btn light" href="{href(lang,'projects')}">{t['proof_b']}</a><a class="btn ghost-light" href="{href(lang,'contact')}">{t['next_b2']}</a></div></div>
 </div></section>
 <section class="section tinta"><div class="wrap">
   <div class="section-head"><p class="eyebrow">{t['met_eye']}</p><h2>{t['met_h']}</h2></div>
