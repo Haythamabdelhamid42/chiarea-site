@@ -39,7 +39,7 @@ PAGES = {
  'contact': ('contatti/',    'en/contact/'),
  'privacy': ('privacy/',     'en/privacy/'),
 }
-NAV = ['nutri','fitness','projects','custom','about','contact']
+NAV = ['nutri','fitness','projects','about','contact']
 
 # ---------------------------------------------------------------- shared copy
 S = {
@@ -57,47 +57,72 @@ S = {
 C = {'it': {}, 'en': {}}
 
 C['it']['home'] = dict(
- title='Chiarea — Software che si capisce al primo sguardo', desc='Gestionali, app e piattaforme web su misura per aziende di ogni settore. Chiarea: software chiaro, con il tuo marchio.',
- eyebrow='Software su misura per le aziende', h1='Software che si capisce al primo sguardo.',
- lead='Gestionali, app e piattaforme web su misura per aziende di ogni settore. Progettati intorno al modo in cui lavori, con il tuo marchio, e seguiti da noi anche dopo il lancio.',
- b1='Prenota una chiamata', b2='Vedi i prodotti',
- strip=['Gestionali','App mobili','Piattaforme web','Con il tuo marchio','Italia · Egitto · Emirati'],
- prod_eye='Prodotti', prod_h='Due prodotti pronti. E tutto il resto su misura.',
- prods=[('cal','nutri','KAYAN Nutri','Il gestionale per studi di nutrizione e cliniche: agenda, cartella paziente, piani, documenti, fatture e un’app per il paziente con il marchio dello studio.','Scopri KAYAN Nutri'),
-        ('pulse','fitness','KAYAN Fitness','L’app per personal trainer e palestre: schede, esercizi in 3D, progressi del cliente e una dashboard per chi allena.','Scopri KAYAN Fitness'),
-        ('lines','custom','Su misura','Un portale clienti, un sito, un’app, un gestionale che non esiste ancora. Partiamo da quello che fai ogni giorno e costruiamo solo quello che serve.','Raccontaci il progetto')],
- try_eye='Lo provi con il suo nome', try_pre='Ecco ', try_post=', con il suo marchio.', try_default='la sua azienda',
- try_p='Scriva il nome della sua azienda: il gestionale prende il suo nome e il suo colore. Nella pagina Progetti lo prova dal vivo, collegato all’app dei suoi clienti.',
- try_f='Nome dell’azienda', try_ph='Rossi & Partners', try_c='Colore', try_b='Provi tutto dal vivo', try_rows=[('09:00','Alessia Mancini','Appuntamento · Sala 1','Confermato'),('10:00','Federica Lombardi','Consulenza · Sala 2','Confermato'),('11:00','Marco Bellini','Prenotato dall’app','Confermato')], try_today='Oggi, giovedì 19 novembre', try_day='La giornata',
- met_eye='Come lavoriamo', met_h='Tre passi, nessuna sorpresa.',
- steps=[('Ascoltiamo','Una chiamata di 30 minuti. Ci racconti come lavori oggi, cosa ti fa perdere tempo e cosa vorresti non fare più a mano.'),
-        ('Costruiamo','Prima una demo con i tuoi dati veri, poi il prodotto. Vedi tutto in anticipo, su schermo, prima di decidere.'),
-        ('Restiamo','Aggiornamenti, assistenza su WhatsApp, piccole modifiche quando cambia il tuo lavoro. Un canone chiaro, senza costi nascosti.')],
+ title='Chiarea — Software su misura per le aziende', desc='Chiarea progetta e sviluppa software su misura per aziende di ogni settore: gestionali, app mobili, piattaforme web, portali clienti e automazioni.',
+ eyebrow='Software house · Italia · Egitto · Emirati', h1='Il software che serve alla tua azienda. <span>Lo costruiamo noi.</span>',
+ lead='Gestionali, app mobili, piattaforme web, portali per i clienti, automazioni. Progettiamo e sviluppiamo software su misura per aziende di ogni settore: dall’idea al lancio, e dopo.',
+ b1='Parliamo del tuo progetto', b2='Guarda cosa abbiamo costruito',
+ art_alt=('Dashboard gestionale realizzata da Chiarea','Agenda multi-sede realizzata da Chiarea','App mobile realizzata da Chiarea'),
+ stats=[('2','piattaforme nostre, costruite da zero'),('3','lingue: italiano, inglese, arabo'),('7/7','assistenza, anche la sera'),('UE','dati su server europei')],
+ what_eye='Cosa costruiamo', what_h='Se la tua azienda ne ha bisogno, si può costruire.', what_p='Non vendiamo un pacchetto: partiamo da come lavori e sviluppiamo quello che serve. Solo quello.',
+ what=[('list','Gestionali e CRM','Clienti, agenda, documenti, fatture: il lavoro di ogni giorno in un solo strumento, fatto sul tuo modo di lavorare.'),
+       ('phone','App mobili','Per i tuoi clienti o per il tuo team, con il tuo logo, pubblicate sugli store a tuo nome.'),
+       ('user','Piattaforme web e portali','Aree riservate dove clienti e partner trovano pratiche, documenti e scadenze senza chiamarti.'),
+       ('calendar','Prenotazioni e agende','Appuntamenti, corsi, sale e risorse: prenotati online, confermati da soli.'),
+       ('swap','Automazioni e integrazioni','WhatsApp, notifiche, fatturazione, promemoria: il software fa da solo quello che oggi fai a mano.'),
+       ('doc','Siti web','Chiari, veloci, in più lingue. Come questo.')],
+ proof_eye='Già fatto', proof_h='Non lo promettiamo. Lo abbiamo già costruito.', proof_p='Due piattaforme nostre, progettate e sviluppate da zero: gestionale, app e tutto quello che c’è in mezzo. È la stessa squadra che costruirà il tuo software.',
+ proofs=[('nutri','/assets/nutri/dash-agenda.webp','KAYAN Nutri','Gestionale multi-sede, app per il paziente, fatture e WhatsApp per studi di nutrizione e cliniche.','Scopri KAYAN Nutri'),
+         ('fitness','/assets/fit/dash-home.webp','KAYAN Fitness','App con il marchio del club e dashboard per lo staff: schede, corsi, abbonamenti e incassi.','Scopri KAYAN Fitness')],
+ proof_b='Prova un progetto dal vivo',
+ met_eye='Come lavoriamo', met_h='Quattro passi, nessuna sorpresa.',
+ steps=[('Una chiamata','Trenta minuti. Ci racconti come lavori oggi, dove perdi tempo, cosa vorresti non fare più a mano.'),
+        ('Una demo con i tuoi dati','Prima di scrivere il prodotto, ti mostriamo una versione con i tuoi dati veri. Decidi guardando, non immaginando.'),
+        ('Il prodotto, a tappe','Consegniamo una parte alla volta, usabile da subito. Ogni tappa ha un prezzo e una data, per iscritto.'),
+        ('Restiamo','Assistenza, aggiornamenti, modifiche quando cambia il tuo lavoro. Un canone chiaro, senza costi nascosti.')],
  why_eye='Perché Chiarea', why_h='Chiarezza è una scelta di progetto.', why_lead='Il nome viene da «chiaro». Ogni schermata, ogni email, ogni fattura che facciamo deve capirsi senza spiegazioni.',
  why=[('Interfacce pulite','Poche cose per schermata, quelle giuste. Niente menu infiniti.'),('Il tuo marchio, non il nostro','App e portali con il tuo logo e il tuo dominio. Il tuo cliente vede te.'),
-      ('Tre lingue','Italiano, inglese e arabo, nel prodotto e nell’assistenza.'),('Dati in Europa','Server in UE, backup quotidiani, conformità GDPR per i dati sanitari.')],
+      ('Tecnologie solide','Flutter, Node.js, PostgreSQL: diffuse e documentate. Il software resta tuo.'),('Dati in Europa','Server in UE, backup quotidiani, conformità GDPR.')],
 )
 C['en']['home'] = dict(
- title='Chiarea — Software you understand at first glance', desc='Management software, apps and web platforms, custom-built for companies in every sector. Chiarea: clear software, under your brand.',
- eyebrow='Custom software for businesses', h1='Software you understand at first glance.',
- lead='Management software, apps and web platforms, custom-built for companies in every sector. Designed around the way you work, under your brand, and supported by us after launch.',
- b1='Book a call', b2='See the products',
- strip=['Management software','Mobile apps','Web platforms','Under your brand','Italy · Egypt · UAE'],
- prod_eye='Products', prod_h='Two ready-made products. Everything else, made to measure.',
- prods=[('cal','nutri','KAYAN Nutri','Practice management for nutrition studios and clinics: agenda, patient records, plans, documents, invoicing and a patient app under the studio’s own brand.','Discover KAYAN Nutri'),
-        ('pulse','fitness','KAYAN Fitness','The app for personal trainers and gyms: programs, 3D exercises, client progress and a dashboard for the coach.','Discover KAYAN Fitness'),
-        ('lines','custom','Made to measure','A client portal, a website, an app, a management tool that doesn’t exist yet. We start from what you do every day and build only what you need.','Tell us about your project')],
- try_eye='Try it with your own name', try_pre='Here is ', try_post=', under your brand.', try_default='your company',
- try_p='Type your company’s name: the dashboard takes your name and your colour. On the Projects page you try it live, connected to your clients’ app.',
- try_f='Company name', try_ph='Rossi & Partners', try_c='Colour', try_b='Try everything live', try_rows=[('09:00','Alessia Mancini','Appointment · Room 1','Confirmed'),('10:00','Federica Lombardi','Consultation · Room 2','Confirmed'),('11:00','Marco Bellini','Booked from the app','Confirmed')], try_today='Today, Thursday 19 November', try_day='The day',
- met_eye='How we work', met_h='Three steps, no surprises.',
- steps=[('We listen','A 30-minute call. You tell us how you work today, what wastes your time and what you’d rather stop doing by hand.'),
-        ('We build','First a demo with your real data, then the product. You see everything on screen before you decide.'),
-        ('We stay','Updates, support on WhatsApp, small changes when your work changes. One clear fee, no hidden costs.')],
+ title='Chiarea — Custom software for businesses', desc='Chiarea designs and builds custom software for companies in every sector: management systems, mobile apps, web platforms, client portals and automation.',
+ eyebrow='Software house · Italy · Egypt · UAE', h1='The software your company needs. <span>We build it.</span>',
+ lead='Management systems, mobile apps, web platforms, client portals, automation. We design and build custom software for companies in every sector: from the idea to launch, and beyond.',
+ b1='Let’s talk about your project', b2='See what we’ve built',
+ art_alt=('Management dashboard built by Chiarea','Multi-site agenda built by Chiarea','Mobile app built by Chiarea'),
+ stats=[('2','platforms of our own, built from scratch'),('3','languages: Italian, English, Arabic'),('7/7','support, evenings included'),('EU','data on European servers')],
+ what_eye='What we build', what_h='If your company needs it, it can be built.', what_p='We don’t sell a package: we start from how you work and build what you need. Only that.',
+ what=[('list','Management systems and CRM','Clients, agenda, documents, invoices: everyday work in one tool, shaped around the way you work.'),
+       ('phone','Mobile apps','For your clients or your team, with your logo, published on the stores in your name.'),
+       ('user','Web platforms and portals','Private areas where clients and partners find files, documents and deadlines without calling you.'),
+       ('calendar','Bookings and scheduling','Appointments, classes, rooms and resources: booked online, confirmed automatically.'),
+       ('swap','Automation and integrations','WhatsApp, notifications, invoicing, reminders: the software does what you do by hand today.'),
+       ('doc','Websites','Clear, fast, multilingual. Like this one.')],
+ proof_eye='Already done', proof_h='We don’t promise it. We’ve already built it.', proof_p='Two platforms of our own, designed and developed from scratch: management system, app and everything in between. The same team will build your software.',
+ proofs=[('nutri','/assets/nutri/dash-agenda.webp','KAYAN Nutri','Multi-site management, a patient app, invoicing and WhatsApp for nutrition studios and clinics.','Discover KAYAN Nutri'),
+         ('fitness','/assets/fit/dash-home.webp','KAYAN Fitness','An app under the club’s brand and a staff dashboard: programs, classes, memberships and revenue.','Discover KAYAN Fitness')],
+ proof_b='Try a project live',
+ met_eye='How we work', met_h='Four steps, no surprises.',
+ steps=[('One call','Thirty minutes. You tell us how you work today, where you lose time, what you’d rather stop doing by hand.'),
+        ('A demo with your data','Before writing the product, we show you a version with your real data. You decide by looking, not imagining.'),
+        ('The product, in stages','We deliver one part at a time, usable immediately. Every stage has a price and a date, in writing.'),
+        ('We stay','Support, updates, changes when your work changes. One clear fee, no hidden costs.')],
  why_eye='Why Chiarea', why_h='Clarity is a design decision.', why_lead='The name comes from the Italian «chiaro», clear. Every screen, every email, every invoice we make has to be understood without explanation.',
  why=[('Clean interfaces','Few things per screen, the right ones. No endless menus.'),('Your brand, not ours','Apps and portals with your logo and your domain. Your client sees you.'),
-      ('Three languages','Italian, English and Arabic, in the product and in support.'),('Data in Europe','EU servers, daily backups, GDPR compliance for health data.')],
+      ('Solid technology','Flutter, Node.js, PostgreSQL: widespread and documented. The software stays yours.'),('Data in Europe','EU servers, daily backups, GDPR compliance.')],
 )
+
+TRY = {
+ 'it': dict(eye='Lo provi con il suo nome', pre='Ecco ', c='Colore', b='Provi tutto dal vivo', today='Oggi, giovedì 19 novembre',
+   nutri=dict(default='il suo studio', post=' dentro KAYAN Nutri.', p='Scriva il nome dello studio: il gestionale prende il suo nome e il suo colore. Nella pagina Progetti prova dal vivo un gestionale collegato alla sua app.', f='Nome dello studio', ph='Studio Rossi', day='La giornata',
+     rows=[('09:00','Alessia Mancini','Controllo · Studio 1','Confermata'),('10:00','Federica Lombardi','Prima visita · Studio 2','Confermata'),('11:00','Marco Bellini','Controllo · dall’app','Confermata')]),
+   fitness=dict(default='il suo club', post=' dentro KAYAN Fitness.', p='Scriva il nome del club: la dashboard prende il suo nome e il suo colore. Nella pagina Progetti prova dal vivo un gestionale collegato alla sua app.', f='Nome del club', ph='Olimpia Club', day='Le lezioni di oggi',
+     rows=[('07:30','Pilates','Sala 1 · 8 posti','Confermata'),('13:00','Functional','Sala 2 · 12 posti','Confermata'),('18:30','Yoga','Prenotata dall’app','Confermata')])),
+ 'en': dict(eye='Try it with your own name', pre='Here is ', c='Colour', b='Try everything live', today='Today, Thursday 19 November',
+   nutri=dict(default='your studio', post=' inside KAYAN Nutri.', p='Type your studio’s name: the system takes your name and your colour. On the Projects page you try a live system connected to its app.', f='Studio name', ph='Rossi Studio', day='The day',
+     rows=[('09:00','Alessia Mancini','Check-up · Room 1','Confirmed'),('10:00','Federica Lombardi','First visit · Room 2','Confirmed'),('11:00','Marco Bellini','Check-up · from the app','Confirmed')]),
+   fitness=dict(default='your club', post=' inside KAYAN Fitness.', p='Type your club’s name: the dashboard takes your name and your colour. On the Projects page you try a live system connected to its app.', f='Club name', ph='Olimpia Club', day='Today’s classes',
+     rows=[('07:30','Pilates','Room 1 · 8 spots','Confirmed'),('13:00','Functional','Room 2 · 12 spots','Confirmed'),('18:30','Yoga','Booked from the app','Confirmed')])),
+}
 
 C['it']['nutri'] = dict(
  title='KAYAN Nutri — Il gestionale per studi di nutrizione e cliniche, con l’app per il paziente | Chiarea',
@@ -359,7 +384,7 @@ C['it']['projects'] = dict(
  hints=['Il gestionale e il telefono sono collegati: quello che fa da una parte, appare dall’altra.','Il cliente ha ricevuto la richiesta sul telefono. Tocchi «Sì, ci sarò».','Confermato senza telefonate. Ora provi a scrivere su WhatsApp dal telefono.','Appuntamento confermato e messaggio riconosciuto: nessuna telefonata, niente da ricopiare.'],
  cases_h='Chi l’ha già fatto.',
  cases=[('nutri','nutri-oggi.jpg','KAYAN Nutri','Tre sedi, un’agenda sola.','3 sedi · 4 specialisti · WhatsApp condiviso'),('fitness','fit-panoramica.jpg','KAYAN Fitness','Il club sul telefono di ogni socio.','575 esercizi 3D · 11 corsi · app a nome del club')],
- case_next=('Su misura','Il prossimo potrebbe essere il suo.','Portale clienti, app, gestionale: partiamo da come lavora.'),
+ case_next=('Il tuo progetto','Il prossimo potrebbe essere il suo.','Portale clienti, app, gestionale: partiamo da come lavora.'),
  band_pre='Le va di vedere ', band_post=' con i dati veri?', band_p='Una demo con i suoi dati veri, il suo team, le sue sedi. Trenta minuti.', band_b='Prenota la demo',
 )
 C['en']['projects'] = dict(
@@ -382,7 +407,7 @@ C['en']['projects'] = dict(
  hints=['The dashboard and the phone are connected: what you do on one side appears on the other.','The client received the request on their phone. Tap “Yes, I’ll be there”.','Confirmed with no phone calls. Now try writing on WhatsApp from the phone.','Appointment confirmed and message recognised: no calls, nothing to copy over.'],
  cases_h='Who has already done it.',
  cases=[('nutri','nutri-oggi.jpg','KAYAN Nutri','Three sites, one agenda.','3 sites · 4 specialists · shared WhatsApp'),('fitness','fit-panoramica.jpg','KAYAN Fitness','The club on every member’s phone.','575 3D exercises · 11 classes · app in the club’s name')],
- case_next=('Custom software','The next one could be yours.','Client portal, app, management tool: we start from how you work.'),
+ case_next=('Your project','The next one could be yours.','Client portal, app, management tool: we start from how you work.'),
  band_pre='Would you like to see ', band_post=' with real data?', band_p='A demo with your real data, your team, your sites. Thirty minutes.', band_b='Book the demo',
 )
 
@@ -547,52 +572,64 @@ def page_hero(t, lang, img=None, alt='', buttons=None):
 </div></section>'''
 
 # ---------------------------------------------------------------- pages
-def p_home(lang, t):
-    s = S[lang]
-    prods = ''.join(f'<a class="card{" dark" if i==2 else ""}" href="{href(lang,k)}"><div class="ico">{I[ic]}</div><h3>{h}</h3><p>{d}</p><span class="more">{m} →</span></a>' for i,(ic,k,h,d,m) in enumerate(t['prods']))
-    steps = ''.join(f'<div class="step"><p class="n">0{i+1}</p><h3>{h}</h3><p>{d}</p></div>' for i,(h,d) in enumerate(t['steps']))
-    why = ''.join(f'<div><h3>{h}</h3><p>{d}</p></div>' for h,d in t['why'])
-    strip = ''.join(f'<span>{x}</span>' for x in t['strip'])
+def try_teaser(lang, key):
+    g = TRY[lang]; t = g[key]
     cols = [('#2E8B7A','Salvia'),('#3F5873','Blu'),('#7A4E9E','Prugna'),('#C2410C','Terracotta'),('#1A1F26','Inchiostro')]
     sws = ''.join(f'<button type="button" class="sw{" on" if i==0 else ""}" data-color="{c}" style="background:{c}" aria-label="{n}"></button>' for i,(c,n) in enumerate(cols))
-    rows = ''.join(f'<div class="vrow"><span class="vt">{h}</span><span><b>{n}</b><br><span class="vs">{d}</span></span><span class="vst ok">{st}</span></div>' for h,n,d,st in t['try_rows'])
-    teaser = f'''
+    rows = ''.join(f'<div class="vrow"><span class="vt">{h}</span><span><b>{n}</b><br><span class="vs">{d}</span></span><span class="vst ok">{st}</span></div>' for h,n,d,st in t['rows'])
+    return f"""
 <section class="section studio teaser" id="studio"><div class="wrap">
   <div class="cfg">
-    <div class="cfg-copy"><p class="eyebrow">{t['try_eye']}</p><h2>{t['try_pre']}<span class="acc" data-name>{t['try_default']}</span>{t['try_post']}</h2><p class="lead muted">{t['try_p']}</p>
+    <div class="cfg-copy"><p class="eyebrow">{g['eye']}</p><h2>{g['pre']}<span class="acc" data-name>{t['default']}</span>{t['post']}</h2><p class="lead muted">{t['p']}</p>
       <div class="cfg-form card">
-        <label class="full"><span>{t['try_f']}</span><input id="studioName" type="text" placeholder="{t['try_ph']}" autocomplete="organization" maxlength="32"></label>
-        <div class="swatches full"><span>{t['try_c']}</span><div>{sws}</div></div>
+        <label class="full"><span>{t['f']}</span><input id="studioName" type="text" placeholder="{t['ph']}" autocomplete="organization" maxlength="32"></label>
+        <div class="swatches full"><span>{g['c']}</span><div>{sws}</div></div>
       </div>
-      <p><a class="btn" href="{href(lang,'projects')}">{t['try_b']} →</a></p></div>
+      <p><a class="btn" href="{href(lang,'projects')}">{g['b']} →</a></p></div>
     <div class="dash">
-      <div class="dash-head"><span class="ini" data-initial>{t['try_default'].split()[-1][0].upper()}</span><div><b data-name>{t['try_default']}</b><span class="muted" data-cityline>{t['try_today']}</span></div></div>
-      <div class="day"><div class="day-head"><b>{t['try_day']}</b></div>{rows}</div>
+      <div class="dash-head"><span class="ini" data-initial>{t['default'].split()[-1][0].upper()}</span><div><b data-name>{t['default']}</b><span class="muted" data-cityline>{g['today']}</span></div></div>
+      <div class="day"><div class="day-head"><b>{t['day']}</b></div>{rows}</div>
     </div>
   </div>
-</div></section>'''
-    body = f'''
-<section class="hero"><div class="wrap">
-  <div class="hero-copy"><p class="eyebrow">{t['eyebrow']}</p><h1>{t['h1']}</h1><p class="lead muted">{t['lead']}</p>
-    <div class="hero-actions"><a class="btn" href="{href(lang,'contact')}">{t['b1']}</a><a class="btn ghost" href="#prodotti">{t['b2']}</a></div></div>
-  <div class="hero-mark" aria-hidden="true">{MARK.format(sw=1.4)}</div>
+</div></section>"""
+
+def p_home(lang, t):
+    stats = ''.join(f'<div><p class="n">{n}</p><p>{d}</p></div>' for n,d in t['stats'])
+    what = ''.join(f'<div class="hm-card"><span class="hm-ico">{icon(NX_ICONS[ic], 22, 1.6)}</span><h3>{h}</h3><p>{d}</p></div>' for ic,h,d in t['what'])
+    proofs = ''.join(f'<a class="hm-proof" href="{href(lang,k)}"><div class="hm-proof-shot"><img src="{img}" alt="{esc(h)}" loading="lazy" decoding="async"></div><div class="hm-proof-copy"><h3>{h}</h3><p>{d}</p><span class="more">{m} →</span></div></a>' for k,img,h,d,m in t['proofs'])
+    steps = ''.join(f'<div class="step"><p class="n">0{i+1}</p><h3>{h}</h3><p>{d}</p></div>' for i,(h,d) in enumerate(t['steps']))
+    why = ''.join(f'<div><h3>{h}</h3><p>{d}</p></div>' for h,d in t['why'])
+    a = t['art_alt']
+    body = f"""
+<section class="hm-hero"><div class="wrap">
+  <div class="hm-hero-copy"><p class="hm-eye"><span class="dot"></span>{t['eyebrow']}</p><h1>{t['h1']}</h1><p class="hm-lead">{t['lead']}</p>
+    <div class="hero-actions"><a class="btn light" href="{href(lang,'contact')}">{t['b1']}</a><a class="btn ghost-light" href="{href(lang,'projects')}">{t['b2']}</a></div></div>
+  <div class="hm-art">
+    <img class="hm-a1" src="/assets/fit/dash-home.webp" alt="{esc(a[0])}" width="1200" height="789" fetchpriority="high">
+    <div class="nx-browser hm-a2"><div class="nx-bar" aria-hidden="true"><i></i><i></i><i></i></div><img src="/assets/nutri/dash-conferme.webp" alt="{esc(a[1])}" width="1400" height="695"></div>
+    <img class="hm-a3" src="/assets/fit/app-home.webp" alt="{esc(a[2])}" width="560" height="1184">
+  </div>
+</div>
+<div class="wrap"><div class="hm-stats">{stats}</div></div></section>
+<section class="section" id="cosa"><div class="wrap">
+  <div class="hm-head"><div class="section-head"><p class="eyebrow">{t['what_eye']}</p><h2>{t['what_h']}</h2></div><p class="lead muted">{t['what_p']}</p></div>
+  <div class="hm-grid">{what}</div>
 </div></section>
-<div class="strip"><div class="wrap">{strip}</div></div>
-{teaser}
-<section class="section" id="prodotti"><div class="wrap">
-  <div class="section-head"><p class="eyebrow">{t['prod_eye']}</p><h2>{t['prod_h']}</h2></div>
-  <div class="grid3">{prods}</div>
+<section class="section hm-proofs"><div class="wrap">
+  <div class="hm-head"><div class="section-head"><p class="eyebrow">{t['proof_eye']}</p><h2>{t['proof_h']}</h2></div><p class="lead">{t['proof_p']}</p></div>
+  <div class="hm-proof-grid">{proofs}</div>
+  <p><a class="btn light" href="{href(lang,'projects')}">{t['proof_b']} →</a></p>
 </div></section>
 <section class="section tinta"><div class="wrap">
   <div class="section-head"><p class="eyebrow">{t['met_eye']}</p><h2>{t['met_h']}</h2></div>
-  <div class="steps">{steps}</div>
+  <div class="steps four">{steps}</div>
 </div></section>
 <section class="section why"><div class="wrap">
   <div class="why-copy"><p class="eyebrow">{t['why_eye']}</p><h2>{t['why_h']}</h2><p class="lead muted">{t['why_lead']}</p></div>
   <div class="why-list">{why}</div>
 </div></section>
-{band(lang)}'''
-    return shell(lang,'home',t,body,'<script src="/js/projects.js" defer></script>')
+{band(lang)}"""
+    return shell(lang,'home',t,body)
 
 def p_product(lang, key, t):
     chips = ''.join(f'<span>{c}</span>' for c in t['chips'])
@@ -618,28 +655,8 @@ def p_product(lang, key, t):
     return shell(lang,key,t,body)
 
 def p_custom(lang, t):
-    what = ''.join(f'<div class="card"><h3>{h}</h3><p>{d}</p></div>' for h,d in t['what'])
-    how = ''.join(f'<div class="step"><p class="n">{n}</p><h3>{h}</h3><p>{d}</p></div>' for n,h,d in t['how'])
-    tech = ''.join(f'<li>{x}</li>' for x in t['tech'])
-    body = page_hero(t, lang, buttons=[f'<a class="btn" href="{href(lang,"contact")}">{t["b1"]}</a>'])
-    body += f'''
-<section class="section"><div class="wrap">
-  <div class="section-head"><h2>{t['what_h']}</h2></div>
-  <div class="grid4">{what}</div>
-</div></section>
-<section class="section tinta"><div class="wrap">
-  <div class="section-head"><h2>{t['how_h']}</h2></div>
-  <div class="steps four">{how}</div>
-</div></section>
-<section class="section why"><div class="wrap">
-  <div class="why-copy"><h2>{t['tech_h']}</h2><p class="lead muted">{t['tech_p']}</p></div>
-  <ul class="ticks">{tech}</ul>
-</div></section>
-<section class="section"><div class="wrap">
-  <div class="section-head"><h2>{t['case_h']}</h2><p class="muted">{t['case_p']}</p></div>
-</div></section>
-{band(lang)}'''
-    return shell(lang,'custom',t,body)
+    to = href(lang,'home')
+    return f'<!doctype html><html lang="{lang}"><head><meta charset="utf-8"><title>Chiarea</title><meta name="robots" content="noindex"><link rel="canonical" href="https://chiarea.com{to}"><meta http-equiv="refresh" content="0; url={to}"></head><body><a href="{to}">Chiarea</a></body></html>'
 
 def p_about(lang, t):
     vals = ''.join(f'<div><h3>{h}</h3><p>{d}</p></div>' for h,d in t['vals'])
@@ -744,7 +761,7 @@ f'''<section class="chaos"><div class="wrap">
 </div></section>
 <section class="section"><div class="wrap">
   <div class="section-head"><h2>{t['cases_h']}</h2></div>
-  <div class="cases">{cases}<a class="case dark" href="{href(lang,'custom')}"><div class="q">?</div><div><p class="eyebrow">{ce}</p><h3>{ch}</h3><p>{cd}</p></div></a></div>
+  <div class="cases">{cases}<a class="case dark" href="{href(lang,'contact')}"><div class="q">?</div><div><p class="eyebrow">{ce}</p><h3>{ch}</h3><p>{cd}</p></div></a></div>
 </div></section>
 <section class="band"><div class="wrap">
   <div><h2>{t['band_pre']}{nm}{t['band_post']}</h2><p>{t['band_p']}</p></div>
@@ -857,8 +874,8 @@ def p_fitness(lang, t):
   <div><p class="fx-k">{t['d_eye']}</p><h2>{t['d_h']}</h2><p>{t['d_p']}</p></div>
   <div class="band-actions"><a class="btn light" href="{href(lang,'contact')}">{t['d_b']}</a><a class="btn ghost-light" href="https://wa.me/{WA}" target="_blank" rel="noopener">{I['wa']}{S[lang]['wa_label']}</a></div>
 </div></section>'''
-    body = hero + giornata + provalo + moduli + demo
-    return shell(lang, 'fitness', t, body, '<script src="/js/fitness.js" defer></script>')
+    body = hero + giornata + provalo + moduli + try_teaser(lang,'fitness') + demo
+    return shell(lang, 'fitness', t, body, '<script src="/js/fitness.js" defer></script><script src="/js/projects.js" defer></script>')
 
 NX_ICONS = {
  'sun':'<path d="M12 16a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6l1.4 1.4M17 17l1.4 1.4M5.6 18.4L7 17M17 7l1.4-1.4"/>',
@@ -987,8 +1004,8 @@ def p_nutri(lang, t):
   <div><p class="fx-k">{t['d_eye']}</p><h2>{t['d_h']}</h2><p>{t['d_p']}</p></div>
   <div class="band-actions"><a class="btn light" href="{href(lang,'contact')}">{t['d_b']}</a><a class="btn ghost-light" href="https://wa.me/{WA}" target="_blank" rel="noopener">{I['wa']}{S[lang]['wa_label']}</a></div>
 </div></section>'''
-    body = '<div class="nx-page">' + hero + cerchio + provalo + moduli + demo + '</div>'
-    return shell(lang, 'nutri', t, body, '<script src="/js/nutri.js" defer></script>')
+    body = '<div class="nx-page">' + hero + cerchio + provalo + moduli + try_teaser(lang,'nutri') + demo + '</div>'
+    return shell(lang, 'nutri', t, body, '<script src="/js/nutri.js" defer></script><script src="/js/projects.js" defer></script>')
 
 BUILDERS = {'home':p_home,'fitness':p_fitness,'nutri':p_nutri,'projects':p_projects,'custom':p_custom,'about':p_about,'contact':p_contact,'privacy':p_privacy}
 
@@ -1016,6 +1033,6 @@ if __name__ == '__main__':
             print(f'{str(path.relative_to(ROOT)):32s} {path.stat().st_size:6d} B')
     if REL: sys.exit(0)
     # sitemap
-    urls = ''.join(f'<url><loc>https://chiarea.com/{p}</loc></url>' for k,(it,en) in PAGES.items() if k!='privacy' for p in (it,en))
+    urls = ''.join(f'<url><loc>https://chiarea.com/{p}</loc></url>' for k,(it,en) in PAGES.items() if k not in ('privacy','custom') for p in (it,en))
     (ROOT/'sitemap.xml').write_text(f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{urls}</urlset>')
     (ROOT/'robots.txt').write_text('User-agent: *\nAllow: /\nSitemap: https://chiarea.com/sitemap.xml\n')

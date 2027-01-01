@@ -638,3 +638,50 @@ i.studio{background:var(--ink)}i.paziente{background:#fff;border:1.5px solid var
 .about-facts p:first-child{font-size:12px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:#7FC4B5}
 .about-facts p:last-child{font-size:24px;font-weight:300;letter-spacing:-.01em;color:var(--carta)}
 @media (max-width:900px){.about-facts{padding:28px 26px}}
+
+/* ---------------------------------------------------------------- Home · software house */
+.hm-hero{background:var(--ink);color:var(--carta);overflow:hidden}
+.hm-hero>.wrap:first-child{display:grid;grid-template-columns:1.02fr 1fr;gap:56px;align-items:center;padding-top:96px;padding-bottom:72px}
+.hm-hero-copy{display:flex;flex-direction:column;gap:28px}
+.hm-eye{display:flex;align-items:center;gap:10px;font-size:13px;font-weight:500;letter-spacing:.18em;text-transform:uppercase;color:#7FC4B5}
+.hm-hero h1{color:var(--carta);font-size:clamp(38px,4.3vw,60px);line-height:1.03;letter-spacing:-.03em}
+.hm-hero h1 span{color:#7FC4B5;display:block}
+.hm-hero .hero-actions{gap:12px}.hm-hero .btn{padding-left:24px;padding-right:24px}
+.hm-lead{font-size:19px;line-height:1.6;color:#C9D1CE;max-width:540px}
+.hm-art{position:relative;aspect-ratio:600/540}
+.hm-art::before{content:"";position:absolute;inset:-10% -20% -10% 0;background:radial-gradient(closest-side,rgba(46,139,122,.38),transparent 72%)}
+.hm-a1{position:absolute;left:0;top:2%;width:88%;height:auto;filter:drop-shadow(0 30px 50px rgba(0,0,0,.45))}
+.hm-a2{position:absolute;right:-2%;top:50%;width:70%;box-shadow:0 30px 60px rgba(0,0,0,.5)}
+.hm-a3{position:absolute;left:4%;top:30%;width:26%;height:auto;filter:drop-shadow(0 28px 40px rgba(0,0,0,.55))}
+.hm-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px;border-top:1px solid #333B45;padding:32px 0 44px}
+.hm-stats div{display:flex;flex-direction:column;gap:6px}
+.hm-stats .n{font-size:40px;font-weight:300;letter-spacing:-.02em;color:var(--carta);line-height:1}
+.hm-stats p:last-child{font-size:15px;line-height:1.45;color:#AEB8B5}
+.hm-head{display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:48px;align-items:end}
+.hm-head .lead{font-size:17px;line-height:1.6}
+.hm-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.hm-card{background:var(--bianco);border:1px solid var(--linea);border-radius:22px;padding:30px;display:flex;flex-direction:column;gap:14px;transition:border-color .2s,transform .2s}
+.hm-card:hover{border-color:var(--ink);transform:translateY(-2px)}
+.hm-card h3{font-size:21px;font-weight:500}
+.hm-card p{font-size:16px;line-height:1.55;color:var(--grigio)}
+.hm-ico{width:46px;height:46px;border-radius:14px;background:var(--ink);color:var(--carta);display:flex;align-items:center;justify-content:center}
+.hm-proofs{background:var(--ink);color:var(--carta)}
+.hm-proofs h2{color:var(--carta)}.hm-proofs .eyebrow{color:#7FC4B5}.hm-proofs .lead{color:#C9D1CE}
+.hm-proof-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.hm-proof{background:#232A33;border:1px solid #333B45;border-radius:24px;overflow:hidden;color:var(--carta);display:flex;flex-direction:column;transition:border-color .2s}
+.hm-proof:hover{border-color:#7FC4B5}
+.hm-proof-shot{aspect-ratio:16/10;background:#E9EEEC;overflow:hidden;display:flex;align-items:flex-start;justify-content:center;padding:28px 28px 0}
+.hm-proof-shot img{width:100%;height:auto;display:block;border-radius:10px 10px 0 0;box-shadow:0 18px 40px rgba(17,36,43,.22)}
+.hm-proof-copy{padding:28px 30px 30px;display:flex;flex-direction:column;gap:10px}
+.hm-proof-copy h3{font-size:24px;font-weight:400;color:var(--carta)}
+.hm-proof-copy p{font-size:16px;line-height:1.55;color:#C9D1CE}
+.hm-proof .more{color:#7FC4B5;font-weight:500;font-size:15px;margin-top:6px}
+@media (max-width:999px){
+  .hm-hero>.wrap:first-child{grid-template-columns:1fr;padding-top:56px}
+  .hm-a2{right:0}
+  .hm-stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .hm-head{grid-template-columns:1fr;gap:16px}
+  .hm-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .hm-proof-grid{grid-template-columns:1fr}
+}
+@media (max-width:640px){.hm-grid{grid-template-columns:1fr}.hm-stats .n{font-size:32px}}
