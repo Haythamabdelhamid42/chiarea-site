@@ -44,12 +44,12 @@ NAV = ['nutri','fitness','projects','about','contact']
 # ---------------------------------------------------------------- shared copy
 S = {
  'it': dict(cta='Parliamone', nav={'nutri':'KAYAN Nutri','fitness':'KAYAN Fitness','projects':'Progetti','custom':'Su misura','about':'Chi siamo','contact':'Contatti','privacy':'Privacy e cookie'},
-            foot_copy='© 2027 Chiarea · chiarea.com', foot_note='Software su misura per aziende di ogni settore.', foot_places=('Italia','Egitto','Emirati'), foot_cols=('Prodotti','Chiarea','Contatti'), foot_city='Roma',
+            foot_copy='© 2027 Chiarea · chiarea.com', foot_note='Software su misura per aziende di ogni settore.', foot_places=('Italia','Emirati'), foot_cols=('Prodotti','Chiarea','Contatti'), foot_city='Roma',
             band_eye='Il primo passo', band_trust=('Risposta entro un giorno','Italiano, inglese, arabo','Nessun impegno'),
             band_h='Parliamone. <span class="acc">Trenta minuti bastano.</span>', band_p='Una chiamata senza impegno per capire se possiamo aiutarti.', band_b='Prenota una chiamata',
             wa_label='Scrivici su WhatsApp', other='EN', this='IT', lang='it', dir='', olang='en'),
  'en': dict(cta='Let’s talk', nav={'nutri':'KAYAN Nutri','fitness':'KAYAN Fitness','projects':'Projects','custom':'Custom software','about':'About','contact':'Contact','privacy':'Privacy & cookies'},
-            foot_copy='© 2027 Chiarea · chiarea.com', foot_note='Custom software for companies in every sector.', foot_places=('Italy','Egypt','UAE'), foot_cols=('Products','Chiarea','Contact'), foot_city='Rome, Italy',
+            foot_copy='© 2027 Chiarea · chiarea.com', foot_note='Custom software for companies in every sector.', foot_places=('Italy','UAE'), foot_cols=('Products','Chiarea','Contact'), foot_city='Rome, Italy',
             band_eye='The first step', band_trust=('Reply within a day','Italian, English, Arabic','No obligation'),
             band_h='Let’s talk. <span class="acc">Thirty minutes is enough.</span>', band_p='A no-obligation call to see whether we can help.', band_b='Book a call',
             wa_label='Write to us on WhatsApp', other='IT', this='EN', lang='en', dir='en/', olang='it'),
@@ -60,7 +60,7 @@ C = {'it': {}, 'en': {}}
 
 C['it']['home'] = dict(
  title='Chiarea — Software su misura per le aziende', desc='Chiarea progetta e sviluppa software su misura per aziende di ogni settore: gestionali, app mobili, piattaforme web, portali clienti e automazioni.',
- eyebrow='Software house · Italia · Egitto · Emirati', h1='Il software che serve alla tua azienda. <span>Lo costruiamo noi.</span>',
+ eyebrow='Software house · Italia · Emirati', h1='Il software che serve alla tua azienda. <span>Lo costruiamo noi.</span>',
  lead='Gestionali, app mobili, piattaforme web, portali per i clienti, automazioni. Progettiamo e sviluppiamo software su misura per aziende di ogni settore: dall’idea al lancio, e dopo.',
  b1='Parliamo del tuo progetto', b2='Guarda cosa abbiamo costruito',
  art_alt=('Dashboard gestionale realizzata da Chiarea','Agenda multi-sede realizzata da Chiarea','App mobile realizzata da Chiarea'),
@@ -87,7 +87,7 @@ C['it']['home'] = dict(
 )
 C['en']['home'] = dict(
  title='Chiarea — Custom software for businesses', desc='Chiarea designs and builds custom software for companies in every sector: management systems, mobile apps, web platforms, client portals and automation.',
- eyebrow='Software house · Italy · Egypt · UAE', h1='The software your company needs. <span>We build it.</span>',
+ eyebrow='Software house · Italy · UAE', h1='The software your company needs. <span>We build it.</span>',
  lead='Management systems, mobile apps, web platforms, client portals, automation. We design and build custom software for companies in every sector: from the idea to launch, and beyond.',
  b1='Let’s talk about your project', b2='See what we’ve built',
  art_alt=('Management dashboard built by Chiarea','Multi-site agenda built by Chiarea','Mobile app built by Chiarea'),
@@ -495,23 +495,23 @@ C['en']['custom'] = dict(
 )
 
 C['it']['about'] = dict(
- title='Chi siamo — Chiarea', desc='Chiarea: prodotti software e progetti su misura, pensati e costruiti in casa tra l’Italia e l’Egitto.',
+ title='Chi siamo — Chiarea', desc='Chiarea: prodotti software e progetti su misura, pensati e costruiti in casa tra l’Italia e gli Emirati.',
  eyebrow='Chi siamo', h1='Una piccola società, che fa poche cose e le fa chiare.',
  lead='Chiarea nasce nel 2026 dall’esperienza di KAYAN: anni passati a costruire gestionali e app per palestre, studi di nutrizione e cliniche, ascoltando chi li usa ogni giorno.',
  name='Un team piccolo, che fa tutto in casa.', role='Chi c’è dietro',
- facts=[('In casa','Design, sviluppo e assistenza'),('Tre lingue','Italiano, inglese, arabo'),('Tra due paesi','Italia · Egitto')],
+ facts=[('In casa','Design, sviluppo e assistenza'),('Tre lingue','Italiano, inglese, arabo'),('Tra due paesi','Italia · Emirati')],
  bio='Ogni prodotto Chiarea nasce e cresce nello stesso team: parliamo con chi lo userà, disegniamo le schermate, scriviamo il codice e restiamo accanto allo studio o alla palestra dopo il lancio. Nessun passaggio di mano, nessun fornitore in mezzo.',
- team_h='Il team', team_p='Sviluppo, design e assistenza lavorano insieme tra l’Italia e l’Egitto; per l’Italia c’è un responsabile commerciale dedicato.',
+ team_h='Il team', team_p='Sviluppo, design e assistenza lavorano insieme tra l’Italia e gli Emirati; per l’Italia c’è un responsabile commerciale dedicato.',
  val_h='In cosa crediamo', vals=[('Chiaro batte completo','Meglio una funzione che si capisce di dieci che si cercano.'),('Il tuo marchio','Il software è tuo: il tuo logo, il tuo dominio, i tuoi clienti.'),('Vicini','Rispondiamo su WhatsApp, in italiano, inglese o arabo. Anche la sera.'),('Senza sorprese','Prezzi e date per iscritto, prima di cominciare.')],
 )
 C['en']['about'] = dict(
- title='About — Chiarea', desc='Chiarea: software products and custom projects, designed and built in-house between Italy and Egypt.',
+ title='About — Chiarea', desc='Chiarea: software products and custom projects, designed and built in-house between Italy and the UAE.',
  eyebrow='About', h1='A small company that does few things, and does them clearly.',
  lead='Chiarea was born in 2026 out of the KAYAN experience: years spent building management software and apps for gyms, nutrition studios and clinics, listening to the people who use them every day.',
  name='A small team that does everything in-house.', role='Who’s behind it',
- facts=[('In-house','Design, development and support'),('Three languages','Italian, English, Arabic'),('Two countries','Italy · Egypt')],
+ facts=[('In-house','Design, development and support'),('Three languages','Italian, English, Arabic'),('Two countries','Italy · UAE')],
  bio='Every Chiarea product is born and grows within the same team: we talk to the people who will use it, design the screens, write the code and stay with the studio or gym after launch. No hand-offs, no suppliers in between.',
- team_h='The team', team_p='Development, design and support work together between Italy and Egypt; Italy has a dedicated sales lead.',
+ team_h='The team', team_p='Development, design and support work together between Italy and the UAE; Italy has a dedicated sales lead.',
  val_h='What we believe', vals=[('Clear beats complete','One feature you understand beats ten you have to look for.'),('Your brand','The software is yours: your logo, your domain, your clients.'),('Close by','We answer on WhatsApp, in Italian, English or Arabic. Evenings too.'),('No surprises','Prices and dates in writing, before we start.')],
 )
 
