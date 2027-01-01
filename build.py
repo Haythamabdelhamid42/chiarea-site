@@ -44,11 +44,11 @@ NAV = ['nutri','fitness','projects','custom','about','contact']
 # ---------------------------------------------------------------- shared copy
 S = {
  'it': dict(cta='Parliamone', nav={'nutri':'KAYAN Nutri','fitness':'KAYAN Fitness','projects':'Progetti','custom':'Su misura','about':'Chi siamo','contact':'Contatti','privacy':'Privacy e cookie'},
-            foot_copy='© 2026 Chiarea · chiarea.com', foot_note='Software per studi, professionisti e piccole imprese. Italia · Egitto · Emirati.',
+            foot_copy='© 2026 Chiarea · chiarea.com', foot_note='Software su misura per aziende di ogni settore. Italia · Egitto · Emirati.',
             band_h='Parliamone. Trenta minuti bastano.', band_p='Una chiamata senza impegno per capire se possiamo aiutarti.', band_b='Prenota una chiamata',
             wa_label='Scrivici su WhatsApp', other='EN', this='IT', lang='it', dir='', olang='en'),
  'en': dict(cta='Let’s talk', nav={'nutri':'KAYAN Nutri','fitness':'KAYAN Fitness','projects':'Projects','custom':'Custom software','about':'About','contact':'Contact','privacy':'Privacy & cookies'},
-            foot_copy='© 2026 Chiarea · chiarea.com', foot_note='Software for practices, professionals and small businesses. Italy · Egypt · UAE.',
+            foot_copy='© 2026 Chiarea · chiarea.com', foot_note='Custom software for companies in every sector. Italy · Egypt · UAE.',
             band_h='Let’s talk. Thirty minutes is enough.', band_p='A no-obligation call to see whether we can help.', band_b='Book a call',
             wa_label='Write to us on WhatsApp', other='IT', this='EN', lang='en', dir='en/', olang='it'),
 }
@@ -57,11 +57,11 @@ S = {
 C = {'it': {}, 'en': {}}
 
 C['it']['home'] = dict(
- title='Chiarea — Software che si capisce al primo sguardo', desc='Gestionali e app su misura per studi medici, nutrizionisti, personal trainer e piccole imprese. Chiarea: software chiaro, con il tuo marchio.',
- eyebrow='Software per studi e professionisti', h1='Software che si capisce al primo sguardo.',
- lead='Gestionali e app su misura per studi medici, nutrizionisti, personal trainer e piccole imprese. Pensati per chi non ha tempo da perdere con la tecnologia.',
+ title='Chiarea — Software che si capisce al primo sguardo', desc='Gestionali, app e piattaforme web su misura per aziende di ogni settore. Chiarea: software chiaro, con il tuo marchio.',
+ eyebrow='Software su misura per le aziende', h1='Software che si capisce al primo sguardo.',
+ lead='Gestionali, app e piattaforme web su misura per aziende di ogni settore. Progettati intorno al modo in cui lavori, con il tuo marchio, e seguiti da noi anche dopo il lancio.',
  b1='Prenota una chiamata', b2='Vedi i prodotti',
- strip=['Studi medici e cliniche','Nutrizionisti','Personal trainer e palestre','Piccole imprese','Italia · Egitto · Emirati'],
+ strip=['Gestionali','App mobili','Piattaforme web','Con il tuo marchio','Italia · Egitto · Emirati'],
  prod_eye='Prodotti', prod_h='Due prodotti pronti. E tutto il resto su misura.',
  prods=[('cal','nutri','KAYAN Nutri','Il gestionale per studi di nutrizione e cliniche: agenda, cartella paziente, piani, documenti, fatture e un’app per il paziente con il marchio dello studio.','Scopri KAYAN Nutri'),
         ('pulse','fitness','KAYAN Fitness','L’app per personal trainer e palestre: schede, esercizi in 3D, progressi del cliente e una dashboard per chi allena.','Scopri KAYAN Fitness'),
@@ -78,11 +78,11 @@ C['it']['home'] = dict(
       ('Tre lingue','Italiano, inglese e arabo, nel prodotto e nell’assistenza.'),('Dati in Europa','Server in UE, backup quotidiani, conformità GDPR per i dati sanitari.')],
 )
 C['en']['home'] = dict(
- title='Chiarea — Software you understand at first glance', desc='Custom management software and apps for medical practices, nutritionists, personal trainers and small businesses. Chiarea: clear software, under your brand.',
- eyebrow='Software for practices and professionals', h1='Software you understand at first glance.',
- lead='Custom management software and apps for medical practices, nutritionists, personal trainers and small businesses. Built for people who have no time to waste on technology.',
+ title='Chiarea — Software you understand at first glance', desc='Management software, apps and web platforms, custom-built for companies in every sector. Chiarea: clear software, under your brand.',
+ eyebrow='Custom software for businesses', h1='Software you understand at first glance.',
+ lead='Management software, apps and web platforms, custom-built for companies in every sector. Designed around the way you work, under your brand, and supported by us after launch.',
  b1='Book a call', b2='See the products',
- strip=['Medical practices and clinics','Nutritionists','Personal trainers and gyms','Small businesses','Italy · Egypt · UAE'],
+ strip=['Management software','Mobile apps','Web platforms','Under your brand','Italy · Egypt · UAE'],
  prod_eye='Products', prod_h='Two ready-made products. Everything else, made to measure.',
  prods=[('cal','nutri','KAYAN Nutri','Practice management for nutrition studios and clinics: agenda, patient records, plans, documents, invoicing and a patient app under the studio’s own brand.','Discover KAYAN Nutri'),
         ('pulse','fitness','KAYAN Fitness','The app for personal trainers and gyms: programs, 3D exercises, client progress and a dashboard for the coach.','Discover KAYAN Fitness'),
