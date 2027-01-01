@@ -107,9 +107,9 @@ C['it']['nutri'] = dict(
  lead='Il gestionale per lo studio e un’app con il suo marchio per il paziente. Quello che lo studio scrive arriva nell’app; quello che il paziente fa arriva nella scheda.',
  b1='Segua il giro di una visita', b2='Lo provi qui',
  facts=[('Per lo studio','Gestionale dal browser'),('Per il paziente','App con il marchio dello studio'),('Per la clinica','Un portale dedicato')],
- badge_dash='Il gestionale dello studio', badge_link_h='Collegati', badge_link_p='Il paziente spunta il pranzo: lo studio lo ritrova nel diario della scheda.',
- badge_video='L’app in 15 secondi', video_alt='L’app del paziente: Oggi, Nutrizione, Acqua e peso, Conferma, Visite',
- hero_dash_alt='Gestionale KAYAN Nutri: la giornata e il pannello «Da gestire»',
+ badge_dash='Il gestionale dello studio', badge_link_h='Collegati', badge_link_p='«Sì, ci sarò» nell’app: spunta verde in agenda.',
+ badge_video='L’app in 15 secondi', video_alt='L’app del paziente: Conferma, Oggi, Nutrizione, Acqua e peso, Visite',
+ hero_dash_alt='Gestionale KAYAN Nutri: agenda dello studio con le conferme di domani', hero_req_alt='Gestionale KAYAN Nutri: richieste di visita dai pazienti',
  c_eye='01 · Il giro di una visita', c_h='Un dato solo, due schermi.',
  c_p='Segua Stefano, paziente dello studio, dal piano alla visita di controllo. Cinque passaggi: quello che fa uno, l’altro lo vede subito.',
  c_hint='Scorra: il giro avanza.', legend=('Lo studio','Il paziente'), actors={'studio':'Lo studio','paziente':'Il paziente'},
@@ -178,9 +178,9 @@ C['en']['nutri'] = dict(
  lead='Practice management for the studio and an app under its brand for the patient. What the studio writes reaches the app; what the patient does reaches the record.',
  b1='Follow one visit, start to finish', b2='Try it here',
  facts=[('For the studio','Management in the browser'),('For the patient','App under the studio’s brand'),('For the clinic','A dedicated portal')],
- badge_dash='The studio’s management system', badge_link_h='Connected', badge_link_p='The patient ticks off lunch: the studio finds it in the record’s diary.',
- badge_video='The app in 15 seconds', video_alt='The patient app: Today, Nutrition, Water and weight, Confirmation, Visits',
- hero_dash_alt='KAYAN Nutri: the day and the “To handle” panel',
+ badge_dash='The studio’s management system', badge_link_h='Connected', badge_link_p='“Yes, I’ll be there” in the app: a green tick in the agenda.',
+ badge_video='The app in 15 seconds', video_alt='The patient app: Confirmation, Today, Nutrition, Water and weight, Visits',
+ hero_dash_alt='KAYAN Nutri: the studio agenda with tomorrow’s confirmations', hero_req_alt='KAYAN Nutri: visit requests from patients',
  c_eye='01 · One visit, start to finish', c_h='One piece of data, two screens.',
  c_p='Follow Stefano, a patient of the studio, from the meal plan to his check-up. Five steps: what one side does, the other sees straight away.',
  c_hint='Scroll: the cycle moves on.', legend=('The studio','The patient'), actors={'studio':'The studio','paziente':'The patient'},
@@ -883,7 +883,7 @@ def p_nutri(lang, t):
     phone = lambda src, alt, cls='', extra='': f'<img class="{cls}" src="{src}" alt="{esc(alt)}" width="{PW}" height="{PH}" {extra}>'
     browser = lambda inner, cls='': f'<div class="nx-browser {cls}"><div class="nx-bar" aria-hidden="true"><i></i><i></i><i></i></div>{inner}</div>'
     facts = ''.join(f'<div><p class="fx-k">{k}</p><p>{v}</p></div>' for k, v in t['facts'])
-    loop = ['app-pranzo', 'app-acqua', 'app-conferma', 'app-visite']
+    loop = ['app-oggi', 'app-pranzo', 'app-acqua', 'app-visite']
     loop_imgs = ''.join(f'<img class="fx-loop" src="{F(n)}" alt="" width="{PW}" height="{PH}" style="animation-delay:{3*(i+1)}s" loading="lazy" decoding="async">' for i, n in enumerate(loop))
     hero = f'''<section class="fx-hero nx"><div class="wrap">
   <div class="fx-hero-copy">
@@ -895,12 +895,13 @@ def p_nutri(lang, t):
   </div>
   <div class="fx-hero-art nx-hero-art">
     <div class="fx-grid" aria-hidden="true"></div>
-    {browser(f'<img src="{F("dash-oggi")}" alt="{esc(t["hero_dash_alt"])}" width="1393" height="1000" fetchpriority="high">', 'nx-hero-dash')}
+    {browser(f'<img src="{F("dash-conferme")}" alt="{esc(t["hero_dash_alt"])}" width="1400" height="695" fetchpriority="high">', 'nx-hero-dash')}
+    <div class="nx-hero-req"><img src="{F('dash-richieste')}" alt="{esc(t['hero_req_alt'])}" width="1400" height="518" loading="lazy" decoding="async"></div>
     <div class="nx-phone nx-hero-phone" role="img" aria-label="{esc(t['video_alt'])}"><div class="nx-screen">
-      <img src="{F('app-oggi')}" alt="" width="{PW}" height="{PH}" fetchpriority="high">{loop_imgs}
+      <img src="{F('app-conferma')}" alt="" width="{PW}" height="{PH}" fetchpriority="high">{loop_imgs}
     </div></div>
-    <p class="fx-pill fx-pill-dash"><span class="dot"></span>{t['badge_dash']}</p>
-    <div class="fx-note"><p class="fx-k">{t['badge_link_h']}</p><p>{t['badge_link_p']}</p></div>
+    <p class="fx-pill fx-pill-dash nx-pill-dash"><span class="dot"></span>{t['badge_dash']}</p>
+    <p class="nx-hero-cap"><span class="fx-k">{t['badge_link_h']}</span>{t['badge_link_p']}</p>
     <p class="fx-pill fx-pill-video nx-pill-video"><span class="play" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12"><path d="M8 5 L19 12 L8 19 Z" fill="currentColor"/></svg></span>{t['badge_video']}</p>
   </div>
 </div></section>'''
