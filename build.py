@@ -44,12 +44,14 @@ NAV = ['nutri','fitness','projects','about','contact']
 # ---------------------------------------------------------------- shared copy
 S = {
  'it': dict(cta='Parliamone', nav={'nutri':'KAYAN Nutri','fitness':'KAYAN Fitness','projects':'Progetti','custom':'Su misura','about':'Chi siamo','contact':'Contatti','privacy':'Privacy e cookie'},
-            foot_copy='© 2026 Chiarea · chiarea.com', foot_note='Software su misura per aziende di ogni settore. Italia · Egitto · Emirati.',
-            band_h='Parliamone. Trenta minuti bastano.', band_p='Una chiamata senza impegno per capire se possiamo aiutarti.', band_b='Prenota una chiamata',
+            foot_copy='© 2027 Chiarea · chiarea.com', foot_note='Software su misura per aziende di ogni settore.', foot_places=('Italia','Egitto','Emirati'), foot_cols=('Prodotti','Chiarea','Contatti'), foot_city='Roma',
+            band_eye='Il primo passo', band_trust=('Risposta entro un giorno','Italiano, inglese, arabo','Nessun impegno'),
+            band_h='Parliamone. <span class="acc">Trenta minuti bastano.</span>', band_p='Una chiamata senza impegno per capire se possiamo aiutarti.', band_b='Prenota una chiamata',
             wa_label='Scrivici su WhatsApp', other='EN', this='IT', lang='it', dir='', olang='en'),
  'en': dict(cta='Let’s talk', nav={'nutri':'KAYAN Nutri','fitness':'KAYAN Fitness','projects':'Projects','custom':'Custom software','about':'About','contact':'Contact','privacy':'Privacy & cookies'},
-            foot_copy='© 2026 Chiarea · chiarea.com', foot_note='Custom software for companies in every sector. Italy · Egypt · UAE.',
-            band_h='Let’s talk. Thirty minutes is enough.', band_p='A no-obligation call to see whether we can help.', band_b='Book a call',
+            foot_copy='© 2027 Chiarea · chiarea.com', foot_note='Custom software for companies in every sector.', foot_places=('Italy','Egypt','UAE'), foot_cols=('Products','Chiarea','Contact'), foot_city='Rome, Italy',
+            band_eye='The first step', band_trust=('Reply within a day','Italian, English, Arabic','No obligation'),
+            band_h='Let’s talk. <span class="acc">Thirty minutes is enough.</span>', band_p='A no-obligation call to see whether we can help.', band_b='Book a call',
             wa_label='Write to us on WhatsApp', other='IT', this='EN', lang='en', dir='en/', olang='it'),
 }
 
@@ -129,6 +131,24 @@ C['it']['home'].update(
  proofs=[('nutri','Salute · Studi e cliniche','KAYAN Nutri','Un gestionale multi-sede per lo studio e un’app con il suo marchio per il paziente, collegati tra loro.',['Gestionale web','App mobile','Fatturazione','WhatsApp','Portale clinica'],'Scopri KAYAN Nutri'),
          ('fitness','Fitness · Palestre e club','KAYAN Fitness','Un’app con il marchio del club per i soci e una dashboard per lo staff: un solo sistema, sempre allineato.',['Dashboard web','App mobile','Abbonamenti','Corsi e prenotazioni','Finanze'],'Scopri KAYAN Fitness')],
  next_h='Il prossimo potrebbe essere il tuo.', next_p='Prima di decidere, prova dal vivo un gestionale collegato alla sua app, con il nome della tua azienda.', next_b2='Parliamone',
+)
+C['it']['home'].update(
+ met_h='Quattro passi,<br class="hm-br"> nessuna sorpresa.', met_p='Sai sempre a che punto siamo: ogni tappa ha un prezzo e una data, per iscritto. Decidi guardando, non immaginando.',
+ st_l=dict(data='I tuoi dati', stage='Tappa', s1='consegnata', s2='in corso', s3='a data fissa', c1='Assistenza', c2='Aggiornamenti'),
+ steps=[('La chiamata','Una chiamata','Trenta minuti. Ci racconti come lavori oggi, dove perdi tempo, cosa vorresti non fare più a mano.'),
+        ('La demo','Una demo con i tuoi dati','Prima di scrivere il prodotto, ti mostriamo una versione con i tuoi dati veri.'),
+        ('Lo sviluppo','Il prodotto, a tappe','Consegniamo una parte alla volta, usabile da subito. Ogni tappa ha un prezzo e una data.'),
+        ('Il dopo','Restiamo','Assistenza, aggiornamenti, modifiche quando cambia il tuo lavoro. Un canone chiaro, senza costi nascosti.')],
+ why_h='Chiarezza è<br class="hm-br"> una scelta <span>di progetto.</span>',
+)
+C['en']['home'].update(
+ met_h='Four steps,<br class="hm-br"> no surprises.', met_p='You always know where we are: every stage has a price and a date, in writing. You decide by looking, not imagining.',
+ st_l=dict(data='Your data', stage='Stage', s1='delivered', s2='in progress', s3='fixed date', c1='Support', c2='Updates'),
+ steps=[('The call','One call','Thirty minutes. You tell us how you work today, where you lose time, what you’d rather stop doing by hand.'),
+        ('The demo','A demo with your data','Before writing the product, we show you a version with your real data.'),
+        ('The build','The product, in stages','We deliver one part at a time, usable immediately. Every stage has a price and a date.'),
+        ('Afterwards','We stay','Support, updates, changes when your work changes. One clear fee, no hidden costs.')],
+ why_h='Clarity is<br class="hm-br"> a design <span>decision.</span>',
 )
 C['en']['home'].update(
  h1='The software<br class="hm-br"> your company needs. <span>We build it.</span>',
@@ -547,7 +567,10 @@ def shell(lang, key, t, body, extra_head=''):
     it_href, en_href = href('it',key), href('en',key)
     this_href = it_href if lang=='it' else en_href
     other_href = en_href if lang=='it' else it_href
-    foot_links = ''.join(f'<a href="{href(lang,k)}">{s["nav"][k]}</a>' for k in NAV+['privacy'])
+    def _fl(keys):
+        return ''.join('<a href="' + href(lang,k) + '">' + s['nav'][k] + '</a>' for k in keys)
+    foot_places = ''.join('<span>' + x + '</span>' for x in s['foot_places'])
+    fc = s['foot_cols']
     return f'''<!doctype html>
 <html lang="{lang}">
 <head>
@@ -585,11 +608,12 @@ def shell(lang, key, t, body, extra_head=''):
 </main>
 <footer><div class="wrap">
   <div class="foot-top">
-    <div class="foot-brand"><a class="logo" href="{href(lang,'home')}">{MARK.format(sw=3)}<span>chiarea</span></a><p>{s['foot_note']}</p></div>
-    <nav class="foot-nav">{foot_links}</nav>
-    <div class="foot-contact"><a class="wa" href="https://wa.me/{WA}" target="_blank" rel="noopener">{I['wa']}+39 389 495 9526</a><a href="mailto:info@chiarea.com">info@chiarea.com</a></div>
+    <div class="foot-brand"><a class="logo" href="{href(lang,'home')}">{MARK.format(sw=3)}<span>chiarea</span></a><p>{s['foot_note']}</p><div class="foot-places">{foot_places}</div></div>
+    <nav class="foot-nav" aria-label="{fc[0]}"><p class="foot-k">{fc[0]}</p>{_fl(['nutri','fitness','projects'])}</nav>
+    <nav class="foot-nav" aria-label="{fc[1]}"><p class="foot-k">{fc[1]}</p>{_fl(['about','contact','privacy'])}</nav>
+    <div class="foot-contact"><p class="foot-k">{fc[2]}</p><a class="wa" href="https://wa.me/{WA}" target="_blank" rel="noopener">{I['wa']}+39 389 495 9526</a><a href="mailto:info@chiarea.com">info@chiarea.com</a><span>{s['foot_city']}</span></div>
   </div>
-  <div class="foot-bottom"><span>{s['foot_copy']}</span></div>
+  <div class="foot-bottom"><span>{s['foot_copy']}</span><span class="foot-lang"><a class="on" href="{this_href}">{s['this']}</a> · <a href="{other_href}" hreflang="{s['olang']}">{s['other']}</a></span></div>
 </div></footer>
 <script src="/js/site.js"></script>
 </body>
@@ -598,9 +622,12 @@ def shell(lang, key, t, body, extra_head=''):
 
 def band(lang):
     s = S[lang]
+    trust = ''.join('<span>' + x + '</span>' for x in s['band_trust'])
     return f'''<section class="band"><div class="wrap">
+  <p class="band-eye"><span class="dot"></span>{s['band_eye']}</p>
   <div><h2>{s['band_h']}</h2><p>{s['band_p']}</p></div>
   <div class="band-actions"><a class="btn light" href="{href(lang,'contact')}">{s['band_b']}</a><a class="btn ghost-light" href="https://wa.me/{WA}" target="_blank" rel="noopener">{I['wa']}{s['wa_label']}</a></div>
+  <div class="band-trust">{trust}</div>
 </div></section>'''
 
 def page_hero(t, lang, img=None, alt='', buttons=None):
@@ -666,6 +693,25 @@ _CHIP_ICONS = ('M5 12.5l4 4 10-10', 'M7 3.5h7l4 4v13H7zM14 3.5v4h4', 'M6 16V11a6
 _CHIP_SVG = [icon('<path d="'+d+'"/>', 16, 2) for d in _CHIP_ICONS]
 _SV_LAYOUT = [('gest','w7 tall',''),('ux','w5 tall',' dark'),('app','',''),('portal','',''),('cal','',''),('auto','w7 low',''),('site','w5 low','')]
 
+_WHY_ICONS = ('<rect x="3.5" y="4.5" width="17" height="15" rx="3"/><path d="M3.5 9.5h17M8 14h5"/>',
+              '<path d="M12 3.5l2.5 5 5.5.8-4 3.9.9 5.5-4.9-2.6-4.9 2.6.9-5.5-4-3.9 5.5-.8z"/>',
+              '<path d="M8.5 8L4.5 12l4 4M15.5 8l4 4-4 4M13.5 5.5l-3 13"/>',
+              '<path d="M12 3.5l7 2.8v5.2c0 4.3-2.9 7.6-7 9-4.1-1.4-7-4.7-7-9V6.3z"/><path d="M9 12l2.2 2.2L15 10.4"/>')
+_ST_CHECK = icon('<path d="M5 12.5l4 4 10-10"/>', 12, 2.6)
+
+def _st_art(i, L):
+    if i == 0:
+        return ('<div class="st-chat"><div class="a">' + _ln(90,'#C9D1CE') + _ln(60,'#C9D1CE') + '</div><div class="b">' + _ln(85,'#5B6670') + _ln(50,'#5B6670') + '</div><span class="st-pill">30 min</span></div>')
+    if i == 1:
+        rows = ''.join('<div class="st-row"><span></span>' + _ln(w,'#C9D1CE') + '</div>' for w in (70,52,64))
+        return '<div class="st-demo"><div class="sv-win">' + _SVBAR + '<div class="st-rows">' + rows + '</div></div><span class="st-tag">' + L['data'] + '</span></div>'
+    if i == 2:
+        out = ''
+        for n,(cls,lab) in enumerate((('ok',L['s1']),('now',L['s2']),('',L['s3']))):
+            out += '<div class="st-tp ' + cls + '"><span class="d">' + (_ST_CHECK if cls == 'ok' else '') + '</span><div><b>' + L['stage'] + ' ' + str(n+1) + '</b><i></i></div><small>' + lab + '</small></div>'
+        return '<div class="st-tappe">' + out + '</div>'
+    return '<div class="st-stay"><div class="ring"><span>7/7</span><i></i></div><div class="st-chips"><span>' + L['c1'] + '</span><span>' + L['c2'] + '</span></div></div>'
+
 def p_home(lang, t):
     stats = ''.join(f'<div><p class="n">{n}</p><p>{d}</p></div>' for n,d in t['stats'])
     chips = ''.join(f'<div class="hm-chip c{i+1}"><span class="ic">{_CHIP_SVG[i]}</span><span><b>{h}</b><small>{d}</small></span></div>' for i,(h,d) in enumerate(t['chips']))
@@ -683,8 +729,9 @@ def p_home(lang, t):
                    f'<img class="hm-case-ph" src="/assets/fit/app-home.webp" alt="{esc(t["case_alt"][3])}" width="560" height="1184" loading="lazy" decoding="async">')
         cases.append(f'<a class="hm-case {k}" href="{href(lang,k)}"><div class="hm-case-art"><div class="hm-case-scene">{art}</div><p class="hm-case-tag"><i></i>{sector}</p></div>'
                      f'<div class="hm-case-copy"><div class="hm-case-h"><h3>{h}</h3><p>{t["case_l"]} 0{i+1}</p></div><p>{d}</p><div class="hm-tags">{tg}</div><span class="more">{m} →</span></div></a>')
-    steps = ''.join(f'<div class="step"><p class="n">0{i+1}</p><h3>{h}</h3><p>{d}</p></div>' for i,(h,d) in enumerate(t['steps']))
-    why = ''.join(f'<div><h3>{h}</h3><p>{d}</p></div>' for h,d in t['why'])
+    steps = ''.join('<div class="hm-st' + (' dark' if i == 3 else '') + '"><div class="hm-st-top"><p>' + lab + '</p><p class="n">0' + str(i+1) + '</p></div><div class="hm-sv-art" aria-hidden="true">' + _st_art(i, t['st_l']) + '</div><div class="hm-sv-copy"><h3>' + h + '</h3><p>' + d + '</p></div></div>'
+                    for i,(lab,h,d) in enumerate(t['steps']))
+    why = ''.join('<div class="hm-why-card"><div class="hm-why-top"><span class="ic">' + icon(_WHY_ICONS[i], 21, 1.7) + '</span><p>0' + str(i+1) + '</p></div><h3>' + h + '</h3><p>' + d + '</p></div>' for i,(h,d) in enumerate(t['why']))
     body = f"""
 <section class="hm-hero">
 <div class="wrap hm-hero-copy"><p class="hm-eye"><span class="dot"></span>{t['eyebrow']}</p><h1>{t['h1']}</h1><p class="hm-lead">{t['lead']}</p>
@@ -713,12 +760,14 @@ def p_home(lang, t):
     <div class="hm-next-b"><a class="btn light" href="{href(lang,'projects')}">{t['proof_b']}</a><a class="btn ghost-light" href="{href(lang,'contact')}">{t['next_b2']}</a></div></div>
 </div></section>
 <section class="section tinta"><div class="wrap">
-  <div class="section-head"><p class="eyebrow">{t['met_eye']}</p><h2>{t['met_h']}</h2></div>
-  <div class="steps four">{steps}</div>
+  <div class="hm-head"><div class="section-head"><p class="eyebrow">{t['met_eye']}</p><h2>{t['met_h']}</h2></div><p class="lead muted">{t['met_p']}</p></div>
+  <div class="hm-steps">{steps}</div>
 </div></section>
-<section class="section why"><div class="wrap">
-  <div class="why-copy"><p class="eyebrow">{t['why_eye']}</p><h2>{t['why_h']}</h2><p class="lead muted">{t['why_lead']}</p></div>
-  <div class="why-list">{why}</div>
+<section class="section"><div class="wrap hm-why">
+  <div class="hm-why-panel"><div class="hm-why-mark" aria-hidden="true">{MARK.format(sw=2.2)}</div>
+    <p class="hm-eye"><span class="dot"></span>{t['why_eye']}</p>
+    <div><h2>{t['why_h']}</h2><p>{t['why_lead']}</p></div></div>
+  <div class="hm-why-list">{why}</div>
 </div></section>
 {band(lang)}"""
     return shell(lang,'home',t,body)
