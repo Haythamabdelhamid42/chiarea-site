@@ -1305,3 +1305,29 @@ html.bk-lock{overflow:hidden}
   .bk-bar.on{opacity:1;visibility:visible;transform:none}
   .nv-lock .bk-bar,.bk-lock .bk-bar{display:none}
 }
+/* chi siamo · il fondatore */
+.section .wrap.ab-founder{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:56px;align-items:center}
+.ab-f-card{position:relative;border-radius:30px;overflow:hidden;background:linear-gradient(180deg,#24564D 0%,#1F3F3B 55%,#1A1F26 100%);color:var(--carta);padding:36px;min-height:440px;display:flex;flex-direction:column;justify-content:space-between;align-items:flex-start;gap:32px}
+.ab-f-card::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.06) 1px,transparent 1px);background-size:48px 48px}
+.ab-f-card::after{content:"";position:absolute;left:10%;right:10%;top:-35%;height:90%;background:radial-gradient(closest-side,rgba(127,196,181,.4),transparent 70%)}
+.ab-f-card>*{position:relative;z-index:1}
+.ab-f-card .hm-why-mark{position:absolute;right:-70px;top:-70px;width:300px;height:300px;opacity:.14;color:var(--carta);z-index:0}
+.ab-f-card .hm-eye{border-color:rgba(255,255,255,.2)}
+.ab-f-id{display:flex;align-items:center;gap:20px}
+.ab-f-mono{width:104px;height:104px;border-radius:52px;background:var(--carta);color:var(--ink);font-size:36px;font-weight:300;letter-spacing:-.02em;display:flex;align-items:center;justify-content:center;flex:none;box-shadow:0 20px 40px rgba(0,0,0,.35)}
+.ab-f-id .n{font-size:32px;font-weight:300;letter-spacing:-.02em;line-height:1.1}
+.ab-f-id .r{font-size:15px;color:#7FC4B5;margin-top:6px}
+.ab-f-langs{display:flex;flex-wrap:wrap;gap:8px}
+.ab-f-langs span{padding:7px 13px;border-radius:999px;border:1px solid rgba(255,255,255,.22);font-size:13px;font-weight:500;color:#D6DEDC}
+.ab-f-copy{display:flex;flex-direction:column;gap:18px}
+.ab-f-copy h2 span{color:#23705F}
+.ab-f-copy .lead{font-size:18px;line-height:1.6}
+.ab-f-facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:6px}
+.ab-f-facts div{border-left:1px solid var(--linea);padding-left:16px;display:flex;flex-direction:column;gap:5px}
+.ab-f-facts p:first-child{font-size:11px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:#23705F}
+.ab-f-facts p:last-child{font-size:16px;line-height:1.35}
+.ab-f-b{display:flex;flex-wrap:wrap;gap:12px;margin-top:8px}
+.ab-f-b .btn{display:inline-flex;align-items:center;gap:9px}
+.ab-founder-sec+.section .wrap{padding-top:0}
+@media (max-width:999px){.section .wrap.ab-founder{grid-template-columns:1fr;gap:32px}.ab-f-card{min-height:340px}}
+@media (max-width:640px){.ab-f-card{padding:26px}.ab-f-mono{width:76px;height:76px;font-size:26px}.ab-f-id .n{font-size:26px}.ab-f-facts{grid-template-columns:1fr}}

@@ -644,6 +644,17 @@ C['en']['contact']['faq'] = [(C['en']['contact']['faq'][0][0], 'It depends on wh
 C['it']['contact'].update(desc='Prenota una chiamata di 30 minuti, scrivici su WhatsApp o mandaci un’email: rispondiamo entro un giorno lavorativo.')
 C['en']['contact'].update(desc='Book a 30-minute call, write to us on WhatsApp or send an email: we reply within one working day.')
 
+C['it']['about']['x']['founder'] = dict(eye='Il fondatore', name='Haytham Abdelhamid', role='Fondatore di Chiarea', langs=('Italiano','English','العربية'),
+  h='Chi ti risponde è chi ha costruito <span>il prodotto.</span>',
+  p1='Haytham Abdelhamid ha fondato Chiarea dopo aver ideato e costruito KAYAN Fitness e KAYAN Nutri: due piattaforme nate da zero, dal primo schizzo al prodotto in uso.',
+  p2='Segue ogni progetto in prima persona: ascolta come lavora il cliente, decide con lui cosa serve davvero e resta il riferimento anche dopo il lancio. Lavora tra l’Italia e gli Emirati, in italiano, inglese e arabo.',
+  facts=[('Ruolo','Fondatore'),('Ha costruito','KAYAN Fitness · KAYAN Nutri'),('Lavora in','Italiano · Inglese · Arabo')], b='Parla con Haytham')
+C['en']['about']['x']['founder'] = dict(eye='The founder', name='Haytham Abdelhamid', role='Founder of Chiarea', langs=('Italiano','English','العربية'),
+  h='The person who answers is the one who built <span>the product.</span>',
+  p1='Haytham Abdelhamid founded Chiarea after designing and building KAYAN Fitness and KAYAN Nutri: two platforms created from scratch, from the first sketch to a product in use.',
+  p2='He follows every project in person: he listens to how the client works, decides with them what is really needed and remains the point of contact after launch. He works between Italy and the UAE, in Italian, English and Arabic.',
+  facts=[('Role','Founder'),('He built','KAYAN Fitness · KAYAN Nutri'),('Works in','Italian · English · Arabic')], b='Talk to Haytham')
+
 # ---------------------------------------------------------------- helpers
 def esc(s): return html.escape(s, quote=True)
 
@@ -938,9 +949,16 @@ def p_about(lang, t):
     roles = ''.join('<div class="hm-why-card' + (' dark' if i == 3 else '') + '" data-rv style="--rv:' + str(i) + '"><div class="hm-why-top"><span class="ic">' + icon(_ROLE_ICONS[i], 21, 1.7) + '</span><p>0' + str(i+1) + '</p></div><h3>' + h + '</h3><p>' + d + '</p></div>' for i,(h,d) in enumerate(x['roles']))
     vals = ''.join('<div class="hm-why-card" data-rv style="--rv:' + str(i) + '"><div class="hm-why-top"><span class="ic">' + icon(_VAL_ICONS[i], 21, 1.7) + '</span><p>0' + str(i+1) + '</p></div><h3>' + h + '</h3><p>' + d + '</p></div>' for i,(h,d) in enumerate(t['vals']))
     places = ''.join('<span>' + p + '</span>' for p in s['foot_places'])
+    f = x['founder']
     body = ('<div class="pp"><section class="hm-hero pp-hero"><div class="wrap hm-hero-copy"><p class="hm-eye"><span class="dot"></span>' + t['eyebrow'] + '</p><h1>' + x['h1'] + '</h1><p class="hm-lead">' + x['lead'] + '</p></div>'
             '<div class="hm-stage-wrap"><div class="hm-stage ab-stage"><div class="hm-glow" aria-hidden="true"></div><div class="ab-facts">' + facts + '</div>'
             '<div class="ab-since"><b>2026</b><i></i><span>' + x['since'] + '</span></div></div></div></section>'
+            '<section class="section ab-founder-sec"><div class="wrap ab-founder"><div class="ab-f-card" data-rv><div class="hm-why-mark" aria-hidden="true">' + MARK.format(sw=2.2) + '</div>'
+            '<p class="hm-eye"><span class="dot"></span>' + f['eye'] + '</p><div class="ab-f-id"><span class="ab-f-mono" aria-hidden="true">HA</span><div><p class="n">' + f['name'] + '</p><p class="r">' + f['role'] + '</p></div></div>'
+            '<div class="ab-f-langs">' + ''.join('<span>' + l + '</span>' for l in f['langs']) + '</div></div>'
+            '<div class="ab-f-copy"><h2>' + f['h'] + '</h2><p class="lead">' + f['p1'] + '</p><p class="lead muted">' + f['p2'] + '</p>'
+            '<div class="ab-f-facts">' + ''.join('<div><p>' + k + '</p><p>' + v + '</p></div>' for k, v in f['facts']) + '</div>'
+            '<div class="ab-f-b">' + _book_btn(lang, f['b'], 'btn') + '<a class="btn ghost" href="https://wa.me/' + WA + '" target="_blank" rel="noopener">' + I['wa'] + s['wa_label'] + '</a></div></div></div></section>'
             '<section class="section"><div class="wrap"><div class="hm-head"><div class="section-head"><p class="eyebrow">' + t['role'] + '</p><h2>' + x['team_h'] + '</h2></div><p class="lead muted">' + x['team_lead'] + '</p></div>'
             '<div class="ab-roles">' + roles + '</div><div class="ab-where"><div>' + places + '</div><p>' + t['team_p'] + '</p></div></div></section>'
             '<section class="section tinta"><div class="wrap hm-why"><div class="hm-why-panel"><div class="hm-why-mark" aria-hidden="true">' + MARK.format(sw=2.2) + '</div><p class="hm-eye"><span class="dot"></span>' + t['val_h'] + '</p><div><h2>' + x['val_h'] + '</h2><p>' + x['val_p'] + '</p></div></div>'
