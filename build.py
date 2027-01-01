@@ -43,12 +43,12 @@ NAV = ['nutri','fitness','projects','about','contact']
 
 # ---------------------------------------------------------------- shared copy
 S = {
- 'it': dict(cta='Parliamone', nav={'nutri':'KAYAN Nutri','fitness':'KAYAN Fitness','projects':'Progetti','custom':'Su misura','about':'Chi siamo','contact':'Contatti','privacy':'Privacy e cookie'},
+ 'it': dict(cta='Parliamone', nv=dict(services='Servizi', menu='Menu', close='Chiudi', open_p='Apri i progetti', mega_h='Non lo promettiamo.<br>Lo abbiamo già costruito.', all='Tutti i progetti', live='Prova un progetto dal vivo', prods=(('nutri','Salute · Studi e cliniche','KAYAN Nutri','Gestionale multi-sede e app per il paziente.'),('fitness','Fitness · Palestre e club','KAYAN Fitness','App per i soci e dashboard per lo staff.'))), nav={'nutri':'KAYAN Nutri','fitness':'KAYAN Fitness','projects':'Progetti','custom':'Su misura','about':'Chi siamo','contact':'Contatti','privacy':'Privacy e cookie'},
             foot_copy='© 2027 Chiarea · chiarea.com', foot_note='Software su misura per aziende di ogni settore.', foot_places=('Italia','Emirati'), foot_cols=('Prodotti','Chiarea','Contatti'), foot_city='Roma',
             band_eye='Il primo passo', band_trust=('Risposta entro un giorno','Italiano, inglese, arabo','Nessun impegno'),
             band_h='Parliamone. <span class="acc">Trenta minuti bastano.</span>', band_p='Una chiamata senza impegno per capire se possiamo aiutarti.', band_b='Prenota una chiamata',
             wa_label='Scrivici su WhatsApp', other='EN', this='IT', lang='it', dir='', olang='en'),
- 'en': dict(cta='Let’s talk', nav={'nutri':'KAYAN Nutri','fitness':'KAYAN Fitness','projects':'Projects','custom':'Custom software','about':'About','contact':'Contact','privacy':'Privacy & cookies'},
+ 'en': dict(cta='Let’s talk', nv=dict(services='Services', menu='Menu', close='Close', open_p='Open projects', mega_h='We don’t promise it.<br>We’ve already built it.', all='All projects', live='Try a project live', prods=(('nutri','Health · Studios and clinics','KAYAN Nutri','Multi-site management and a patient app.'),('fitness','Fitness · Gyms and clubs','KAYAN Fitness','A member app and a staff dashboard.'))), nav={'nutri':'KAYAN Nutri','fitness':'KAYAN Fitness','projects':'Projects','custom':'Custom software','about':'About','contact':'Contact','privacy':'Privacy & cookies'},
             foot_copy='© 2027 Chiarea · chiarea.com', foot_note='Custom software for companies in every sector.', foot_places=('Italy','UAE'), foot_cols=('Products','Chiarea','Contact'), foot_city='Rome, Italy',
             band_eye='The first step', band_trust=('Reply within a day','Italian, English, Arabic','No obligation'),
             band_h='Let’s talk. <span class="acc">Thirty minutes is enough.</span>', band_p='A no-obligation call to see whether we can help.', band_b='Book a call',
@@ -561,6 +561,47 @@ def esc(s): return html.escape(s, quote=True)
 def href(lang, key):
     return '/' + PAGES[key][0 if lang=='it' else 1]
 
+_ARROW = '<span class="ar" aria-hidden="true">→</span>'
+_CHEV = icon('<path d="M6 9.5l6 6 6-6"/>', 14, 2)
+
+def _header(lang, key, this_href, other_href):
+    s = S[lang]; n = s['nv']; nav = s['nav']
+    home = href(lang,'home'); proj = href(lang,'projects'); contact = href(lang,'contact')
+    def on(k):
+        return ' class="on" aria-current="page"' if k == key else ''
+    lang_sw = '<span class="nv-lang"><a class="on" href="' + this_href + '">' + s['this'] + '</a> · <a href="' + other_href + '" hreflang="' + s['olang'] + '">' + s['other'] + '</a></span>'
+    cards = ''
+    chips = ''
+    for k, sector, name, desc in n['prods']:
+        if k == 'nutri':
+            scr = '<div class="nx-browser nv-scr"><div class="nx-bar" aria-hidden="true"><i></i><i></i><i></i></div><img src="/assets/nutri/dash-conferme.webp" alt="" width="1400" height="695" loading="lazy" decoding="async"></div>'
+        else:
+            scr = '<img class="nv-scr" src="/assets/fit/dash-home.webp" alt="" width="1200" height="789" loading="lazy" decoding="async">'
+        cards += ('<a class="nv-card ' + k + '" href="' + href(lang,k) + '"><div class="nv-card-art"><div class="nv-card-scene">' + scr + '</div><p class="nv-card-tag"><i></i>' + sector + '</p></div>'
+                  '<div class="nv-card-copy"><div><b>' + name + '</b><span>' + desc + '</span></div>' + _ARROW + '</div></a>')
+        chips += '<a class="' + k + '" href="' + href(lang,k) + '"><i></i>' + name + '</a>'
+    prod_on = key in ('projects','nutri','fitness')
+    drop = ('<div class="nv-drop"><a class="nv-link' + (' on' if prod_on else '') + '" href="' + proj + '">' + nav['projects'] + '<span class="nv-count">2</span></a>'
+            '<button class="nv-chev" type="button" aria-expanded="false" aria-controls="nv-mega" aria-label="' + n['open_p'] + '">' + _CHEV + '</button>'
+            '<div class="nv-mega" id="nv-mega"><div class="nv-mega-in"><div class="nv-mega-lead"><div><p class="k">' + nav['projects'] + '</p><p class="h">' + n['mega_h'] + '</p></div>'
+            '<div class="nv-mega-b"><a class="a" href="' + proj + '">' + n['all'] + _ARROW + '</a><a class="b" href="' + proj + '#studio">' + n['live'] + _ARROW + '</a></div></div>' + cards + '</div></div></div>')
+    links = ('<a class="nv-link" href="' + home + '#cosa">' + n['services'] + '</a>' + drop
+             + '<a class="nv-link"' + on('about').replace(' class="on"','') + ' href="' + href(lang,'about') + '"' + (' data-on' if key == 'about' else '') + '>' + nav['about'] + '</a>'
+             + '<a class="nv-link"' + (' data-on' if key == 'contact' else '') + ' href="' + contact + '">' + nav['contact'] + '</a>')
+    def row(i, label, url, extra=''):
+        return '<div class="nv-row"><a href="' + url + '"><span class="n">0' + str(i) + '</span><span class="t">' + label + '</span>' + _ARROW + '</a>' + extra + '</div>'
+    sheet = ('<div class="nv-sheet" id="nv-sheet"><nav class="nv-rows" aria-label="' + n['menu'] + '">'
+             + row(1, n['services'], home + '#cosa') + row(2, nav['projects'], proj, '<div class="nv-chips">' + chips + '</div>')
+             + row(3, nav['about'], href(lang,'about')) + row(4, nav['contact'], contact) + '</nav>'
+             '<div class="nv-sheet-b"><a class="btn light" href="' + contact + '">' + s['cta'] + '</a><a class="btn ghost-light" href="https://wa.me/' + WA + '" target="_blank" rel="noopener">' + I['wa'] + s['wa_label'] + '</a>'
+             '<div class="nv-sheet-f"><a href="mailto:info@chiarea.com">info@chiarea.com</a>' + lang_sw + '</div></div></div>')
+    burger = ('<button class="nv-burger" type="button" aria-label="' + n['menu'] + '" aria-expanded="false" aria-controls="nv-sheet"><i></i><i></i></button>')
+    return ('<header class="nv' + (' dark' if key == 'home' else '') + '"><div class="nv-bar"><div class="nv-pill">'
+            '<a class="logo" href="' + home + '" aria-label="Chiarea">' + MARK.format(sw=2.8) + '<span>chiarea</span></a>'
+            '<nav class="nv-links" aria-label="' + n['menu'] + '">' + links + '</nav>'
+            '<div class="nv-right">' + lang_sw + '<a class="nv-cta" href="' + contact + '">' + s['cta'] + _ARROW + '</a>' + burger + '</div>'
+            '</div></div>' + sheet + '</header>')
+
 def shell(lang, key, t, body, extra_head=''):
     s = S[lang]; depth = ''  # absolute paths everywhere
     nav = ''.join(f'<a href="{href(lang,k)}"{" class=on" if k==key else ""}>{s["nav"][k]}</a>' for k in NAV)
@@ -590,19 +631,9 @@ def shell(lang, key, t, body, extra_head=''):
 <link rel="preload" href="/assets/fonts/Lufga-Regular.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/css/site.css">{extra_head}
 </head>
-<body>
+<body class="pg-{key}">
 <a class="skip" href="#main">{'Vai al contenuto' if lang=='it' else 'Skip to content'}</a>
-<header class="nav">
-  <div class="wrap">
-    <a class="logo" href="{href(lang,'home')}" aria-label="Chiarea">{MARK.format(sw=2.6)}<span>chiarea</span></a>
-    <button class="burger" aria-label="Menu" aria-expanded="false" aria-controls="menu">{icon('<path d="M4 7h16M4 12h16M4 17h16"/>',26)}</button>
-    <nav class="nav-links" id="menu">
-      {nav}
-      <span class="lang"><a class="on" href="{this_href}">{s['this']}</a> · <a href="{other_href}" hreflang="{s['olang']}">{s['other']}</a></span>
-      <a class="btn sm" href="{href(lang,'contact')}">{s['cta']}</a>
-    </nav>
-  </div>
-</header>
+{_header(lang, key, this_href, other_href)}
 <main id="main">
 {body}
 </main>

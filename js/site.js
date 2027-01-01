@@ -1,19 +1,58 @@
 (function () {
-  var nav = document.querySelector('.nav');
-  var burger = document.querySelector('.burger');
-  var links = document.querySelector('.nav-links');
-  if (burger && links) {
-    burger.addEventListener('click', function () {
-      var open = links.classList.toggle('open');
-      burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  var nav = document.querySelector('.nv');
+  if (nav) {
+    var root = document.documentElement;
+    var burger = nav.querySelector('.nv-burger');
+    var setOpen = function (open) {
+      nav.classList.toggle('open', open);
+      root.classList.toggle('nv-lock', open);
+      if (burger) burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    };
+    if (burger) burger.addEventListener('click', function () { setOpen(!nav.classList.contains('open')); });
+    nav.querySelectorAll('.nv-sheet a').forEach(function (a) { a.addEventListener('click', function () { setOpen(false); }); });
+
+    var drop = nav.querySelector('.nv-drop');
+    var chev = nav.querySelector('.nv-chev');
+    var setDrop = function (open) {
+      if (!drop) return;
+      drop.classList.toggle('open', open);
+      if (chev) chev.setAttribute('aria-expanded', open ? 'true' : 'false');
+    };
+    if (chev) chev.addEventListener('click', function (e) { e.stopPropagation(); setDrop(!drop.classList.contains('open')); });
+    document.addEventListener('click', function (e) { if (drop && !drop.contains(e.target)) setDrop(false); });
+    document.addEventListener('keydown', function (e) {
+      if (e.key !== 'Escape') return;
+      setDrop(false); setOpen(false);
+      if (document.activeElement && nav.contains(document.activeElement)) document.activeElement.blur();
     });
-    links.querySelectorAll('a').forEach(function (a) {
-      a.addEventListener('click', function () { links.classList.remove('open'); burger.setAttribute('aria-expanded', 'false'); });
-    });
+    window.addEventListener('resize', function () { if (window.innerWidth > 999) setOpen(false); });
+
+    // La barra diventa scura quando sotto c'è una sezione scura.
+    var isDark = function (el) {
+      while (el && el !== document.documentElement) {
+        var c = getComputedStyle(el).backgroundColor;
+        var m = c && c.match(/rgba?\(([^)]+)\)/);
+        if (m) {
+          var p = m[1].split(',').map(parseFloat);
+          if (p.length < 4 || p[3] > 0.5) return (0.2126 * p[0] + 0.7152 * p[1] + 0.0722 * p[2]) < 90;
+        }
+        el = el.parentElement;
+      }
+      return false;
+    };
+    var ticking = false;
+    var update = function () {
+      ticking = false;
+      var els = document.elementsFromPoint(window.innerWidth / 2, 48);
+      for (var i = 0; i < els.length; i++) {
+        if (!nav.contains(els[i])) { nav.classList.toggle('dark', isDark(els[i])); break; }
+      }
+    };
+    var onScroll = function () { if (!ticking) { ticking = true; requestAnimationFrame(update); } };
+    window.addEventListener('scroll', onScroll, { passive: true });
+    window.addEventListener('resize', onScroll);
+    update();
   }
-  var onScroll = function () { if (nav) nav.classList.toggle('scrolled', window.scrollY > 8); };
-  window.addEventListener('scroll', onScroll, { passive: true });
-  onScroll();
 
   // Contact form: no backend yet — opens WhatsApp with the message prefilled.
   var form = document.querySelector('form[data-wa]');
