@@ -555,6 +555,53 @@ C['en']['privacy'] = dict(
  ],
 )
 
+S['it'].update(mod_n='moduli', demo_trust=('Demo di 30 minuti','Con i suoi dati','Senza impegno'))
+S['en'].update(mod_n='modules', demo_trust=('30-minute demo','With your data','No obligation'))
+C['it']['nutri']['x'] = dict(
+ lead='Un gestionale per lo studio. Un’app con il suo marchio per il paziente. Quello che scrive uno, l’altro lo vede subito.',
+ scene=('dash-richieste','dash-fatture','dash-conferme','app-conferma','app-oggi'),
+ alts=('KAYAN Nutri: richieste di visita dai pazienti','KAYAN Nutri: fatture sanitarie','KAYAN Nutri: agenda dello studio con le conferme','App del paziente: «Ci sarai?»','App del paziente: la giornata'),
+ chips=[('«Sì, ci sarò»','spunta verde in agenda'),('Fattura sanitaria','pronta per il Sistema TS'),('Nuova richiesta di visita','dall’app del paziente')],
+ d_h='Lo vediamo con l’agenda <span class="acc">del suo studio?</span>')
+C['en']['nutri']['x'] = dict(
+ lead='A management system for the studio. An app under your brand for the patient. What one writes, the other sees right away.',
+ scene=('dash-richieste','dash-fatture','dash-conferme','app-conferma','app-oggi'),
+ alts=('KAYAN Nutri: visit requests from patients','KAYAN Nutri: healthcare invoices','KAYAN Nutri: the studio agenda with confirmations','Patient app: “Will you be there?”','Patient app: the day'),
+ chips=[('“Yes, I’ll be there”','green tick in the agenda'),('Healthcare invoice','ready for Sistema TS'),('New visit request','from the patient app')],
+ d_h='Shall we look at it with <span class="acc">your studio’s agenda?</span>')
+C['it']['fitness']['x'] = dict(
+ lead='Un’app con il marchio del club per i soci. Una dashboard per lo staff. Un solo sistema: quello che succede in sala, l’ufficio lo vede subito.',
+ scene=('dash-clienti','dash-finanze','dash-home','app-home','app-scheda'),
+ alts=('KAYAN Fitness: clienti','KAYAN Fitness: finanze','KAYAN Fitness: la home dello staff','App del socio: home','App del socio: la scheda del giorno'),
+ chips=[('Corso prenotato','in due tocchi, dall’app'),('Abbonamento rinnovato','incasso registrato'),('Nuova medaglia','un motivo per tornare')],
+ g_h='Una giornata al club,<br class="hm-br"> due schermi.', dir='app → staff', m_sub=('per smartphone','dal browser'),
+ d_h='Lo vediamo con i dati <span class="acc">del suo club?</span>')
+C['en']['fitness']['x'] = dict(
+ lead='An app under the club’s brand for members. A dashboard for staff. One system: what happens on the floor, the office sees right away.',
+ scene=('dash-clienti','dash-finanze','dash-home','app-home','app-scheda'),
+ alts=('KAYAN Fitness: clients','KAYAN Fitness: finance','KAYAN Fitness: the staff home','Member app: home','Member app: today’s workout'),
+ chips=[('Class booked','two taps, from the app'),('Membership renewed','payment recorded'),('New medal','a reason to come back')],
+ g_h='One day at the club,<br class="hm-br"> two screens.', dir='app → staff', m_sub=('for smartphone','from the browser'),
+ d_h='Shall we look at it with <span class="acc">your club’s data?</span>')
+C['it']['projects']['x'] = dict(
+ hero_eye='Progetti · due piattaforme nostre', hero_h1='Non lo promettiamo. <span>Lo abbiamo già costruito.</span>',
+ hero_lead='Due piattaforme nate da zero, al lavoro ogni giorno. Le apra, le provi con il nome della sua azienda: poi ne parliamo.',
+ b1='Lo provi con il suo nome', b2='Parliamo del suo progetto', idx3='Il suo progetto', case_l='Caso', open='Apra', **{'try':'Lo provi qui'},
+ alts=('KAYAN Nutri: agenda e conferme','KAYAN Nutri: app del paziente','KAYAN Fitness: dashboard','KAYAN Fitness: app del socio'),
+ cases=[('nutri','Salute · Studi e cliniche','KAYAN Nutri','Tre sedi, un’agenda sola.','Un gestionale multi-sede per lo studio e un’app con il suo marchio per il paziente, collegati tra loro.',[('3','sedi'),('4','specialisti'),('1','WhatsApp condiviso')],['Gestionale web','App mobile','Fatture e Sistema TS','Portale clinica']),
+        ('fitness','Fitness · Palestre e club','KAYAN Fitness','Il club sul telefono di ogni socio.','Un’app con il marchio del club per i soci e una dashboard per lo staff: un solo sistema, sempre allineato.',[('575','esercizi 3D'),('11','corsi'),('12','moduli')],['Dashboard web','App mobile','Abbonamenti','Finanze'])],
+ live_eye='Dal vivo', cfg_k='Tre campi',
+ chaos_eye='Prima e dopo', chaos_h='Cinque strumenti sparsi.<br class="hm-br"> Poi uno.', chaos_p='Agenda su un telefono, clienti in Excel, documenti in PDF, WhatsApp personale, fatture altrove. Entrano tutti in un posto solo.')
+C['en']['projects']['x'] = dict(
+ hero_eye='Projects · two platforms of our own', hero_h1='We don’t promise it. <span>We’ve already built it.</span>',
+ hero_lead='Two platforms built from scratch, at work every day. Open them, try them with your company’s name, then let’s talk.',
+ b1='Try it with your name', b2='Let’s talk about your project', idx3='Your project', case_l='Case', open='Open', **{'try':'Try it here'},
+ alts=('KAYAN Nutri: agenda and confirmations','KAYAN Nutri: patient app','KAYAN Fitness: dashboard','KAYAN Fitness: member app'),
+ cases=[('nutri','Health · Studios and clinics','KAYAN Nutri','Three sites, one agenda.','A multi-site management system for the studio and an app under its brand for the patient, connected to each other.',[('3','sites'),('4','specialists'),('1','shared WhatsApp')],['Web management','Mobile app','Invoices and Sistema TS','Clinic portal']),
+        ('fitness','Fitness · Gyms and clubs','KAYAN Fitness','The club on every member’s phone.','An app under the club’s brand for members and a dashboard for staff: one system, always in sync.',[('575','3D exercises'),('11','classes'),('12','modules')],['Web dashboard','Mobile app','Memberships','Finance'])],
+ live_eye='Live', cfg_k='Three fields',
+ chaos_eye='Before and after', chaos_h='Five scattered tools.<br class="hm-br"> Then one.', chaos_p='The agenda on a phone, clients in Excel, documents in PDF, a personal WhatsApp, invoices somewhere else. They all fit in one place.')
+
 # ---------------------------------------------------------------- helpers
 def esc(s): return html.escape(s, quote=True)
 
@@ -630,6 +677,7 @@ def shell(lang, key, t, body, extra_head=''):
 <link rel="preload" href="/assets/fonts/Lufga-Light.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/Lufga-Regular.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/css/site.css">{extra_head}
+<script>document.documentElement.className+=' js'</script>
 </head>
 <body class="pg-{key}">
 <a class="skip" href="#main">{'Vai al contenuto' if lang=='it' else 'Skip to content'}</a>
@@ -746,7 +794,7 @@ def _st_art(i, L):
 def p_home(lang, t):
     stats = ''.join(f'<div><p class="n">{n}</p><p>{d}</p></div>' for n,d in t['stats'])
     chips = ''.join(f'<div class="hm-chip c{i+1}"><span class="ic">{_CHIP_SVG[i]}</span><span><b>{h}</b><small>{d}</small></span></div>' for i,(h,d) in enumerate(t['chips']))
-    what = ''.join(f'<a class="hm-sv {cls}{dark}" href="{href(lang,"contact")}"><p class="hm-sv-top"><span>0{i+1} · {lab}</span><i aria-hidden="true">→</i></p><div class="hm-sv-art" aria-hidden="true">{_sv_art(kind, t["sv_l"])}</div><div class="hm-sv-copy"><h3>{h}</h3><p>{d}</p></div></a>'
+    what = ''.join(f'<a class="hm-sv {cls}{dark}" data-rv href="{href(lang,"contact")}"><p class="hm-sv-top"><span>0{i+1} · {lab}</span><i aria-hidden="true">→</i></p><div class="hm-sv-art" aria-hidden="true">{_sv_art(kind, t["sv_l"])}</div><div class="hm-sv-copy"><h3>{h}</h3><p>{d}</p></div></a>'
                    for i,((kind,cls,dark),(lab,h,d)) in enumerate(zip(_SV_LAYOUT, t['what'])))
     a = t['art_alt']
     cases = []
@@ -758,16 +806,16 @@ def p_home(lang, t):
         else:
             art = (f'<img class="hm-case-scr" src="/assets/fit/dash-home.webp" alt="{esc(t["case_alt"][2])}" width="1200" height="789" loading="lazy" decoding="async">'
                    f'<img class="hm-case-ph" src="/assets/fit/app-home.webp" alt="{esc(t["case_alt"][3])}" width="560" height="1184" loading="lazy" decoding="async">')
-        cases.append(f'<a class="hm-case {k}" href="{href(lang,k)}"><div class="hm-case-art"><div class="hm-case-scene">{art}</div><p class="hm-case-tag"><i></i>{sector}</p></div>'
+        cases.append(f'<a class="hm-case {k}" data-rv href="{href(lang,k)}"><div class="hm-case-art"><div class="hm-case-scene">{art}</div><p class="hm-case-tag"><i></i>{sector}</p></div>'
                      f'<div class="hm-case-copy"><div class="hm-case-h"><h3>{h}</h3><p>{t["case_l"]} 0{i+1}</p></div><p>{d}</p><div class="hm-tags">{tg}</div><span class="more">{m} →</span></div></a>')
-    steps = ''.join('<div class="hm-st' + (' dark' if i == 3 else '') + '"><div class="hm-st-top"><p>' + lab + '</p><p class="n">0' + str(i+1) + '</p></div><div class="hm-sv-art" aria-hidden="true">' + _st_art(i, t['st_l']) + '</div><div class="hm-sv-copy"><h3>' + h + '</h3><p>' + d + '</p></div></div>'
+    steps = ''.join('<div class="hm-st' + (' dark' if i == 3 else '') + '" data-rv style="--rv:' + str(i) + '"><div class="hm-st-top"><p>' + lab + '</p><p class="n">0' + str(i+1) + '</p></div><div class="hm-sv-art" aria-hidden="true">' + _st_art(i, t['st_l']) + '</div><div class="hm-sv-copy"><h3>' + h + '</h3><p>' + d + '</p></div></div>'
                     for i,(lab,h,d) in enumerate(t['steps']))
-    why = ''.join('<div class="hm-why-card"><div class="hm-why-top"><span class="ic">' + icon(_WHY_ICONS[i], 21, 1.7) + '</span><p>0' + str(i+1) + '</p></div><h3>' + h + '</h3><p>' + d + '</p></div>' for i,(h,d) in enumerate(t['why']))
+    why = ''.join('<div class="hm-why-card" data-rv style="--rv:' + str(i) + '"><div class="hm-why-top"><span class="ic">' + icon(_WHY_ICONS[i], 21, 1.7) + '</span><p>0' + str(i+1) + '</p></div><h3>' + h + '</h3><p>' + d + '</p></div>' for i,(h,d) in enumerate(t['why']))
     body = f"""
 <section class="hm-hero">
 <div class="wrap hm-hero-copy"><p class="hm-eye"><span class="dot"></span>{t['eyebrow']}</p><h1>{t['h1']}</h1><p class="hm-lead">{t['lead']}</p>
   <div class="hero-actions"><a class="btn light" href="{href(lang,'contact')}">{t['b1']}</a><a class="btn ghost-light" href="{href(lang,'projects')}">{t['b2']}</a></div></div>
-<div class="hm-stage-wrap"><div class="hm-stage">
+<div class="hm-stage-wrap"><div class="hm-stage" data-parallax>
   <div class="hm-glow" aria-hidden="true"></div>
   <div class="hm-scene">
     <img class="hm-s-l" src="/assets/fit/dash-home.webp" alt="{esc(a[0])}" width="1200" height="789">
@@ -876,34 +924,154 @@ def p_privacy(lang, t):
     body = f'''<section class="prose"><div class="wrap"><p class="eyebrow">{t['eyebrow']}</p><h1>{t['h1']}</h1><p class="muted small">{t['updated']}</p>{secs}</div></section>'''
     return shell(lang,'privacy',t,body, '<meta name="robots" content="noindex">')
 
+_DIM = {'fit/dash':(1200,789),'fit/app':(560,1184),'nutri/app':(460,1000),'nutri/dash-agenda':(1130,840),'nutri/dash-clinica':(1130,840),'nutri/dash-conferme':(1400,695),'nutri/dash-fatture':(1130,840),'nutri/dash-oggi':(1393,1000),'nutri/dash-panoramica':(1400,873),'nutri/dash-paziente':(1130,860),'nutri/dash-piano':(966,933),'nutri/dash-richieste':(1400,518),'nutri/dash-whatsapp':(1400,956)}
+_PDIR = {'nutri':'nutri','fitness':'fit'}
+
+def _pimg(key, name, alt='', cls='', extra='loading="lazy" decoding="async"'):
+    d = _PDIR[key]
+    w, h = _DIM.get(d + '/' + name) or _DIM[d + '/' + name.split('-')[0]]
+    c = (' class="' + cls + '"') if cls else ''
+    return '<img' + c + ' src="/assets/' + d + '/' + name + '.webp" alt="' + esc(alt) + '" width="' + str(w) + '" height="' + str(h) + '" ' + extra + '>'
+
+def _pdash(key, name, alt='', cls='', extra='loading="lazy" decoding="async"', attr=''):
+    if key == 'nutri':
+        return '<div class="nx-browser pp-d ' + cls + '"><div class="nx-bar" aria-hidden="true"><i></i><i></i><i></i></div>' + _pimg(key, name, alt, '', extra + attr) + '</div>'
+    return _pimg(key, name, alt, 'pp-d ' + cls, extra + attr)
+
+def _pphone(key, name, alt='', cls='', extra='loading="lazy" decoding="async"', attr=''):
+    if key == 'nutri':
+        return '<div class="hm-ph pp-p ' + cls + '">' + _pimg(key, name, alt, '', extra + attr) + '</div>'
+    return _pimg(key, name, alt, 'pp-p ' + cls, extra + attr)
+
+def _pp_band(lang, eye, h, p, b, name_html=''):
+    s = S[lang]
+    trust = ''.join('<span>' + x + '</span>' for x in s['demo_trust'])
+    return ('<section class="band"><div class="wrap"><p class="band-eye"><span class="dot"></span>' + eye + '</p><div><h2>' + h + '</h2><p>' + p + '</p></div>'
+            '<div class="band-actions"><a class="btn light" href="' + href(lang,'contact') + '">' + b + '</a><a class="btn ghost-light" href="https://wa.me/' + WA + '" target="_blank" rel="noopener">' + I['wa'] + s['wa_label'] + '</a></div>'
+            '<div class="band-trust">' + trust + '</div></div></section>')
+
+def p_prod(lang, key, t):
+    s = S[lang]; nutri = key == 'nutri'
+    x = t['x']
+    # hero
+    eager = 'fetchpriority="high"'
+    sc = x['scene']
+    scene = (_pdash(key, sc[0], x['alts'][0], 'pp-s-l', '') + _pdash(key, sc[1], x['alts'][1], 'pp-s-r', '') + _pdash(key, sc[2], x['alts'][2], 'pp-s-c', eager)
+             + _pphone(key, sc[3], x['alts'][3], 'pp-s-p1', '') + _pphone(key, sc[4], x['alts'][4], 'pp-s-p2', ''))
+    chips = ''.join('<div class="hm-chip c' + str(i+1) + '"><span class="ic">' + _CHIP_SVG[i] + '</span><span><b>' + h + '</b><small>' + d + '</small></span></div>' for i,(h,d) in enumerate(x['chips']))
+    facts = ''.join('<div><p class="k">' + k + '</p><p>' + v + '</p></div>' for k, v in t['facts'])
+    h1 = t['h1'].split('<br>')
+    h1 = ' '.join(h1[:-1]) + ' <span>' + h1[-1] + '</span>'
+    hero = ('<section class="hm-hero pp-hero"><div class="wrap hm-hero-copy"><p class="pp-crumb"><a href="' + href(lang,'projects') + '">' + s['nav']['projects'] + '</a><i>/</i><span class="dot"></span><b>' + t['eyebrow'] + '</b></p>'
+            '<h1>' + h1 + '</h1><p class="hm-lead">' + x['lead'] + '</p>'
+            '<div class="hero-actions"><a class="btn light" href="#giro">' + t['b1'] + '</a><a class="btn ghost-light" href="#provalo">' + t['b2'] + '</a></div></div>'
+            '<div class="hm-stage-wrap"><div class="hm-stage" data-parallax><div class="hm-glow" aria-hidden="true"></div><div class="hm-scene">' + scene + '</div>' + chips + '</div></div>'
+            '<div class="wrap"><div class="pp-facts">' + facts + '</div></div></section>')
+    # journey (scroll)
+    steps = ''; views = ''; dots = ''
+    n = len(t['steps'])
+    for i, st in enumerate(t['steps']):
+        if nutri:
+            when, label, title, text, see_a, see_b, section, app, dash, flow = st[1], st[2], st[3], st[4], st[5], st[6], st[7], st[8], st[9], st[10]
+            la, lb = t['g_studio'], t['g_paz']
+            direction = t['to_app'] if flow == 'app' else t['to_studio']
+            app_alt, dash_alt = st[11], st[12]
+        else:
+            when, label, title, text, see_b, see_a, section, app, dash, app_alt, dash_alt = st
+            la, lb = t['g_staff'], t['g_socio']
+            direction = x['dir']
+        on = ' on' if i == 0 else ''
+        steps += ('<article class="pp-step' + on + '" data-i="' + str(i) + '"><div class="pp-step-top"><p>' + when + ' · ' + label + '</p><p class="n">0' + str(i+1) + '</p></div>'
+                  '<div class="pp-step-shot" aria-hidden="true">' + _pphone(key, app, '') + '</div>'
+                  '<h3>' + title + '</h3><p class="pp-step-t">' + text + '</p>'
+                  '<dl class="pp-sees"><div><dt>' + lb + '</dt><dd>' + see_b + '</dd></div><div><dt>' + la + '</dt><dd>' + see_a + '</dd></div></dl>'
+                  '<p class="pp-dir">' + direction + '</p></article>')
+        views += ('<div class="pp-view' + on + '" data-i="' + str(i) + '">' + _pdash(key, dash, dash_alt) + _pphone(key, app, app_alt)
+                  + '<p class="pp-view-cap"><span>' + t['g_section'] + '</span>' + section + '</p></div>')
+        dots += '<i' + (' class="on"' if i == 0 else '') + '></i>'
+    eye1, hd1, p1, hint = (t['c_eye'], t['c_h'], t['c_p'], t['c_hint']) if nutri else (t['g_eye'], x['g_h'], t['g_p'], t['g_hint'])
+    journey = ('<section class="section pp-journey" id="giro"><div class="wrap">'
+               '<div class="hm-head"><div class="section-head"><p class="eyebrow">' + eye1 + '</p><h2>' + hd1 + '</h2></div><p class="lead muted">' + p1 + '</p></div>'
+               '<div class="pp-scrolly" data-scrolly><div class="pp-steps">' + steps + '</div>'
+               '<div class="pp-stick"><div class="pp-stage"><p class="pp-hint"><span class="dot"></span>' + hint + '</p><div class="pp-views">' + views + '</div><div class="pp-dots" aria-hidden="true">' + dots + '</div></div></div></div>'
+               '</div></section>')
+    # try
+    def tabs(lst, kind):
+        lab0 = t['p_app'] if kind == 'app' else t['p_dash']
+        out = ''
+        for i, (lab, img, ti, de) in enumerate(lst):
+            d = _PDIR[key]
+            out += ('<button type="button" class="pp-tab' + (' on' if i == 0 else '') + '" aria-pressed="' + ('true' if i == 0 else 'false') + '" data-src="/assets/' + d + '/' + img + '.webp" data-title="' + esc(ti) + '" data-desc="' + esc(de) + '" data-alt="' + esc(lab0 + ': ' + lab) + '">' + lab + '</button>')
+        return out
+    a0, d0 = t['app_tabs'][0], t['dash_tabs'][0]
+    prova = ('<section class="section pp-try" id="provalo"><div class="wrap">'
+             '<div class="hm-head"><div class="section-head"><p class="eyebrow">' + t['p_eye'] + '</p><h2>' + t['p_h'] + '</h2></div><p class="lead">' + t['p_p'] + '</p></div>'
+             '<div class="pp-try-panel" data-rv>'
+             '<div class="pp-try-main" data-tabs><div class="pp-cap"><p class="k">' + t['p_dash'] + '</p><p class="h" data-title>' + d0[2] + '</p><p class="d" data-desc>' + d0[3] + '</p></div>'
+             '<div class="pp-tabs">' + tabs(t['dash_tabs'], 'dash') + '</div><div class="pp-try-shot">' + _pdash(key, d0[1], t['p_dash'] + ': ' + d0[0], '', 'loading="lazy" decoding="async"', ' data-img') + '</div></div>'
+             '<div class="pp-try-side" data-tabs><div class="pp-cap"><p class="k">' + t['p_app'] + '</p><p class="h" data-title>' + a0[2] + '</p><p class="d" data-desc>' + a0[3] + '</p></div>'
+             + _pphone(key, a0[1], t['p_app'] + ': ' + a0[0], '', 'loading="lazy" decoding="async"', ' data-img') + '<div class="pp-tabs sm">' + tabs(t['app_tabs'], 'app') + '</div></div>'
+             '</div></div></section>')
+    # modules
+    def col(i, title, sub, items, dark, cls):
+        rows = ''.join('<div class="pp-mrow"><span class="ck">' + _ST_CHECK + '</span><div><b>' + h + '</b><span>' + d + '</span></div></div>' for _, h, d in items)
+        return ('<div class="pp-mcol ' + cls + (' dark' if dark else '') + '" data-rv><div class="pp-mcol-top"><p>0' + str(i) + ' · ' + sub + '</p><p class="c">' + str(len(items)) + ' ' + s['mod_n'] + '</p></div><h3>' + title + '</h3><div class="pp-mrows">' + rows + '</div></div>')
+    if nutri:
+        c = t['cols']
+        team = '<div class="pp-team"><p class="k">' + t['team_k'] + '</p><div><p class="h">' + t['team_h'] + '</p><p>' + t['team_p'] + '</p></div></div>'
+        mods = col(1, c[0][0], c[0][1], c[0][3], True, 'w5') + col(2, c[1][0], c[1][1], c[1][3], False, 'w4') + '<div class="pp-mstack">' + col(3, c[2][0], c[2][1], c[2][3], False, '') + team + '</div>'
+    else:
+        mods = col(1, t['m_app'], x['m_sub'][0], t['mod_app'], True, 'w6') + col(2, t['m_dash'], x['m_sub'][1], t['mod_dash'], False, 'w6')
+    moduli = ('<section class="section tinta"><div class="wrap"><div class="hm-head"><div class="section-head"><p class="eyebrow">' + t['m_eye'] + '</p><h2>' + t['m_h'] + '</h2></div><p class="lead muted">' + t['m_p'] + '</p></div>'
+              '<div class="pp-mods">' + mods + '</div></div></section>')
+    demo = _pp_band(lang, t['d_eye'], x['d_h'], t['d_p'], t['d_b'])
+    body = '<div class="pp ' + key + '">' + hero + journey + prova + moduli + try_teaser(lang, key) + demo + '</div>'
+    return shell(lang, key, t, body, '<script src="/js/product.js" defer></script><script src="/js/projects.js" defer></script>')
+
+def p_fitness(lang, t): return p_prod(lang, 'fitness', t)
+def p_nutri(lang, t): return p_prod(lang, 'nutri', t)
+
 def p_projects(lang, t):
+    s = S[lang]; x = t['x']
     slots=''.join(f'<div class="slot{" wide" if i==4 else ""}"><span class="slot-l">{lab}</span><div class="pezzo {cls}" style="--i:{i}">{txt}</div></div>' for i,(lab,txt,cls) in enumerate(t['slots']))
     sw=''.join(f'<button type="button" class="sw{" on" if i==0 else ""}" data-color="{hx}" aria-label="{lab}" style="background:{hx}"></button>' for i,(hx,lab) in enumerate(t['colors']))
     rows=''.join(f'<div class="vrow"><span class="vt">{h}</span><div><div>{n}</div><div class="vs">{d}</div></div><span class="vst ok">{t["d_conf"]}</span></div>' for h,n,d in t['d_rows'])
     nh,nn,nd=t['d_newrow']
-    cases=''.join(f'<a class="case" href="{href(lang,k)}"><img src="/assets/shots/{img}" alt="{h}" loading="lazy"><div><p class="eyebrow">{eye}</p><h3>{h}</h3><p>{d}</p></div></a>' for k,img,eye,h,d in t['cases'])
-    ce,ch,cd=t['case_next']
-    nm=f'<span data-name>{t["cfg_default"]}</span>'
+    nm='<span data-name>' + t['cfg_default'] + '</span>'
+    ini = t['cfg_default'].split()[-1][0].upper()
+    idx = ''
+    cases = ''
+    for i, (k, sector, name, claim, desc, stats, tags) in enumerate(x['cases']):
+        idx += '<a class="' + k + '" href="#caso-' + k + '"><span>0' + str(i+1) + '</span>' + name + '</a>'
+        if k == 'nutri':
+            art = _pdash(k, 'dash-conferme', x['alts'][0], 'pj-scr') + _pphone(k, 'app-oggi', x['alts'][1], 'pj-ph')
+        else:
+            art = _pdash(k, 'dash-home', x['alts'][2], 'pj-scr') + _pphone(k, 'app-home', x['alts'][3], 'pj-ph')
+        st = ''.join('<div><b>' + a + '</b><span>' + b + '</span></div>' for a, b in stats)
+        tg = ''.join('<span>' + y + '</span>' for y in tags)
+        cases += ('<article class="pj-case ' + k + (' flip' if i % 2 else '') + '" id="caso-' + k + '" data-rv><div class="pj-case-art"><div class="pj-case-scene">' + art + '</div><p class="hm-case-tag"><i></i>' + sector + '</p></div>'
+                  '<div class="pj-case-copy"><div><p class="k">' + x['case_l'] + ' 0' + str(i+1) + '</p><h2>' + name + '</h2><p class="claim">' + claim + '</p><p class="d">' + desc + '</p></div>'
+                  '<div class="pj-stats">' + st + '</div><div class="hm-tags">' + tg + '</div>'
+                  '<div class="pj-case-b"><a class="btn light" href="' + href(lang,k) + '">' + x['open'] + ' ' + name + ' →</a><a class="btn ghost-light" href="' + href(lang,k) + '#provalo">' + x['try'] + '</a></div></div></article>')
+    idx += '<a href="#prossimo"><span>03</span>' + x['idx3'] + '</a>'
     body=(
-f'''<section class="chaos"><div class="wrap">
-  <div class="hero-copy"><p class="eyebrow">{t['eyebrow']}</p><h1>{t['h1']}</h1><p class="lead muted">{t['lead']}</p></div>
-  <div class="frame" id="chaos">
-    <div class="frame-head"><span class="sq"></span><span>{t['frame_title']}</span><span class="muted small">{t['frame_sub']}</span></div>
-    <div class="slots">{slots}</div>
-  </div>
-</div></section>
-<section class="section tinta studio" id="studio"><div class="wrap">
-  <div class="cfg">
-    <div class="cfg-copy"><p class="eyebrow">{t['cfg_eye']}</p><h2>{t['cfg_h_pre']}<span class="acc">{nm}</span>{t['cfg_h_post']}</h2><p class="lead muted">{t['cfg_p']}</p></div>
+f'''<div class="pp"><section class="hm-hero pp-hero pj-hero">
+<div class="wrap hm-hero-copy"><p class="hm-eye"><span class="dot"></span>{x['hero_eye']}</p><h1>{x['hero_h1']}</h1><p class="hm-lead">{x['hero_lead']}</p>
+  <div class="hero-actions"><a class="btn light" href="#studio">{x['b1']}</a><a class="btn ghost-light" href="{href(lang,'contact')}">{x['b2']}</a></div>
+  <div class="pj-idx">{idx}</div></div>
+<div class="wrap pj-cases">{cases}</div></section>
+<section class="section studio pj-live" id="studio"><div class="wrap">
+  <div class="hm-head"><div class="section-head"><p class="eyebrow">{x['live_eye']}</p><h2>{t['cfg_h_pre']}<span class="acc">{nm}</span>{t['cfg_h_post']}</h2></div><p class="lead muted">{t['cfg_p']}</p></div>
+  <div class="pj-stage" data-rv>
     <form class="cfg-form" onsubmit="return false">
+      <p class="pj-k">{x['cfg_k']}</p>
       <label class="full">{t['f_name']}<input type="text" id="studioName" placeholder="{t['f_name_ph']}" autocomplete="organization"></label>
-      <label>{t['f_city']}<input type="text" id="studioCity" placeholder="{t['f_city_ph']}" autocomplete="address-level2"></label>
-      <div class="swatches"><span>{t['f_color']}</span><div>{sw}</div></div>
+      <label class="full">{t['f_city']}<input type="text" id="studioCity" placeholder="{t['f_city_ph']}" autocomplete="address-level2"></label>
+      <div class="swatches full"><span>{t['f_color']}</span><div>{sw}</div></div>
     </form>
-  </div>
   <div class="pair" data-step="0">
     <div class="dash">
-      <div class="dash-head"><span class="ini" data-initial>{t['cfg_default'].split()[-1][0].upper()}</span><div><b>{nm}</b><span class="small muted" data-cityline></span></div><span class="small muted right">{t['d_today']}</span></div>
+      <div class="dash-head"><span class="ini" data-initial>{ini}</span><div><b>{nm}</b><span class="small muted" data-cityline></span></div><span class="small muted right">{t['d_today']}</span></div>
       <div class="dash-body">
         <div class="day">
           <div class="day-head"><b>{t['d_day']}</b><button type="button" class="btn sm acc-bg" data-act="visit">{t['d_new']}</button></div>
@@ -920,7 +1088,7 @@ f'''<section class="chaos"><div class="wrap">
       </div>
     </div>
     <div class="phone">
-      <div class="ph-head"><span class="ini-o" data-initial>{t['cfg_default'].split()[-1][0].upper()}</span><div><b>{nm}</b><span>{t['p_date']}</span></div></div>
+      <div class="ph-head"><span class="ini-o" data-initial>{ini}</span><div><b>{nm}</b><span>{t['p_date']}</span></div></div>
       <p class="ph-hi">{t['p_hi']}</p>
       <div class="ask" data-show="1"><span class="eye">{t['p_ask_eye']}</span><span class="q">{t['p_ask']}</span><span class="s">{t['p_ask_sub']} · {nm}</span><button type="button" data-act="confirm">{t['p_yes']}</button><button type="button" class="ghost">{t['p_no']}</button></div>
       <div class="next" data-show="2 3"><div class="date acc-bg"><span>VEN</span><b>20</b></div><div><span class="eye">{t['p_next_eye']}</span><span>{t['p_next']}</span><span class="ok">{t['p_next_state']}</span></div></div>
@@ -929,255 +1097,21 @@ f'''<section class="chaos"><div class="wrap">
       <div class="bubble" data-show="wa">{t['p_wa_msg']} <span>10:27 ✓✓</span></div>
     </div>
   </div>
-  <p class="small muted" data-hint data-hints="{esc('|'.join(t['hints']))}">{t['hints'][0]}</p>
+  <p class="pj-hint" data-hint data-hints="{esc('|'.join(t['hints']))}">{t['hints'][0]}</p>
+  </div>
 </div></section>
-<section class="section"><div class="wrap">
-  <div class="section-head"><h2>{t['cases_h']}</h2></div>
-  <div class="cases">{cases}<a class="case dark" href="{href(lang,'contact')}"><div class="q">?</div><div><p class="eyebrow">{ce}</p><h3>{ch}</h3><p>{cd}</p></div></a></div>
+<section class="section tinta pj-chaos"><div class="wrap">
+  <div class="hm-head"><div class="section-head"><p class="eyebrow">{x['chaos_eye']}</p><h2>{x['chaos_h']}</h2></div><p class="lead muted">{x['chaos_p']}</p></div>
+  <div class="frame" id="chaos">
+    <div class="frame-head"><span class="sq"></span><span>{t['frame_title']}</span><span class="muted small">{t['frame_sub']}</span></div>
+    <div class="slots">{slots}</div>
+  </div>
 </div></section>
-<section class="band"><div class="wrap">
-  <div><h2>{t['band_pre']}{nm}{t['band_post']}</h2><p>{t['band_p']}</p></div>
-  <div class="band-actions"><a class="btn light" href="{href(lang,'contact')}">{t['band_b']}</a><a class="btn ghost-light" href="https://wa.me/{WA}" target="_blank" rel="noopener">{I['wa']}WhatsApp</a></div>
-</div></section>''')
+<section class="pj-next" id="prossimo"><div class="wrap"><div class="hm-next"><span class="plus" aria-hidden="true">+</span>
+  <div><p class="k">{x['case_l']} 03</p><h3>{t['case_next'][1]}</h3><p>{t['case_next'][2]}</p></div>
+  <div class="hm-next-b"><a class="btn light" href="{href(lang,'contact')}">{x['b2']}</a></div></div></div></section>
+{_pp_band(lang, s['band_eye'], t['band_pre'] + nm + ' <span class="acc">' + t['band_post'].strip() + '</span>', t['band_p'], t['band_b'])}</div>''')
     return shell(lang,'projects',t,body,'<script src="/js/projects.js" defer></script>')
-
-FX_ICONS = {
- 'dumbbell':'<path d="M6 8v8M3.5 10v4M18 8v8M20.5 10v4M6 12h12"/>',
- 'cube':'<path d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3zM12 12l8-4.5M12 12v9M12 12L4 7.5"/>',
- 'calendar':'<path d="M4 6.5h16v13H4zM4 10.5h16M8.5 4v4M15.5 4v4"/>',
- 'leaf':'<path d="M5 19c0-8 5-13 14-14-1 9-6 14-14 14zM5 19l7-7"/>',
- 'trophy':'<path d="M8 4h8v5a4 4 0 0 1-8 0V4zM8 6H5a3 3 0 0 0 3 4M16 6h3a3 3 0 0 1-3 4M12 13v4M8.5 20h7"/>',
- 'chat':'<path d="M4 5h16v10H9l-5 4V5z"/>',
- 'users':'<path d="M9 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM3.5 19a5.5 5.5 0 0 1 11 0M16 5.5a3 3 0 0 1 0 5.5M18 14.5a5 5 0 0 1 2.5 4.5"/>',
- 'card':'<path d="M3.5 6.5h17v11h-17zM3.5 10h17M7 14.5h4"/>',
- 'clock':'<path d="M12 20a8 8 0 1 0 0-16 8 8 0 0 0 0 16zM12 8v4.5l3 2"/>',
- 'clipboard':'<path d="M8 4.5h8v3H8zM6 6h-.5A1.5 1.5 0 0 0 4 7.5v12A1.5 1.5 0 0 0 5.5 21h13a1.5 1.5 0 0 0 1.5-1.5v-12A1.5 1.5 0 0 0 18.5 6H18M8 12h8M8 16h5"/>',
- 'megaphone':'<path d="M4 10v4h3l7 4V6L7 10H4zM17.5 9a4 4 0 0 1 0 6"/>',
- 'chart':'<path d="M4 20h16M7 16v-5M12 16V7M17 16v-8"/>',
-}
-
-def p_fitness(lang, t):
-    F = lambda name: f'/assets/fit/{name}.webp'
-    facts = ''.join(f'<div><p class="fx-k">{k}</p><p>{v}</p></div>' for k, v in t['facts'])
-    loop = ['app-scheda', 'app-corsi', 'app-nutrizione', 'app-statistiche']
-    loop_imgs = ''.join(f'<img class="fx-loop" src="{F(n)}" alt="" width="560" height="1184" style="animation-delay:{3*(i+1)}s" loading="lazy" decoding="async">' for i, n in enumerate(loop))
-    hero = f'''<section class="fx-hero"><div class="wrap">
-  <div class="fx-hero-copy">
-    <p class="fx-eye"><span class="dot"></span>{t['eyebrow']}</p>
-    <h1>{t['h1']}</h1>
-    <p class="fx-lead">{t['lead']}</p>
-    <div class="hero-actions"><a class="btn" href="#giornata">{t['b1']}</a><a class="btn ghost" href="#provalo">{t['b2']}</a></div>
-    <div class="fx-facts">{facts}</div>
-  </div>
-  <div class="fx-hero-art">
-    <div class="fx-grid" aria-hidden="true"></div>
-    <img class="fx-hero-dash" src="{F('dash-home')}" alt="{esc(t['hero_dash_alt'])}" width="1200" height="789" fetchpriority="high">
-    <div class="fx-hero-phone" role="img" aria-label="{esc(t['video_alt'])}">
-      <img src="{F('app-home')}" alt="" width="560" height="1184" fetchpriority="high">{loop_imgs}
-    </div>
-    <p class="fx-pill fx-pill-dash"><span class="dot"></span>{t['badge_dash']}</p>
-    <div class="fx-note"><p class="fx-k">{t['badge_link_h']}</p><p>{t['badge_link_p']}</p></div>
-    <p class="fx-pill fx-pill-video"><span class="play" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12"><path d="M8 5 L19 12 L8 19 Z" fill="currentColor"/></svg></span>{t['badge_video']}</p>
-  </div>
-</div></section>'''
-
-    n = len(t['steps'])
-    chips = ''.join(f'<button type="button" class="fx-chip{" on" if i == 0 else ""}" data-step="{i}" aria-controls="fx-step-{i}"><span class="fx-chip-n">0{i+1}</span><span class="fx-chip-t">{s[0]}<span class="fx-chip-l"> · {s[1]}</span></span></button>' for i, s in enumerate(t['steps']))
-    panels = ''
-    for i, (time, label, title, text, socio, staff, section, app, dash, app_alt, dash_alt) in enumerate(t['steps']):
-        nxt = t['steps'][i+1][0] if i < n-1 else None
-        next_label = (f"{t['g_next']} {nxt} →".strip() if nxt else t['g_restart'])
-        panels += f'''<article class="fx-step{" on" if i == 0 else ""}" id="fx-step-{i}" data-step="{i}">
-  <div class="fx-step-copy">
-    <div class="fx-time"><p>{time}</p><span>{i+1} {t['g_of']} {n}</span></div>
-    <h3>{title}</h3>
-    <p class="fx-text">{text}</p>
-    <dl class="fx-sees"><div><dt>{t['g_socio']}</dt><dd>{socio}</dd></div><div><dt>{t['g_staff']}</dt><dd>{staff}</dd></div></dl>
-    <div class="fx-nav"><button type="button" class="fx-prev" data-go="{(i-1) % n}" aria-label="{t['g_prev']}">←</button><button type="button" class="btn sm fx-next" data-go="{(i+1) % n}">{next_label}</button></div>
-  </div>
-  <div class="fx-stage">
-    <p class="fx-tag fx-tag-app"><span class="dot"></span>{t['g_app']}</p>
-    <p class="fx-tag fx-tag-dash"><span class="dot ink"></span>{t['g_dash']}</p>
-    <img class="fx-stage-phone" src="{F(app)}" alt="{esc(app_alt)}" width="560" height="1184" loading="lazy" decoding="async">
-    <div class="fx-link" aria-hidden="true"><i></i></div>
-    <figure class="fx-stage-dash"><img src="{F(dash)}" alt="{esc(dash_alt)}" width="1200" height="789" loading="lazy" decoding="async"><figcaption><span>{t['g_section']}</span>{section}</figcaption></figure>
-  </div>
-</article>'''
-    giornata = f'''<section class="fx-day" id="giornata"><div class="wrap fx-day-head">
-  <div class="fx-head"><div><p class="eyebrow">{t['g_eye']}</p><h2>{t['g_h']}</h2></div><p class="muted">{t['g_p']}<span class="fx-hint"> {t['g_hint']}</span></p></div>
-</div><div class="fx-day-track" style="--steps:{n}"><div class="fx-day-sticky"><div class="wrap">
-  <div class="fx-chips" role="group" aria-label="{t['g_eye']}">{chips}</div>
-  <div class="fx-steps" aria-live="polite">{panels}</div>
-</div></div></div></section>'''
-
-    def tabs(lst, kind):
-        btns = ''.join(f'<button type="button" class="fx-tab{" on" if i == 0 else ""}" aria-pressed="{"true" if i == 0 else "false"}" data-src="{F(img)}" data-title="{esc(ti)}" data-desc="{esc(de)}" data-alt="{esc((t["p_app"] if kind=="app" else t["p_dash"]) + ": " + lab)}">{lab}</button>' for i, (lab, img, ti, de) in enumerate(lst))
-        return btns
-    a0, d0 = t['app_tabs'][0], t['dash_tabs'][0]
-    provalo = f'''<section class="fx-try" id="provalo"><div class="wrap">
-  <div class="fx-head"><div><p class="eyebrow">{t['p_eye']}</p><h2>{t['p_h']}</h2></div><p class="muted">{t['p_p']}</p></div>
-  <div class="fx-try-grid">
-    <div class="fx-panel" data-tabs>
-      <div class="fx-panel-top"><p class="fx-k">{t['p_app']}</p><p class="fx-count"><span data-n>1</span> / {len(t['app_tabs'])}</p></div>
-      <div class="fx-shot fx-shot-app"><img data-img src="{F(a0[1])}" alt="{esc(t['p_app'] + ': ' + a0[0])}" width="560" height="1184" loading="lazy" decoding="async"></div>
-      <div class="fx-cap"><p data-title>{a0[2]}</p><p data-desc class="muted">{a0[3]}</p></div>
-      <div class="fx-tabs">{tabs(t['app_tabs'], 'app')}</div>
-    </div>
-    <div class="fx-panel" data-tabs>
-      <div class="fx-panel-top"><p class="fx-k">{t['p_dash']}</p><p class="fx-count"><span data-n>1</span> / {len(t['dash_tabs'])}</p></div>
-      <div class="fx-shot fx-shot-dash"><img data-img src="{F(d0[1])}" alt="{esc(t['p_dash'] + ': ' + d0[0])}" width="1200" height="789" loading="lazy" decoding="async"></div>
-      <div class="fx-cap"><p data-title>{d0[2]}</p><p data-desc class="muted">{d0[3]}</p></div>
-      <div class="fx-tabs">{tabs(t['dash_tabs'], 'dash')}</div>
-    </div>
-  </div>
-</div></section>'''
-
-    def mods(lst, dark):
-        return ''.join(f'<div class="fx-mod"><span class="fx-ico{" dark" if dark else ""}">{icon(FX_ICONS[ic], 22, 1.6)}</span><h3>{h}</h3><p class="muted">{d}</p></div>' for ic, h, d in lst)
-    moduli = f'''<section class="fx-mods"><div class="wrap">
-  <div class="fx-head"><div><p class="eyebrow">{t['m_eye']}</p><h2>{t['m_h']}</h2></div><p class="muted">{t['m_p']}</p></div>
-  <div class="fx-mods-grid">
-    <div><p class="fx-col">{t['m_app']}</p><div class="fx-mod-grid">{mods(t['mod_app'], False)}</div></div>
-    <div><p class="fx-col">{t['m_dash']}</p><div class="fx-mod-grid">{mods(t['mod_dash'], True)}</div></div>
-  </div>
-</div></section>'''
-
-    demo = f'''<section class="fx-demo"><div class="wrap">
-  <div><p class="fx-k">{t['d_eye']}</p><h2>{t['d_h']}</h2><p>{t['d_p']}</p></div>
-  <div class="band-actions"><a class="btn light" href="{href(lang,'contact')}">{t['d_b']}</a><a class="btn ghost-light" href="https://wa.me/{WA}" target="_blank" rel="noopener">{I['wa']}{S[lang]['wa_label']}</a></div>
-</div></section>'''
-    body = hero + giornata + provalo + moduli + try_teaser(lang,'fitness') + demo
-    return shell(lang, 'fitness', t, body, '<script src="/js/fitness.js" defer></script><script src="/js/projects.js" defer></script>')
-
-NX_ICONS = {
- 'sun':'<path d="M12 16a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6l1.4 1.4M17 17l1.4 1.4M5.6 18.4L7 17M17 7l1.4-1.4"/>',
- 'calendar':'<path d="M4 6.5h16v13H4zM4 10.5h16M8.5 4v4M15.5 4v4"/>',
- 'user':'<path d="M12 11a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7zM5 20a7 7 0 0 1 14 0"/>',
- 'leaf':'<path d="M5 19c0-8 5-13 14-14-1 9-6 14-14 14zM5 19l7-7"/>',
- 'receipt':'<path d="M6 3.5h12v17l-2-1.4-2 1.4-2-1.4-2 1.4-2-1.4-2 1.4zM9 8h6M9 11.5h6M9 15h4"/>',
- 'chat':'<path d="M4 5h16v10H9l-5 4V5z"/>',
- 'pill':'<path d="M8.5 15.5l7-7a3.5 3.5 0 0 0-5-5l-7 7a3.5 3.5 0 0 0 5 5zM7 7l5 5"/>',
- 'list':'<path d="M9 6h11M9 12h11M9 18h11M4.5 6h.01M4.5 12h.01M4.5 18h.01"/>',
- 'check':'<path d="M5 12.5l4 4 10-10"/>',
- 'drop':'<path d="M12 3.5c3.5 4.2 6 7.5 6 10.5a6 6 0 0 1-12 0c0-3 2.5-6.3 6-10.5z"/>',
- 'doc':'<path d="M7 3.5h7l4 4v13H7zM14 3.5v4h4M9.5 12h6M9.5 15.5h6"/>',
- 'swap':'<path d="M5 8h13l-3-3M19 16H6l3 3"/>',
- 'phone':'<path d="M7 3.5h10v17H7zM11 17.5h2"/>',
- 'bed':'<path d="M3.5 18V7M3.5 14h17v4M20.5 14v-2.5a3 3 0 0 0-3-3H11v5.5M7.5 12a1.8 1.8 0 1 0 0-3.6 1.8 1.8 0 0 0 0 3.6z"/>',
-}
-
-def p_nutri(lang, t):
-    F = lambda name: f'/assets/nutri/{name}.webp'
-    PW, PH = 460, 1000
-    phone = lambda src, alt, cls='', extra='': f'<img class="{cls}" src="{src}" alt="{esc(alt)}" width="{PW}" height="{PH}" {extra}>'
-    browser = lambda inner, cls='': f'<div class="nx-browser {cls}"><div class="nx-bar" aria-hidden="true"><i></i><i></i><i></i></div>{inner}</div>'
-    facts = ''.join(f'<div><p class="fx-k">{k}</p><p>{v}</p></div>' for k, v in t['facts'])
-    loop = ['app-oggi', 'app-pranzo', 'app-acqua', 'app-visite']
-    loop_imgs = ''.join(f'<img class="fx-loop" src="{F(n)}" alt="" width="{PW}" height="{PH}" style="animation-delay:{3*(i+1)}s" loading="lazy" decoding="async">' for i, n in enumerate(loop))
-    hero = f'''<section class="fx-hero nx"><div class="wrap">
-  <div class="fx-hero-copy">
-    <p class="fx-eye"><span class="dot"></span>{t['eyebrow']}</p>
-    <h1>{t['h1']}</h1>
-    <p class="fx-lead">{t['lead']}</p>
-    <div class="hero-actions"><a class="btn" href="#cerchio">{t['b1']}</a><a class="btn ghost" href="#provalo">{t['b2']}</a></div>
-    <div class="fx-facts">{facts}</div>
-  </div>
-  <div class="fx-hero-art nx-hero-art">
-    <div class="fx-grid" aria-hidden="true"></div>
-    {browser(f'<img src="{F("dash-conferme")}" alt="{esc(t["hero_dash_alt"])}" width="1400" height="695" fetchpriority="high">', 'nx-hero-dash')}
-    <div class="nx-hero-req"><img src="{F('dash-richieste')}" alt="{esc(t['hero_req_alt'])}" width="1400" height="518" loading="lazy" decoding="async"></div>
-    <div class="nx-phone nx-hero-phone" role="img" aria-label="{esc(t['video_alt'])}"><div class="nx-screen">
-      <img src="{F('app-conferma')}" alt="" width="{PW}" height="{PH}" fetchpriority="high">{loop_imgs}
-    </div></div>
-    <p class="fx-pill fx-pill-dash nx-pill-dash"><span class="dot"></span>{t['badge_dash']}</p>
-    <p class="nx-hero-cap"><span class="fx-k">{t['badge_link_h']}</span>{t['badge_link_p']}</p>
-    <p class="fx-pill fx-pill-video nx-pill-video"><span class="play" aria-hidden="true"><svg viewBox="0 0 24 24" width="12" height="12"><path d="M8 5 L19 12 L8 19 Z" fill="currentColor"/></svg></span>{t['badge_video']}</p>
-  </div>
-</div></section>'''
-
-    import math
-    steps = t['steps']; n = len(steps); R = 116; C2 = 2 * math.pi * R
-    nodes, labels, centers, copies, scenes = '', '', '', '', ''
-    for i, (actor, when, label, title, text, st_studio, st_paz, section, app, dash, flow, app_alt, dash_alt) in enumerate(steps):
-        ang = -math.pi / 2 + i * 2 * math.pi / n
-        cx, cy = 150 + R * math.cos(ang), 150 + R * math.sin(ang)
-        right, left = math.cos(ang) > 0.2, math.cos(ang) < -0.2
-        on = ' on' if i == 0 else ''
-        nodes += f'<button type="button" class="nx-node {actor}{on}" data-step="{i}" style="left:{cx/3:.2f}%;top:{cy/3:.2f}%" aria-label="{i+1} · {esc(label)}" aria-controls="nx-copy-{i}">{i+1}</button>'
-        lx = cx + 30 if right else (cx - 30 if left else cx)
-        ly = cy - 40 if i == 0 else cy
-        side = 'r' if right else ('l' if left else 'c')
-        labels += f'<span class="nx-label {side}{on}" data-step="{i}" style="left:{lx/3:.2f}%;top:{ly/3:.2f}%">{label}</span>'
-        centers += f'<div class="nx-center{on}" data-step="{i}"><p class="fx-k">{t["actors"][actor]}</p><p class="nx-when">{when}</p><p class="nx-count">{i+1} {t["g_of"]} {n}</p></div>'
-        nxt = steps[i + 1][1] + ' →' if i < n - 1 else t['g_restart']
-        copies += f'''<article class="nx-copy{on}" id="nx-copy-{i}" data-step="{i}">
-  <h3>{title}</h3>
-  <p class="fx-text">{text}</p>
-  <dl class="fx-sees"><div><dt>{t['g_studio']}</dt><dd>{st_studio}</dd></div><div><dt>{t['g_paz']}</dt><dd>{st_paz}</dd></div></dl>
-  <div class="fx-nav"><button type="button" class="fx-prev" data-go="{(i-1) % n}" aria-label="{t['g_prev']}">←</button><button type="button" class="btn sm fx-next" data-go="{(i+1) % n}">{nxt}</button></div>
-</article>'''
-        flow_cls, flow_lab = ('to-app', t['to_app']) if flow == 'app' else ('to-studio', t['to_studio'])
-        scenes += f'''<div class="nx-scene{on}" data-step="{i}">
-  <div class="nx-phone"><div class="nx-screen">{phone(F(app), app_alt, '', 'loading="lazy" decoding="async"')}</div></div>
-  <div class="nx-link {flow_cls}" aria-hidden="true"><i></i><span>{flow_lab}</span></div>
-  <figure class="nx-dash">{browser(f'<img src="{F(dash)}" alt="{esc(dash_alt)}" loading="lazy" decoding="async">')}<figcaption><span>{t['g_section']}</span>{section}</figcaption></figure>
-</div>'''
-    cerchio = f'''<section class="nx-loop-sec" id="cerchio"><div class="wrap nx-loop-head">
-  <div class="fx-head"><div><p class="eyebrow">{t['c_eye']}</p><h2>{t['c_h']}</h2></div><p class="muted">{t['c_p']}<span class="fx-hint"> {t['c_hint']}</span></p></div>
-</div><div class="nx-track" style="--steps:{n}"><div class="nx-sticky"><div class="wrap">
-  <div class="nx-loop">
-    <div class="nx-side">
-      <div class="nx-ring" data-c="{C2:.1f}">
-        <svg viewBox="0 0 300 300" aria-hidden="true"><circle cx="150" cy="150" r="{R}" class="nx-track-c"/><circle cx="150" cy="150" r="{R}" class="nx-arc" stroke-dasharray="0 {C2:.1f}" transform="rotate(-90 150 150)"/></svg>
-        {centers}{nodes}{labels}
-      </div>
-      <p class="nx-legend"><span><i class="studio"></i>{t['legend'][0]}</span><span><i class="paziente"></i>{t['legend'][1]}</span></p>
-      <div class="nx-copies" aria-live="polite">{copies}</div>
-    </div>
-    <div class="nx-stage">
-      <p class="nx-tag l"><i class="paziente"></i>{t['g_app']}</p><p class="nx-tag r"><i class="studio"></i>{t['g_dash']}</p>
-      {scenes}
-    </div>
-  </div>
-</div></div></div></section>'''
-
-    def tabs(lst, kind):
-        return ''.join(f'<button type="button" class="fx-tab{" on" if i == 0 else ""}" aria-pressed="{"true" if i == 0 else "false"}" data-src="{F(img)}" data-title="{esc(ti)}" data-desc="{esc(de)}" data-alt="{esc((t["p_app"] if kind=="app" else t["p_dash"]) + ": " + lab)}">{lab}</button>' for i, (lab, img, ti, de) in enumerate(lst))
-    a0, d0 = t['app_tabs'][0], t['dash_tabs'][0]
-    provalo = f'''<section class="fx-try nx" id="provalo"><div class="wrap">
-  <div class="fx-head"><div><p class="eyebrow">{t['p_eye']}</p><h2>{t['p_h']}</h2></div><p class="muted">{t['p_p']}</p></div>
-  <div class="fx-try-grid">
-    <div class="fx-panel" data-tabs>
-      <div class="fx-panel-top"><p class="fx-k">{t['p_app']}</p><p class="fx-count"><span data-n>1</span> / {len(t['app_tabs'])}</p></div>
-      <div class="fx-shot"><div class="nx-phone nx-try-phone"><div class="nx-screen"><img data-img src="{F(a0[1])}" alt="{esc(t['p_app'] + ': ' + a0[0])}" width="{PW}" height="{PH}" loading="lazy" decoding="async"></div></div></div>
-      <div class="fx-cap"><p data-title>{a0[2]}</p><p data-desc class="muted">{a0[3]}</p></div>
-      <div class="fx-tabs">{tabs(t['app_tabs'], 'app')}</div>
-    </div>
-    <div class="fx-panel" data-tabs>
-      <div class="fx-panel-top"><p class="fx-k">{t['p_dash']}</p><p class="fx-count"><span data-n>1</span> / {len(t['dash_tabs'])}</p></div>
-      <div class="fx-shot fx-shot-dash nx-shot-dash">{browser(f'<div class="nx-fit"><img data-img src="{F(d0[1])}" alt="{esc(t["p_dash"] + ": " + d0[0])}" loading="lazy" decoding="async"></div>')}</div>
-      <div class="fx-cap"><p data-title>{d0[2]}</p><p data-desc class="muted">{d0[3]}</p></div>
-      <div class="fx-tabs">{tabs(t['dash_tabs'], 'dash')}</div>
-    </div>
-  </div>
-</div></section>'''
-
-    cols = ''
-    for head, sub, style, items in t['cols']:
-        rows = ''.join(f'<div class="nx-mod"><span class="nx-ico {style}">{icon(NX_ICONS[ic], 21, 1.6)}</span><div><h3>{h}</h3><p class="muted">{d}</p></div></div>' for ic, h, d in items)
-        extra = f'<div class="nx-team"><p class="fx-k">{t["team_k"]}</p><p class="nx-team-h">{t["team_h"]}</p><p>{t["team_p"]}</p></div>' if style == 'line' else ''
-        cols += f'<div class="nx-col"><p class="fx-col"><span>{head}</span><span class="nx-sub">{sub}</span></p>{rows}{extra}</div>'
-    moduli = f'''<section class="fx-mods nx"><div class="wrap">
-  <div class="fx-head"><div><p class="eyebrow">{t['m_eye']}</p><h2>{t['m_h']}</h2></div><p class="muted">{t['m_p']}</p></div>
-  <div class="nx-cols">{cols}</div>
-</div></section>'''
-
-    demo = f'''<section class="fx-demo nx-demo"><div class="wrap">
-  <div><p class="fx-k">{t['d_eye']}</p><h2>{t['d_h']}</h2><p>{t['d_p']}</p></div>
-  <div class="band-actions"><a class="btn light" href="{href(lang,'contact')}">{t['d_b']}</a><a class="btn ghost-light" href="https://wa.me/{WA}" target="_blank" rel="noopener">{I['wa']}{S[lang]['wa_label']}</a></div>
-</div></section>'''
-    body = '<div class="nx-page">' + hero + cerchio + provalo + moduli + try_teaser(lang,'nutri') + demo + '</div>'
-    return shell(lang, 'nutri', t, body, '<script src="/js/nutri.js" defer></script><script src="/js/projects.js" defer></script>')
 
 BUILDERS = {'home':p_home,'fitness':p_fitness,'nutri':p_nutri,'projects':p_projects,'custom':p_custom,'about':p_about,'contact':p_contact,'privacy':p_privacy}
 

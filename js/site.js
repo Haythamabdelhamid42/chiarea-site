@@ -45,13 +45,38 @@
       ticking = false;
       var els = document.elementsFromPoint(window.innerWidth / 2, 48);
       for (var i = 0; i < els.length; i++) {
-        if (!nav.contains(els[i])) { nav.classList.toggle('dark', isDark(els[i])); break; }
+        if (!nav.contains(els[i])) { nav.classList.toggle('dark', isDark(els[i].closest('section, footer') || els[i])); break; }
       }
     };
     var onScroll = function () { if (!ticking) { ticking = true; requestAnimationFrame(update); } };
     window.addEventListener('scroll', onScroll, { passive: true });
     window.addEventListener('resize', onScroll);
     update();
+  }
+
+  // Entrata allo scroll: gli elementi con [data-rv] salgono quando entrano nello schermo.
+  var rv = [].slice.call(document.querySelectorAll('[data-rv]'));
+  if (rv.length) {
+    if ('IntersectionObserver' in window) {
+      var rio = new IntersectionObserver(function (es) {
+        es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); rio.unobserve(e.target); } });
+      }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+      rv.forEach(function (el) { rio.observe(el); });
+    } else { rv.forEach(function (el) { el.classList.add('in'); }); }
+  }
+
+  // Parallasse leggera delle schermate nel palco dell'hero.
+  var px = document.querySelector('[data-parallax]');
+  if (px && !(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches)) {
+    var pt = false;
+    var pu = function () {
+      pt = false;
+      var r = px.getBoundingClientRect();
+      var v = Math.max(0, Math.min(1, (window.innerHeight - r.top) / (window.innerHeight + r.height)));
+      px.style.setProperty('--sy', (v - 0.35).toFixed(3));
+    };
+    window.addEventListener('scroll', function () { if (!pt) { pt = true; requestAnimationFrame(pu); } }, { passive: true });
+    pu();
   }
 
   // Contact form: no backend yet — opens WhatsApp with the message prefilled.
