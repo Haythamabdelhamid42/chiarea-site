@@ -410,28 +410,30 @@ C['en']['custom'] = dict(
 )
 
 C['it']['about'] = dict(
- title='Chi siamo — Chiarea', desc='Chiarea è la società software di Haytham Abdelhamid: prodotti e progetti su misura tra l’Italia e l’Egitto.',
+ title='Chi siamo — Chiarea', desc='Chiarea: prodotti software e progetti su misura, pensati e costruiti in casa tra l’Italia e l’Egitto.',
  eyebrow='Chi siamo', h1='Una piccola società, che fa poche cose e le fa chiare.',
  lead='Chiarea nasce nel 2026 dall’esperienza di KAYAN: anni passati a costruire gestionali e app per palestre, studi di nutrizione e cliniche, ascoltando chi li usa ogni giorno.',
- name='Haytham Abdelhamid', role='Fondatore', photo='[foto di Haytham]',
- bio='Sviluppa software e app tra l’Italia e l’Egitto e disegna lui stesso ogni prodotto, dalla prima schermata all’ultima fattura. [Breve bio: anni di esperienza, formazione, cosa lo ha portato a fondare Chiarea.]',
- team_h='Il team', team_p='Con Haytham lavorano un team di sviluppo e un responsabile commerciale per l’Italia. [Nomi e ruoli da confermare.]',
+ name='Un team piccolo, che fa tutto in casa.', role='Chi c’è dietro',
+ facts=[('In casa','Design, sviluppo e assistenza'),('Tre lingue','Italiano, inglese, arabo'),('Tra due paesi','Italia · Egitto')],
+ bio='Ogni prodotto Chiarea nasce e cresce nello stesso team: parliamo con chi lo userà, disegniamo le schermate, scriviamo il codice e restiamo accanto allo studio o alla palestra dopo il lancio. Nessun passaggio di mano, nessun fornitore in mezzo.',
+ team_h='Il team', team_p='Sviluppo, design e assistenza lavorano insieme tra l’Italia e l’Egitto; per l’Italia c’è un responsabile commerciale dedicato.',
  val_h='In cosa crediamo', vals=[('Chiaro batte completo','Meglio una funzione che si capisce di dieci che si cercano.'),('Il tuo marchio','Il software è tuo: il tuo logo, il tuo dominio, i tuoi clienti.'),('Vicini','Rispondiamo su WhatsApp, in italiano, inglese o arabo. Anche la sera.'),('Senza sorprese','Prezzi e date per iscritto, prima di cominciare.')],
 )
 C['en']['about'] = dict(
- title='About — Chiarea', desc='Chiarea is Haytham Abdelhamid’s software company: products and custom projects between Italy and Egypt.',
+ title='About — Chiarea', desc='Chiarea: software products and custom projects, designed and built in-house between Italy and Egypt.',
  eyebrow='About', h1='A small company that does few things, and does them clearly.',
  lead='Chiarea was born in 2026 out of the KAYAN experience: years spent building management software and apps for gyms, nutrition studios and clinics, listening to the people who use them every day.',
- name='Haytham Abdelhamid', role='Founder', photo='[photo of Haytham]',
- bio='He builds software and apps between Italy and Egypt and designs every product himself, from the first screen to the last invoice. [Short bio: years of experience, background, why he founded Chiarea.]',
- team_h='The team', team_p='Haytham works with a development team and a sales lead for Italy. [Names and roles to confirm.]',
+ name='A small team that does everything in-house.', role='Who’s behind it',
+ facts=[('In-house','Design, development and support'),('Three languages','Italian, English, Arabic'),('Two countries','Italy · Egypt')],
+ bio='Every Chiarea product is born and grows within the same team: we talk to the people who will use it, design the screens, write the code and stay with the studio or gym after launch. No hand-offs, no suppliers in between.',
+ team_h='The team', team_p='Development, design and support work together between Italy and Egypt; Italy has a dedicated sales lead.',
  val_h='What we believe', vals=[('Clear beats complete','One feature you understand beats ten you have to look for.'),('Your brand','The software is yours: your logo, your domain, your clients.'),('Close by','We answer on WhatsApp, in Italian, English or Arabic. Evenings too.'),('No surprises','Prices and dates in writing, before we start.')],
 )
 
 C['it']['contact'] = dict(
  title='Contatti — Chiarea', desc='Scrivici su WhatsApp o lascia i tuoi dati: rispondiamo entro un giorno lavorativo.',
  eyebrow='Contatti', h1='Parliamone. Trenta minuti bastano.', lead='Scrivici su WhatsApp o lascia i tuoi dati: rispondiamo entro un giorno lavorativo.',
- wa='+39 389 495 9526 · WhatsApp', mail='[email]', addr='[Indirizzo della società] · P.IVA [__________]',
+ wa='+39 389 495 9526 · WhatsApp', mail='info@chiarea.com', addr='Roma',
  f=[('nome','Nome','Nome e cognome'),('contatto','Email o telefono','Dove possiamo risponderti'),('attivita','Cosa fai','Studio medico, nutrizionista, palestra…')],
  f_msg=('messaggio','Messaggio','Raccontaci in due righe cosa ti serve'), f_btn='Invia la richiesta', f_note='Il messaggio si apre in WhatsApp, già scritto: devi solo premere invia.', f_intro='Ciao Chiarea, vi scrivo dal sito.',
  faq_h='Domande frequenti', faq=[('Quanto costa?','Dipende da cosa serve. Per KAYAN Nutri e KAYAN Fitness c’è un canone annuale per studio o palestra; per i progetti su misura un prezzo a tappe, per iscritto. Te lo diciamo alla prima chiamata.'),('In quanto tempo?','Un prodotto pronto si attiva in pochi giorni, con i tuoi dati. Un progetto su misura parte con una demo in 2–4 settimane.'),('I dati dove stanno?','Su server in Unione Europea, con backup quotidiani. Restano tuoi: puoi esportarli quando vuoi.'),('Fate assistenza?','Sì, su WhatsApp, in italiano, inglese o arabo. Anche sera e weekend quando serve.')],
@@ -439,7 +441,7 @@ C['it']['contact'] = dict(
 C['en']['contact'] = dict(
  title='Contact — Chiarea', desc='Write to us on WhatsApp or leave your details: we reply within one working day.',
  eyebrow='Contact', h1='Let’s talk. Thirty minutes is enough.', lead='Write to us on WhatsApp or leave your details: we reply within one working day.',
- wa='+39 389 495 9526 · WhatsApp', mail='[email]', addr='[Company address] · VAT [__________]',
+ wa='+39 389 495 9526 · WhatsApp', mail='info@chiarea.com', addr='Rome, Italy',
  f=[('nome','Name','First and last name'),('contatto','Email or phone','Where we can reach you'),('attivita','What you do','Medical practice, nutritionist, gym…')],
  f_msg=('messaggio','Message','Tell us in two lines what you need'), f_btn='Send request', f_note='The message opens in WhatsApp, already written: you just press send.', f_intro='Hi Chiarea, I’m writing from the website.',
  faq_h='Frequently asked', faq=[('How much does it cost?','It depends on what you need. KAYAN Nutri and KAYAN Fitness have a yearly fee per studio or gym; custom projects are priced in stages, in writing. We tell you on the first call.'),('How long does it take?','A ready-made product goes live in a few days, with your data. A custom project starts with a demo in 2–4 weeks.'),('Where is the data?','On servers in the European Union, with daily backups. It stays yours: export it whenever you want.'),('Do you offer support?','Yes, on WhatsApp, in Italian, English or Arabic. Evenings and weekends too when needed.')],
@@ -449,10 +451,10 @@ C['it']['privacy'] = dict(
  title='Privacy e cookie — Chiarea', desc='Informativa sulla privacy e sui cookie del sito chiarea.com.',
  eyebrow='Privacy e cookie', h1='Privacy e cookie.', updated='Ultimo aggiornamento: dicembre 2026',
  sections=[
-  ('Titolare del trattamento','[Ragione sociale] · [Indirizzo] · P.IVA [__________] · email [email]. Per qualsiasi richiesta sui tuoi dati scrivi a questo indirizzo.'),
+  ('Titolare del trattamento','Chiarea · Roma · email info@chiarea.com. Per qualsiasi richiesta sui tuoi dati scrivi a questo indirizzo.'),
   ('Quali dati raccogliamo','Questo sito non ha moduli che inviano dati ai nostri server: il modulo contatti apre WhatsApp sul tuo telefono con il messaggio già scritto, e quello che invii resta tra te e WhatsApp. Il server che ospita il sito registra, come ogni server, indirizzo IP, pagina richiesta, data e ora, per ragioni tecniche e di sicurezza, per un periodo limitato.'),
   ('Cookie','Il sito non usa cookie di profilazione né strumenti di analisi di terze parti. Per questo non c’è un banner: non c’è niente da accettare.'),
-  ('I tuoi diritti','Puoi chiedere in ogni momento accesso, rettifica, cancellazione o limitazione dei dati che ti riguardano, e puoi rivolgerti al Garante per la protezione dei dati personali. Scrivi a [email].'),
+  ('I tuoi diritti','Puoi chiedere in ogni momento accesso, rettifica, cancellazione o limitazione dei dati che ti riguardano, e puoi rivolgerti al Garante per la protezione dei dati personali. Scrivi a info@chiarea.com.'),
   ('Dati nei nostri prodotti','I dati trattati dentro KAYAN Nutri, KAYAN Fitness e nei progetti su misura sono regolati dai contratti con i singoli clienti e dalle loro informative: lo studio o la palestra è il titolare, Chiarea il responsabile del trattamento.'),
  ],
 )
@@ -460,10 +462,10 @@ C['en']['privacy'] = dict(
  title='Privacy & cookies — Chiarea', desc='Privacy and cookie notice for chiarea.com.',
  eyebrow='Privacy & cookies', h1='Privacy and cookies.', updated='Last updated: December 2026',
  sections=[
-  ('Data controller','[Company name] · [Address] · VAT [__________] · email [email]. For any request about your data, write to this address.'),
+  ('Data controller','Chiarea · Rome, Italy · email info@chiarea.com. For any request about your data, write to this address.'),
   ('What we collect','This site has no forms that send data to our servers: the contact form opens WhatsApp on your phone with the message already written, and what you send stays between you and WhatsApp. The server hosting the site logs, like any server, IP address, requested page, date and time, for technical and security reasons, for a limited period.'),
   ('Cookies','The site uses no profiling cookies and no third-party analytics. That is why there is no banner: there is nothing to accept.'),
-  ('Your rights','You can at any time request access, rectification, erasure or restriction of the data concerning you, and you can contact the Italian Data Protection Authority (Garante). Write to [email].'),
+  ('Your rights','You can at any time request access, rectification, erasure or restriction of the data concerning you, and you can contact the Italian Data Protection Authority (Garante). Write to info@chiarea.com.'),
   ('Data in our products','Data processed inside KAYAN Nutri, KAYAN Fitness and custom projects is governed by the contracts with each client and their own notices: the studio or gym is the controller, Chiarea the processor.'),
  ],
 )
@@ -520,9 +522,9 @@ def shell(lang, key, t, body, extra_head=''):
   <div class="foot-top">
     <div class="foot-brand"><a class="logo" href="{href(lang,'home')}">{MARK.format(sw=3)}<span>chiarea</span></a><p>{s['foot_note']}</p></div>
     <nav class="foot-nav">{foot_links}</nav>
-    <div class="foot-contact"><a class="wa" href="https://wa.me/{WA}" target="_blank" rel="noopener">{I['wa']}+39 389 495 9526</a><span>[email]</span></div>
+    <div class="foot-contact"><a class="wa" href="https://wa.me/{WA}" target="_blank" rel="noopener">{I['wa']}+39 389 495 9526</a><a href="mailto:info@chiarea.com">info@chiarea.com</a></div>
   </div>
-  <div class="foot-bottom"><span>{s['foot_copy']}</span><span>[Ragione sociale · P.IVA]</span></div>
+  <div class="foot-bottom"><span>{s['foot_copy']}</span></div>
 </div></footer>
 <script src="/js/site.js"></script>
 </body>
@@ -644,7 +646,7 @@ def p_about(lang, t):
     body = page_hero(t, lang)
     body += f'''
 <section class="about"><div class="wrap">
-  <div class="photo">{t['photo']}</div>
+  <div class="about-facts">{''.join(f'<div><p>{k}</p><p>{v}</p></div>' for k,v in t['facts'])}</div>
   <div class="about-copy"><p class="eyebrow">{t['role']}</p><h2>{t['name']}</h2><p>{t['bio']}</p><h3>{t['team_h']}</h3><p class="small">{t['team_p']}</p></div>
 </div></section>
 <section class="section"><div class="wrap">
@@ -664,8 +666,8 @@ def p_contact(lang, t):
     <p class="eyebrow">{t['eyebrow']}</p><h1>{t['h1']}</h1><p class="lead muted">{t['lead']}</p>
     <div class="contact-lines">
       <a class="wa" href="https://wa.me/{WA}" target="_blank" rel="noopener">{I['wa']}{t['wa']}</a>
-      <span class="muted">{t['mail']}</span>
-      <small>{t['addr']}</small>
+      <a class="muted" href="mailto:{t['mail']}">{t['mail']}</a>
+      {('<small>' + t['addr'] + '</small>') if t['addr'] else ''}
     </div>
   </div>
   <form data-wa="{WA}" data-intro="{esc(t['f_intro'])}">

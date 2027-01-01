@@ -626,3 +626,11 @@ i.studio{background:var(--ink)}i.paziente{background:#fff;border:1.5px solid var
   .nx-node.on,.nx-link i,.nx-copy.on,.nx-scene.on,.nx-center.on{animation:none}
   .nx-arc{transition:none}
 }
+
+/* about · facts panel (in place of the photo) */
+.about-facts{border-radius:24px;background:#283038;display:flex;flex-direction:column;justify-content:center;padding:40px 36px;gap:0}
+.about-facts div{display:flex;flex-direction:column;gap:6px;padding:26px 0;border-top:1px solid #3A434C}
+.about-facts div:first-child{border-top:0}
+.about-facts p:first-child{font-size:12px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:#7FC4B5}
+.about-facts p:last-child{font-size:24px;font-weight:300;letter-spacing:-.01em;color:var(--carta)}
+@media (max-width:900px){.about-facts{padding:28px 26px}}
