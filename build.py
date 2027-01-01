@@ -1,3 +1,4 @@
+import json
 #!/usr/bin/env python3
 """Chiarea — static site generator. One template, two languages, seven pages.
 Edit the dictionaries below, then run:  python3 build.py
@@ -602,6 +603,47 @@ C['en']['projects']['x'] = dict(
  live_eye='Live', cfg_k='Three fields',
  chaos_eye='Before and after', chaos_h='Five scattered tools.<br class="hm-br"> Then one.', chaos_p='The agenda on a phone, clients in Excel, documents in PDF, a personal WhatsApp, invoices somewhere else. They all fit in one place.')
 
+S['it']['bk'] = dict(cta='Prenota una chiamata', demo='Prenota la demo', title='Prenota una chiamata · 30 minuti', s1='Scegli il giorno', s2='Scegli l’ora', s3='I tuoi dati', tz='ora di Roma',
+  noslot='Nessun orario va bene? Scrivici su WhatsApp e ne troviamo uno.', dur='30 minuti · videochiamata o telefono', name='Nome', name_ph='Nome e cognome', contact='Email o telefono', contact_ph='Dove ti confermiamo l’orario',
+  about='Di cosa parliamo', about_ph='Due righe su cosa ti serve', submit='Prenota la chiamata', note='Si apre WhatsApp con la richiesta già scritta: basta premere invia. Ti confermiamo l’orario entro un giorno lavorativo.',
+  mail='Preferisci inviarla per email', pick='Scegli un giorno e un’ora', cont='Continua con', more='Altri giorni nel calendario completo', close='Chiudi', prev='Mese precedente', next='Mese successivo', min='30 min',
+  months=['Gennaio','Febbraio','Marzo','Aprile','Maggio','Giugno','Luglio','Agosto','Settembre','Ottobre','Novembre','Dicembre'], wd=['L','M','M','G','V','S','D'], wd3=['LUN','MAR','MER','GIO','VEN','SAB','DOM'],
+  days=['Lunedì','Martedì','Mercoledì','Giovedì','Venerdì','Sabato','Domenica'], msg='Ciao Chiarea, vorrei prenotare una chiamata di 30 minuti.', when='Quando', subject='Richiesta di chiamata',
+  nojs='Per prenotare scrivici su WhatsApp al +39 389 495 9526 o a info@chiarea.com.', wa='393894959526', email='info@chiarea.com', lower=True)
+S['en']['bk'] = dict(cta='Book a call', demo='Book the demo', title='Book a call · 30 minutes', s1='Pick a day', s2='Pick a time', s3='Your details', tz='Rome time',
+  noslot='No time works? Write to us on WhatsApp and we’ll find one.', dur='30 minutes · video call or phone', name='Name', name_ph='First and last name', contact='Email or phone', contact_ph='Where we confirm the time',
+  about='What we’ll talk about', about_ph='Two lines on what you need', submit='Book the call', note='WhatsApp opens with the request already written: just press send. We confirm the time within one working day.',
+  mail='Prefer to send it by email', pick='Pick a day and a time', cont='Continue with', more='More days in the full calendar', close='Close', prev='Previous month', next='Next month', min='30 min',
+  months=['January','February','March','April','May','June','July','August','September','October','November','December'], wd=['M','T','W','T','F','S','S'], wd3=['MON','TUE','WED','THU','FRI','SAT','SUN'],
+  days=['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'], msg='Hi Chiarea, I’d like to book a 30-minute call.', when='When', subject='Call request',
+  nojs='To book, write to us on WhatsApp at +39 389 495 9526 or at info@chiarea.com.', wa='393894959526', email='info@chiarea.com', lower=False)
+C['it']['about']['x'] = dict(h1='Un solo team. <span>Dall’idea al lancio, e dopo.</span>', lead='Design, sviluppo e assistenza nello stesso posto. Chi ti ascolta alla prima chiamata è chi costruisce il tuo software.',
+  since='Chiarea nasce dall’esperienza di KAYAN: gestionali e app costruiti ascoltando chi li usa ogni giorno.',
+  team_h='Un team piccolo,<br class="hm-br"> che fa tutto in casa.', team_lead='Ogni progetto nasce e cresce nello stesso team. Nessun passaggio di mano: chi ha capito il problema è chi lo risolve.',
+  roles=[('Ascoltiamo','Parliamo con chi userà il software, prima di disegnare qualsiasi cosa.'),('Disegniamo','Le schermate, una per una, finché si capiscono al primo sguardo.'),('Sviluppiamo','Scriviamo il codice noi: nessun fornitore in mezzo.'),('Restiamo','Dopo il lancio siamo ancora lì: assistenza, aggiornamenti, modifiche.')],
+  val_h='Poche cose. <span>Fatte chiare.</span>', val_p='Quattro regole che valgono per ogni progetto, dal primo schizzo all’assistenza.')
+C['en']['about']['x'] = dict(h1='One team. <span>From the idea to launch, and beyond.</span>', lead='Design, development and support in one place. The people who listen on the first call are the ones who build your software.',
+  since='Chiarea grows out of the KAYAN experience: management systems and apps built by listening to the people who use them every day.',
+  team_h='A small team<br class="hm-br"> that does everything in-house.', team_lead='Every project is born and grows in the same team. No hand-offs: whoever understood the problem is the one who solves it.',
+  roles=[('We listen','We talk to the people who will use the software, before designing anything.'),('We design','The screens, one by one, until they’re clear at first glance.'),('We build','We write the code ourselves: no supplier in between.'),('We stay','After launch we’re still there: support, updates, changes.')],
+  val_h='Few things. <span>Done clearly.</span>', val_p='Four rules that hold for every project, from the first sketch to support.')
+C['it']['about'].update(desc='Chiarea: un solo team per design, sviluppo e assistenza. Software su misura pensato e costruito in casa, tra l’Italia e gli Emirati.')
+C['en']['about'].update(desc='Chiarea: one team for design, development and support. Custom software designed and built in-house, between Italy and the UAE.')
+C['it']['contact']['x'] = dict(h1='Parliamone. <span>Trenta minuti bastano.</span>', lead='Prenota una chiamata, scrivici su WhatsApp o mandaci un’email: rispondiamo entro un giorno lavorativo.',
+  ways=[('Prenota una chiamata','Scegli giorno e ora','Trenta minuti, in video o al telefono. Qui sotto.'),('WhatsApp','+39 389 495 9526','Rispondiamo in italiano, inglese o arabo.'),('Email','info@chiarea.com','Per documenti, capitolati e richieste lunghe.')],
+  bk_h='Tre tocchi: giorno, ora, nome.', bk_p='Ci racconti come lavori oggi e cosa vorresti non fare più a mano. Ti diciamo subito se possiamo aiutarti.',
+  write_eye='Preferisci scrivere?', write_h='Due righe bastano.', write_p='Raccontaci cosa ti serve: ti rispondiamo noi, non un modulo automatico.', faq_h='Prima di chiamare.')
+C['en']['contact']['x'] = dict(h1='Let’s talk. <span>Thirty minutes is enough.</span>', lead='Book a call, write to us on WhatsApp or send an email: we reply within one working day.',
+  ways=[('Book a call','Pick a day and time','Thirty minutes, by video or phone. Right below.'),('WhatsApp','+39 389 495 9526','We reply in Italian, English or Arabic.'),('Email','info@chiarea.com','For documents, briefs and longer requests.')],
+  bk_h='Three taps: day, time, name.', bk_p='You tell us how you work today and what you’d rather stop doing by hand. We’ll tell you straight away if we can help.',
+  write_eye='Prefer to write?', write_h='Two lines are enough.', write_p='Tell us what you need: we answer in person, not an automatic form.', faq_h='Before you call.')
+C['it']['contact']['f'] = [C['it']['contact']['f'][0], C['it']['contact']['f'][1], ('attivita','La tua azienda','Di cosa si occupa')]
+C['en']['contact']['f'] = [C['en']['contact']['f'][0], C['en']['contact']['f'][1], ('attivita','Your company','What it does')]
+C['it']['contact']['faq'] = [(C['it']['contact']['faq'][0][0], 'Dipende da cosa serve. Per i progetti su misura c’è un prezzo a tappe, per iscritto; per i prodotti pronti un canone annuale. Te lo diciamo alla prima chiamata.')] + list(C['it']['contact']['faq'][1:])
+C['en']['contact']['faq'] = [(C['en']['contact']['faq'][0][0], 'It depends on what you need. Custom projects have a staged price, in writing; ready-made products have a yearly fee. We tell you on the first call.')] + list(C['en']['contact']['faq'][1:])
+C['it']['contact'].update(desc='Prenota una chiamata di 30 minuti, scrivici su WhatsApp o mandaci un’email: rispondiamo entro un giorno lavorativo.')
+C['en']['contact'].update(desc='Book a 30-minute call, write to us on WhatsApp or send an email: we reply within one working day.')
+
 # ---------------------------------------------------------------- helpers
 def esc(s): return html.escape(s, quote=True)
 
@@ -609,6 +651,7 @@ def href(lang, key):
     return '/' + PAGES[key][0 if lang=='it' else 1]
 
 _ARROW = '<span class="ar" aria-hidden="true">→</span>'
+_CAL = icon('<rect x="3.5" y="5" width="17" height="15.5" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4"/>', 16, 1.8)
 _CHEV = icon('<path d="M6 9.5l6 6 6-6"/>', 14, 2)
 
 def _header(lang, key, this_href, other_href):
@@ -640,13 +683,13 @@ def _header(lang, key, this_href, other_href):
     sheet = ('<div class="nv-sheet" id="nv-sheet"><nav class="nv-rows" aria-label="' + n['menu'] + '">'
              + row(1, n['services'], home + '#cosa') + row(2, nav['projects'], proj, '<div class="nv-chips">' + chips + '</div>')
              + row(3, nav['about'], href(lang,'about')) + row(4, nav['contact'], contact) + '</nav>'
-             '<div class="nv-sheet-b"><a class="btn light" href="' + contact + '">' + s['cta'] + '</a><a class="btn ghost-light" href="https://wa.me/' + WA + '" target="_blank" rel="noopener">' + I['wa'] + s['wa_label'] + '</a>'
+             '<div class="nv-sheet-b"><a class="btn light" href="' + contact + '#prenota" data-book>' + _CAL + s['bk']['cta'] + '</a><a class="btn ghost-light" href="https://wa.me/' + WA + '" target="_blank" rel="noopener">' + I['wa'] + s['wa_label'] + '</a>'
              '<div class="nv-sheet-f"><a href="mailto:info@chiarea.com">info@chiarea.com</a>' + lang_sw + '</div></div></div>')
     burger = ('<button class="nv-burger" type="button" aria-label="' + n['menu'] + '" aria-expanded="false" aria-controls="nv-sheet"><i></i><i></i></button>')
     return ('<header class="nv' + (' dark' if key == 'home' else '') + '"><div class="nv-bar"><div class="nv-pill">'
             '<a class="logo" href="' + home + '" aria-label="Chiarea">' + MARK.format(sw=2.8) + '<span>chiarea</span></a>'
             '<nav class="nv-links" aria-label="' + n['menu'] + '">' + links + '</nav>'
-            '<div class="nv-right">' + lang_sw + '<a class="nv-cta" href="' + contact + '">' + s['cta'] + _ARROW + '</a>' + burger + '</div>'
+            '<div class="nv-right">' + lang_sw + '<a class="nv-cta" href="' + contact + '#prenota" data-book="pop">' + _CAL + s['bk']['cta'] + '</a>' + burger + '</div>'
             '</div></div>' + sheet + '</header>')
 
 def shell(lang, key, t, body, extra_head=''):
@@ -694,7 +737,8 @@ def shell(lang, key, t, body, extra_head=''):
   </div>
   <div class="foot-bottom"><span>{s['foot_copy']}</span><span class="foot-lang"><a class="on" href="{this_href}">{s['this']}</a> · <a href="{other_href}" hreflang="{s['olang']}">{s['other']}</a></span></div>
 </div></footer>
-<script src="/js/site.js"></script>
+<script type="application/json" id="bk-i18n">{json.dumps(s["bk"], ensure_ascii=False)}</script>
+<script src="/js/site.js"></script><script src="/js/booking.js" defer></script>
 </body>
 </html>
 '''
@@ -705,7 +749,7 @@ def band(lang):
     return f'''<section class="band"><div class="wrap">
   <p class="band-eye"><span class="dot"></span>{s['band_eye']}</p>
   <div><h2>{s['band_h']}</h2><p>{s['band_p']}</p></div>
-  <div class="band-actions"><a class="btn light" href="{href(lang,'contact')}">{s['band_b']}</a><a class="btn ghost-light" href="https://wa.me/{WA}" target="_blank" rel="noopener">{I['wa']}{s['wa_label']}</a></div>
+  <div class="band-actions">{_book_btn(lang, s['band_b'])}<a class="btn ghost-light" href="https://wa.me/{WA}" target="_blank" rel="noopener">{I['wa']}{s['wa_label']}</a></div>
   <div class="band-trust">{trust}</div>
 </div></section>'''
 
@@ -814,7 +858,7 @@ def p_home(lang, t):
     body = f"""
 <section class="hm-hero">
 <div class="wrap hm-hero-copy"><p class="hm-eye"><span class="dot"></span>{t['eyebrow']}</p><h1>{t['h1']}</h1><p class="hm-lead">{t['lead']}</p>
-  <div class="hero-actions"><a class="btn light" href="{href(lang,'contact')}">{t['b1']}</a><a class="btn ghost-light" href="{href(lang,'projects')}">{t['b2']}</a></div></div>
+  <div class="hero-actions">{_book_btn(lang, S[lang]['bk']['cta'])}<a class="btn ghost-light" href="{href(lang,'projects')}">{t['b2']}</a></div></div>
 <div class="hm-stage-wrap"><div class="hm-stage" data-parallax>
   <div class="hm-glow" aria-hidden="true"></div>
   <div class="hm-scene">
@@ -878,45 +922,48 @@ def p_custom(lang, t):
     to = href(lang,'home')
     return f'<!doctype html><html lang="{lang}"><head><meta charset="utf-8"><title>Chiarea</title><meta name="robots" content="noindex"><link rel="canonical" href="https://chiarea.com{to}"><meta http-equiv="refresh" content="0; url={to}"></head><body><a href="{to}">Chiarea</a></body></html>'
 
+_ROLE_ICONS = ('<path d="M20.5 11.8a8.5 8.5 0 0 1-12.6 7.4L3.5 20.5l1.3-4.2A8.5 8.5 0 1 1 20.5 11.8z"/>',
+               '<rect x="3.5" y="4.5" width="17" height="15" rx="3"/><path d="M3.5 9.5h17M8 14h5"/>',
+               '<path d="M8.5 8L4.5 12l4 4M15.5 8l4 4-4 4M13.5 5.5l-3 13"/>',
+               '<path d="M4.5 12a7.5 7.5 0 0 1 13-5M19.5 12a7.5 7.5 0 0 1-13 5M17.5 3.5V7H14M6.5 20.5V17H10"/>')
+_VAL_ICONS = ('<path d="M5 12.5l4 4 10-10"/>', '<path d="M12 3.5l2.5 5 5.5.8-4 3.9.9 5.5-4.9-2.6-4.9 2.6.9-5.5-4-3.9 5.5-.8z"/>',
+              '<path d="M20.5 11.8a8.5 8.5 0 0 1-12.6 7.4L3.5 20.5l1.3-4.2A8.5 8.5 0 1 1 20.5 11.8z"/>', '<path d="M7 3.5h7l4 4v13H7zM14 3.5v4h4M10 13h5M10 16.5h5"/>')
+
+def _book_btn(lang, label, cls='btn light'):
+    return '<a class="' + cls + '" href="' + href(lang,'contact') + '#prenota" data-book>' + _CAL + label + '</a>'
+
 def p_about(lang, t):
-    vals = ''.join(f'<div><h3>{h}</h3><p>{d}</p></div>' for h,d in t['vals'])
-    body = page_hero(t, lang)
-    body += f'''
-<section class="about"><div class="wrap">
-  <div class="about-facts">{''.join(f'<div><p>{k}</p><p>{v}</p></div>' for k,v in t['facts'])}</div>
-  <div class="about-copy"><p class="eyebrow">{t['role']}</p><h2>{t['name']}</h2><p>{t['bio']}</p><h3>{t['team_h']}</h3><p class="small">{t['team_p']}</p></div>
-</div></section>
-<section class="section"><div class="wrap">
-  <div class="section-head"><h2>{t['val_h']}</h2></div>
-  <div class="why-list four">{vals}</div>
-</div></section>
-{band(lang)}'''
+    s = S[lang]; x = t['x']
+    facts = ''.join('<div class="ab-fact" data-rv style="--rv:' + str(i) + '"><div><p>' + k + '</p><p class="n">0' + str(i+1) + '</p></div><p class="v">' + v + '</p></div>' for i,(k,v) in enumerate(t['facts']))
+    roles = ''.join('<div class="hm-why-card' + (' dark' if i == 3 else '') + '" data-rv style="--rv:' + str(i) + '"><div class="hm-why-top"><span class="ic">' + icon(_ROLE_ICONS[i], 21, 1.7) + '</span><p>0' + str(i+1) + '</p></div><h3>' + h + '</h3><p>' + d + '</p></div>' for i,(h,d) in enumerate(x['roles']))
+    vals = ''.join('<div class="hm-why-card" data-rv style="--rv:' + str(i) + '"><div class="hm-why-top"><span class="ic">' + icon(_VAL_ICONS[i], 21, 1.7) + '</span><p>0' + str(i+1) + '</p></div><h3>' + h + '</h3><p>' + d + '</p></div>' for i,(h,d) in enumerate(t['vals']))
+    places = ''.join('<span>' + p + '</span>' for p in s['foot_places'])
+    body = ('<div class="pp"><section class="hm-hero pp-hero"><div class="wrap hm-hero-copy"><p class="hm-eye"><span class="dot"></span>' + t['eyebrow'] + '</p><h1>' + x['h1'] + '</h1><p class="hm-lead">' + x['lead'] + '</p></div>'
+            '<div class="hm-stage-wrap"><div class="hm-stage ab-stage"><div class="hm-glow" aria-hidden="true"></div><div class="ab-facts">' + facts + '</div>'
+            '<div class="ab-since"><b>2026</b><i></i><span>' + x['since'] + '</span></div></div></div></section>'
+            '<section class="section"><div class="wrap"><div class="hm-head"><div class="section-head"><p class="eyebrow">' + t['role'] + '</p><h2>' + x['team_h'] + '</h2></div><p class="lead muted">' + x['team_lead'] + '</p></div>'
+            '<div class="ab-roles">' + roles + '</div><div class="ab-where"><div>' + places + '</div><p>' + t['team_p'] + '</p></div></div></section>'
+            '<section class="section tinta"><div class="wrap hm-why"><div class="hm-why-panel"><div class="hm-why-mark" aria-hidden="true">' + MARK.format(sw=2.2) + '</div><p class="hm-eye"><span class="dot"></span>' + t['val_h'] + '</p><div><h2>' + x['val_h'] + '</h2><p>' + x['val_p'] + '</p></div></div>'
+            '<div class="hm-why-list">' + vals + '</div></div></section>' + band(lang) + '</div>')
     return shell(lang,'about',t,body)
 
 def p_contact(lang, t):
-    fields = ''.join(f'<label>{lab}<input type="text" name="{n}" data-label="{lab}" placeholder="{ph}"></label>' for n,lab,ph in t['f'])
-    n,lab,ph = t['f_msg']; fields += f'<label>{lab}<textarea name="{n}" data-label="{lab}" rows="4" placeholder="{ph}"></textarea></label>'
-    faq = ''.join(f'<details><summary>{q}</summary><p>{a}</p></details>' for q,a in t['faq'])
-    body = f'''
-<section class="contact"><div class="wrap">
-  <div class="contact-copy">
-    <p class="eyebrow">{t['eyebrow']}</p><h1>{t['h1']}</h1><p class="lead muted">{t['lead']}</p>
-    <div class="contact-lines">
-      <a class="wa" href="https://wa.me/{WA}" target="_blank" rel="noopener">{I['wa']}{t['wa']}</a>
-      <a class="muted" href="mailto:{t['mail']}">{t['mail']}</a>
-      {('<small>' + t['addr'] + '</small>') if t['addr'] else ''}
-    </div>
-  </div>
-  <form data-wa="{WA}" data-intro="{esc(t['f_intro'])}">
-    {fields}
-    <button class="btn" type="submit">{t['f_btn']}</button>
-    <p class="form-note">{t['f_note']}</p>
-  </form>
-</div></section>
-<section class="section tinta"><div class="wrap">
-  <div class="section-head"><h2>{t['faq_h']}</h2></div>
-  <div class="faq">{faq}</div>
-</div></section>'''
+    s = S[lang]; x = t['x']
+    fields = ''.join('<label>' + lab + '<input type="text" name="' + n + '" data-label="' + lab + '" placeholder="' + ph + '"></label>' for n,lab,ph in t['f'])
+    n, lab, ph = t['f_msg']
+    fields += '<label>' + lab + '<textarea name="' + n + '" data-label="' + lab + '" rows="4" placeholder="' + ph + '"></textarea></label>'
+    faq = ''.join('<details' + (' open' if i == 0 else '') + '><summary><span>0' + str(i+1) + '</span>' + q + '</summary><p>' + a + '</p></details>' for i,(q,a) in enumerate(t['faq']))
+    w = x['ways']
+    ways = ('<a class="ct-way on" href="#prenota"><div><p>' + w[0][0] + '</p><p>01</p></div><p class="h">' + w[0][1] + '</p><p class="d">' + w[0][2] + '</p></a>'
+            '<a class="ct-way" href="https://wa.me/' + WA + '" target="_blank" rel="noopener"><div><p>' + w[1][0] + '</p><p>02</p></div><p class="h">' + w[1][1] + '</p><p class="d">' + w[1][2] + '</p></a>'
+            '<a class="ct-way" href="mailto:' + t['mail'] + '"><div><p>' + w[2][0] + '</p><p>03</p></div><p class="h">' + w[2][1] + '</p><p class="d">' + w[2][2] + '</p></a>')
+    body = ('<div class="pp"><section class="hm-hero pp-hero ct-hero"><div class="wrap hm-hero-copy"><p class="hm-eye"><span class="dot"></span>' + t['eyebrow'] + '</p><h1>' + x['h1'] + '</h1><p class="hm-lead">' + x['lead'] + '</p></div>'
+            '<div class="wrap"><div class="ct-ways">' + ways + '</div></div>'
+            '<div class="hm-stage-wrap ct-stage-wrap" id="prenota"><div class="ct-stage"><div class="ct-stage-head"><div><p class="hm-eye"><span class="dot"></span>' + s['bk']['cta'] + '</p><h2>' + x['bk_h'] + '</h2></div><p>' + x['bk_p'] + '</p></div>'
+            '<div class="bk" data-booking><noscript><p class="bk-nojs">' + s['bk']['nojs'] + '</p></noscript></div></div></div></section>'
+            '<section class="section"><div class="wrap ct-grid"><div class="ct-col"><div class="section-head"><p class="eyebrow">' + x['write_eye'] + '</p><h2>' + x['write_h'] + '</h2><p class="lead muted">' + x['write_p'] + '</p></div>'
+            '<form data-wa="' + WA + '" data-intro="' + esc(t['f_intro']) + '">' + fields + '<div class="ct-send"><button class="btn" type="submit">' + t['f_btn'] + '</button><p class="form-note">' + t['f_note'] + '</p></div></form></div>'
+            '<div class="ct-col"><div class="section-head"><p class="eyebrow">' + t['faq_h'] + '</p><h2>' + x['faq_h'] + '</h2></div><div class="ct-faq">' + faq + '</div></div></div></section></div>')
     return shell(lang,'contact',t,body)
 
 def p_privacy(lang, t):
@@ -947,7 +994,7 @@ def _pp_band(lang, eye, h, p, b, name_html=''):
     s = S[lang]
     trust = ''.join('<span>' + x + '</span>' for x in s['demo_trust'])
     return ('<section class="band"><div class="wrap"><p class="band-eye"><span class="dot"></span>' + eye + '</p><div><h2>' + h + '</h2><p>' + p + '</p></div>'
-            '<div class="band-actions"><a class="btn light" href="' + href(lang,'contact') + '">' + b + '</a><a class="btn ghost-light" href="https://wa.me/' + WA + '" target="_blank" rel="noopener">' + I['wa'] + s['wa_label'] + '</a></div>'
+            '<div class="band-actions">' + _book_btn(lang, b) + '<a class="btn ghost-light" href="https://wa.me/' + WA + '" target="_blank" rel="noopener">' + I['wa'] + s['wa_label'] + '</a></div>'
             '<div class="band-trust">' + trust + '</div></div></section>')
 
 def p_prod(lang, key, t):
