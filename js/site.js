@@ -94,4 +94,17 @@
       window.open('https://wa.me/' + form.getAttribute('data-wa') + '?text=' + encodeURIComponent(text), '_blank', 'noopener');
     });
   }
+
+  // Portfolio: filtri per tipo di lavoro.
+  var pfb = [].slice.call(document.querySelectorAll('[data-pf]'));
+  pfb.forEach(function (b) {
+    b.addEventListener('click', function () {
+      var f = b.getAttribute('data-pf');
+      pfb.forEach(function (o) { var on = o === b; o.classList.toggle('on', on); o.setAttribute('aria-pressed', on ? 'true' : 'false'); });
+      [].slice.call(document.querySelectorAll('.pf-card')).forEach(function (c) {
+        var show = f === 'all' || c.getAttribute('data-cat') === f;
+        c.hidden = !show; if (show) c.classList.add('in');
+      });
+    });
+  });
 })();

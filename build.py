@@ -39,6 +39,8 @@ PAGES = {
  'about':   ('chi-siamo/',   'en/about/'),
  'contact': ('contatti/',    'en/contact/'),
  'privacy': ('privacy/',     'en/privacy/'),
+ 'tbrand':  ('progetti/studio-tessieri-brand/', 'en/projects/studio-tessieri-brand/'),
+ 'tsite':   ('progetti/studio-tessieri-sito/',  'en/projects/studio-tessieri-website/'),
 }
 NAV = ['nutri','fitness','projects','about','contact']
 
@@ -122,6 +124,7 @@ C['it']['home'].update(
  sv_l=dict(ok='Confermato', wait='In attesa', inv='Fatturato', a1='Prenotazione', a2='Promemoria', a3='Fattura'),
  what=[('Gestionali e CRM','Gestionali e CRM','Clienti, agenda, documenti, fatture: il lavoro di ogni giorno in un solo strumento, fatto sul tuo modo di lavorare.'),
        ('UI/UX design','UI/UX design','Prima si disegna, poi si sviluppa. Ricerca, flussi, prototipi cliccabili e un’interfaccia che si capisce al primo sguardo.'),
+       ('Brand identity','Brand identity','Nome, logo, colori, carattere e materiali: un’identità che si riconosce, dal biglietto da visita all’app.'),
        ('App mobili','App mobili','Per i tuoi clienti o per il tuo team, con il tuo logo, pubblicate sugli store a tuo nome.'),
        ('Piattaforme e portali','Piattaforme web e portali','Aree riservate dove clienti e partner trovano pratiche, documenti e scadenze.'),
        ('Prenotazioni','Prenotazioni e agende','Appuntamenti, corsi, sale e risorse: prenotati online, confermati da soli.'),
@@ -160,6 +163,7 @@ C['en']['home'].update(
  sv_l=dict(ok='Confirmed', wait='Pending', inv='Invoiced', a1='Booking', a2='Reminder', a3='Invoice'),
  what=[('Management systems and CRM','Management systems and CRM','Clients, agenda, documents, invoices: everyday work in one tool, shaped around the way you work.'),
        ('UI/UX design','UI/UX design','Design first, then development. Research, flows, clickable prototypes and an interface people understand at first glance.'),
+       ('Brand identity','Brand identity','Name, logo, colours, typeface and materials: an identity people recognise, from the business card to the app.'),
        ('Mobile apps','Mobile apps','For your clients or your team, with your logo, published on the stores in your name.'),
        ('Platforms and portals','Web platforms and portals','Private areas where clients and partners find files, documents and deadlines.'),
        ('Bookings','Bookings and scheduling','Appointments, classes, rooms and resources: booked online, confirmed automatically.'),
@@ -585,8 +589,11 @@ C['en']['fitness']['x'] = dict(
  g_h='One day at the club,<br class="hm-br"> two screens.', dir='app → staff', m_sub=('for smartphone','from the browser'),
  d_h='Shall we look at it with <span class="acc">your club’s data?</span>')
 C['it']['projects']['x'] = dict(
- hero_eye='Progetti · due piattaforme nostre', hero_h1='Non lo promettiamo. <span>Lo abbiamo già costruito.</span>',
- hero_lead='Due piattaforme nate da zero, al lavoro ogni giorno. Le apra, le provi con il nome della sua azienda: poi ne parliamo.',
+ hero_eye='Progetti · software, marchi, siti', hero_h1='Non lo promettiamo. <span>Lo abbiamo già costruito.</span>',
+ hero_lead='Piattaforme, identità e siti nati da zero. Scelga un progetto e lo apra: dentro c’è come è fatto e perché.',
+ pf=dict(filters=(('all','Tutti'),('software','Software'),('brand','Brand identity'),('web','Siti web')), kinds=('Software · Salute','Software · Fitness'), more='Apra il progetto', next_n='05',
+         extra=(('tbrand','brand','Brand identity · Salute','Studio Laura Tessieri','Un segno, cinque colori e un carattere: dallo studio alla carta, fino all’app.',('Logo','Linee guida','Materiali')),('tsite','web','Sito web · Salute','Il sito dello studio','Ventuno pagine in due lingue, con la prenotazione collegata al gestionale.',('Sito multipagina','IT · EN','Prenotazione'))),
+         alts=('Biglietti da visita dello Studio Dott.ssa Laura Tessieri','Il sito dello studio: home','Il sito dello studio sul telefono')),
  b1='Lo provi con il suo nome', b2='Parliamo del suo progetto', idx3='Il suo progetto', case_l='Caso', open='Apra', **{'try':'Lo provi qui'},
  alts=('KAYAN Nutri: agenda e conferme','KAYAN Nutri: app del paziente','KAYAN Fitness: dashboard','KAYAN Fitness: app del socio'),
  cases=[('nutri','Salute · Studi e cliniche','KAYAN Nutri','Tre sedi, un’agenda sola.','Un gestionale multi-sede per lo studio e un’app con il suo marchio per il paziente, collegati tra loro.',[('3','sedi'),('4','specialisti'),('1','WhatsApp condiviso')],['Gestionale web','App mobile','Fatture e Sistema TS','Portale clinica']),
@@ -594,8 +601,11 @@ C['it']['projects']['x'] = dict(
  live_eye='Dal vivo', cfg_k='Tre campi',
  chaos_eye='Prima e dopo', chaos_h='Cinque strumenti sparsi.<br class="hm-br"> Poi uno.', chaos_p='Agenda su un telefono, clienti in Excel, documenti in PDF, WhatsApp personale, fatture altrove. Entrano tutti in un posto solo.')
 C['en']['projects']['x'] = dict(
- hero_eye='Projects · two platforms of our own', hero_h1='We don’t promise it. <span>We’ve already built it.</span>',
- hero_lead='Two platforms built from scratch, at work every day. Open them, try them with your company’s name, then let’s talk.',
+ hero_eye='Projects · software, brands, websites', hero_h1='We don’t promise it. <span>We’ve already built it.</span>',
+ hero_lead='Platforms, identities and websites built from scratch. Pick a project and open it: inside is how it was made, and why.',
+ pf=dict(filters=(('all','All'),('software','Software'),('brand','Brand identity'),('web','Websites')), kinds=('Software · Health','Software · Fitness'), more='Open the project', next_n='05',
+         extra=(('tbrand','brand','Brand identity · Health','Studio Laura Tessieri','One sign, five colours and one typeface: from the practice to paper, all the way to the app.',('Logo','Guidelines','Materials')),('tsite','web','Website · Health','The practice website','Twenty-one pages in two languages, with booking connected to the management system.',('Multi-page site','IT · EN','Booking'))),
+         alts=('Business cards of Studio Dott.ssa Laura Tessieri','The practice website: home','The practice website on a phone')),
  b1='Try it with your name', b2='Let’s talk about your project', idx3='Your project', case_l='Case', open='Open', **{'try':'Try it here'},
  alts=('KAYAN Nutri: agenda and confirmations','KAYAN Nutri: patient app','KAYAN Fitness: dashboard','KAYAN Fitness: member app'),
  cases=[('nutri','Health · Studios and clinics','KAYAN Nutri','Three sites, one agenda.','A multi-site management system for the studio and an app under its brand for the patient, connected to each other.',[('3','sites'),('4','specialists'),('1','shared WhatsApp')],['Web management','Mobile app','Invoices and Sistema TS','Clinic portal']),
@@ -681,8 +691,8 @@ def _header(lang, key, this_href, other_href):
         cards += ('<a class="nv-card ' + k + '" href="' + href(lang,k) + '"><div class="nv-card-art"><div class="nv-card-scene">' + scr + '</div><p class="nv-card-tag"><i></i>' + sector + '</p></div>'
                   '<div class="nv-card-copy"><div><b>' + name + '</b><span>' + desc + '</span></div>' + _ARROW + '</div></a>')
         chips += '<a class="' + k + '" href="' + href(lang,k) + '"><i></i>' + name + '</a>'
-    prod_on = key in ('projects','nutri','fitness')
-    drop = ('<div class="nv-drop"><a class="nv-link' + (' on' if prod_on else '') + '" href="' + proj + '">' + nav['projects'] + '<span class="nv-count">2</span></a>'
+    prod_on = key in ('projects','nutri','fitness','tbrand','tsite')
+    drop = ('<div class="nv-drop"><a class="nv-link' + (' on' if prod_on else '') + '" href="' + proj + '">' + nav['projects'] + '<span class="nv-count">4</span></a>'
             '<button class="nv-chev" type="button" aria-expanded="false" aria-controls="nv-mega" aria-label="' + n['open_p'] + '">' + _CHEV + '</button>'
             '<div class="nv-mega" id="nv-mega"><div class="nv-mega-in"><div class="nv-mega-lead"><div><p class="k">' + nav['projects'] + '</p><p class="h">' + n['mega_h'] + '</p></div>'
             '<div class="nv-mega-b"><a class="a" href="' + proj + '">' + n['all'] + _ARROW + '</a><a class="b" href="' + proj + '#studio">' + n['live'] + _ARROW + '</a></div></div>' + cards + '</div></div></div>')
@@ -810,6 +820,10 @@ def _sv_art(kind, L):
         return (f'<div class="sv-ux"><div class="sv-wire"><span class="b"></span>{_ln(80,"#5B6670")}{_ln(60,"#5B6670")}<span class="c"></span></div>'
                 f'<span class="sv-arrow">→</span><div class="sv-wire done"><span class="b"></span>{_ln(80,"#1A1F26")}{_ln(60,"#C9D1CE")}<span class="c"></span></div>'
                 f'<div class="sv-sw">{sw}</div></div>')
+    if kind == 'brand':
+        sw = ''.join('<span style="background:' + c + '"></span>' for c in ('#0E5B6B','#14222A','#E3EFF2','#D98E5F'))
+        orb = '<svg viewBox="0 0 100 100"><path d="M42 26 V57 A12 13 0 0 0 66 57 V47" fill="none" stroke="{c}" stroke-width="6.5" stroke-linecap="round"/><circle cx="70" cy="38" r="4.6" fill="#D98E5F"/></svg>'
+        return ('<div class="sv-brand"><div class="g">' + orb.replace('{c}','#0E5B6B') + '</div><i>→</i><div class="k"><div class="cols">' + sw + '</div><span class="aa">Aa</span><div class="bar">' + orb.replace('{c}','#FBFBF9') + '<b></b></div></div></div>')
     if kind == 'app':
         return f'<div class="sv-phone"><span class="n"></span><span class="h"></span>{_ln(85)}{_ln(60)}<span class="c"></span></div>'
     if kind == 'portal':
@@ -825,7 +839,7 @@ def _sv_art(kind, L):
 
 _CHIP_ICONS = ('M5 12.5l4 4 10-10', 'M7 3.5h7l4 4v13H7zM14 3.5v4h4', 'M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15zM10 20.5h4')
 _CHIP_SVG = [icon('<path d="'+d+'"/>', 16, 2) for d in _CHIP_ICONS]
-_SV_LAYOUT = [('gest','w7 tall',''),('ux','w5 tall',' dark'),('app','',''),('portal','',''),('cal','',''),('auto','w7 low',''),('site','w5 low','')]
+_SV_LAYOUT = [('gest','w7 tall',''),('ux','w5 tall',' dark'),('brand','w6',''),('app','w3',''),('portal','w3',''),('cal','low',''),('auto','low',''),('site','low','')]
 
 _WHY_ICONS = ('<rect x="3.5" y="4.5" width="17" height="15" rx="3"/><path d="M3.5 9.5h17M8 14h5"/>',
               '<path d="M12 3.5l2.5 5 5.5.8-4 3.9.9 5.5-4.9-2.6-4.9 2.6.9-5.5-4-3.9 5.5-.8z"/>',
@@ -1104,27 +1118,32 @@ def p_projects(lang, t):
     nh,nn,nd=t['d_newrow']
     nm='<span data-name>' + t['cfg_default'] + '</span>'
     ini = t['cfg_default'].split()[-1][0].upper()
-    idx = ''
-    cases = ''
-    for i, (k, sector, name, claim, desc, stats, tags) in enumerate(x['cases']):
-        idx += '<a class="' + k + '" href="#caso-' + k + '"><span>0' + str(i+1) + '</span>' + name + '</a>'
-        if k == 'nutri':
-            art = _pdash(k, 'dash-conferme', x['alts'][0], 'pj-scr') + _pphone(k, 'app-oggi', x['alts'][1], 'pj-ph')
-        else:
-            art = _pdash(k, 'dash-home', x['alts'][2], 'pj-scr') + _pphone(k, 'app-home', x['alts'][3], 'pj-ph')
-        st = ''.join('<div><b>' + a + '</b><span>' + b + '</span></div>' for a, b in stats)
+    pf = x['pf']
+    def _card(k, cat, kind, name, desc, tags, art, n):
         tg = ''.join('<span>' + y + '</span>' for y in tags)
-        cases += ('<article class="pj-case ' + k + (' flip' if i % 2 else '') + '" id="caso-' + k + '" data-rv><div class="pj-case-art"><div class="pj-case-scene">' + art + '</div><p class="hm-case-tag"><i></i>' + sector + '</p></div>'
-                  '<div class="pj-case-copy"><div><p class="k">' + x['case_l'] + ' 0' + str(i+1) + '</p><h2>' + name + '</h2><p class="claim">' + claim + '</p><p class="d">' + desc + '</p></div>'
-                  '<div class="pj-stats">' + st + '</div><div class="hm-tags">' + tg + '</div>'
-                  '<div class="pj-case-b"><a class="btn light" href="' + href(lang,k) + '">' + x['open'] + ' ' + name + ' →</a><a class="btn ghost-light" href="' + href(lang,k) + '#provalo">' + x['try'] + '</a></div></div></article>')
-    idx += '<a href="#prossimo"><span>03</span>' + x['idx3'] + '</a>'
+        return ('<a class="pf-card ' + cat + ' ' + k + '" data-cat="' + cat + '" data-rv href="' + href(lang,k) + '"><div class="pf-art">' + art + '<p class="hm-case-tag"><i></i>' + kind + '</p></div>'
+                '<div class="pf-copy"><div class="h"><h2>' + name + '</h2><p>' + x['case_l'] + ' 0' + str(n) + '</p></div><p>' + desc + '</p><div class="hm-tags">' + tg + '</div><span class="more">' + pf['more'] + ' →</span></div></a>')
+    cards = ''
+    for i, (k, sector, name, claim, desc, stats, tags) in enumerate(x['cases']):
+        if k == 'nutri':
+            art = _pdash(k, 'dash-conferme', x['alts'][0], 'pf-scr') + _pphone(k, 'app-oggi', x['alts'][1], 'pf-ph')
+        else:
+            art = _pdash(k, 'dash-home', x['alts'][2], 'pf-scr') + _pphone(k, 'app-home', x['alts'][3], 'pf-ph')
+        cards += _card(k, 'software', pf['kinds'][i], name, desc, tags, art, i+1)
+    for i, (k, cat, kind, name, desc, tags) in enumerate(pf['extra']):
+        if k == 'tbrand':
+            art = _timg('cards', 1600, 900, pf['alts'][0], 'cover')
+        else:
+            art = ('<div class="nx-browser pf-scr"><div class="nx-bar" aria-hidden="true"><i></i><i></i><i></i></div>' + _timg('d-index', 1440, 900, pf['alts'][1]) + '</div><div class="pf-ph">' + _ph('index', pf['alts'][2]) + '</div>')
+        cards += _card(k, cat, kind, name, desc, tags, art, i+3)
+    cnt = {'all':4,'software':2,'brand':1,'web':1}
+    filt = ''.join('<button type="button" data-pf="' + k + '"' + (' class="on" aria-pressed="true"' if k == 'all' else ' aria-pressed="false"') + '>' + lab + '<b>' + str(cnt[k]) + '</b></button>' for k, lab in pf['filters'])
     body=(
 f'''<div class="pp"><section class="hm-hero pp-hero pj-hero">
 <div class="wrap hm-hero-copy"><p class="hm-eye"><span class="dot"></span>{x['hero_eye']}</p><h1>{x['hero_h1']}</h1><p class="hm-lead">{x['hero_lead']}</p>
   <div class="hero-actions"><a class="btn light" href="#studio">{x['b1']}</a><a class="btn ghost-light" href="{href(lang,'contact')}">{x['b2']}</a></div>
-  <div class="pj-idx">{idx}</div></div>
-<div class="wrap pj-cases">{cases}</div></section>
+  <div class="pf-filter" role="group" aria-label="{x['hero_eye']}">{filt}</div></div>
+<div class="wrap pf-grid" id="lavori">{cards}</div></section>
 <section class="section studio pj-live" id="studio"><div class="wrap">
   <div class="hm-head"><div class="section-head"><p class="eyebrow">{x['live_eye']}</p><h2>{t['cfg_h_pre']}<span class="acc">{nm}</span>{t['cfg_h_post']}</h2></div><p class="lead muted">{t['cfg_p']}</p></div>
   <div class="pj-stage" data-rv>
@@ -1173,12 +1192,246 @@ f'''<div class="pp"><section class="hm-hero pp-hero pj-hero">
   </div>
 </div></section>
 <section class="pj-next" id="prossimo"><div class="wrap"><div class="hm-next"><span class="plus" aria-hidden="true">+</span>
-  <div><p class="k">{x['case_l']} 03</p><h3>{t['case_next'][1]}</h3><p>{t['case_next'][2]}</p></div>
+  <div><p class="k">{x['case_l']} {x['pf']['next_n']}</p><h3>{t['case_next'][1]}</h3><p>{t['case_next'][2]}</p></div>
   <div class="hm-next-b"><a class="btn light" href="{href(lang,'contact')}">{x['b2']}</a></div></div></div></section>
 {_pp_band(lang, s['band_eye'], t['band_pre'] + nm + ' <span class="acc">' + t['band_post'].strip() + '</span>', t['band_p'], t['band_b'])}</div>''')
     return shell(lang,'projects',t,body,'<script src="/js/projects.js" defer></script>')
 
-BUILDERS = {'home':p_home,'fitness':p_fitness,'nutri':p_nutri,'projects':p_projects,'custom':p_custom,'about':p_about,'contact':p_contact,'privacy':p_privacy}
+
+# ================================================================ casi: Studio Tessieri (brand + sito)
+_PET = '#0E5B6B'; _PESCA = '#D98E5F'
+def _orb(c=_PET, dot=_PESCA, cls=''):
+    return ('<svg class="cs-orb' + (' ' + cls if cls else '') + '" viewBox="0 0 100 100" aria-hidden="true"><path class="d" pathLength="1" d="M42 26 V57 A12 13 0 0 0 66 57 V47" fill="none" stroke="' + c + '" stroke-width="6.5" stroke-linecap="round"/>'
+            '<circle cx="70" cy="38" r="4.6" fill="' + dot + '"/></svg>')
+def _timg(name, w, h, alt='', cls='', lazy=True):
+    return ('<img' + (' class="' + cls + '"' if cls else '') + ' src="/assets/tess/' + name + '.webp" alt="' + esc(alt) + '" width="' + str(w) + '" height="' + str(h) + '"'
+            + (' loading="lazy" decoding="async"' if lazy else '') + '>')
+def _lap(name, alt='', lazy=True):
+    return '<div class="cs-lap"><div class="scr">' + _timg('d-' + name, 1440, 900, alt, '', lazy) + '</div><div class="base"></div></div>'
+def _ph(name, alt='', cls='', lazy=True):
+    return '<div class="cs-ph' + (' ' + cls if cls else '') + '"><div class="in">' + _timg('p-' + name, 585, 1266, alt, '', lazy) + '<i></i></div></div>'
+def _chap(n, label):
+    return '<div class="cs-chap"><span>' + n + '</span><i></i><span>' + label + '</span></div>'
+def _cs_head(h, p):
+    return '<div class="cs-h" data-rv><h2>' + h + '</h2><p>' + p + '</p></div>'
+def _cs_hero(lang, t, stage):
+    facts = ''.join('<div><p>' + a + '</p><span>' + b + '</span></div>' for a, b in t['facts'])
+    return ('<section class="cs-hero"><div class="wrap">'
+            '<div class="cs-top"><span><a href="' + href(lang,'projects') + '">' + t['crumb'] + '</a> / ' + t['case_n'] + '</span><i></i><span class="k"><b></b>' + t['kind'] + '</span></div>'
+            '<div class="cs-head"><h1>' + t['h1'] + '</h1><div><p>' + t['lead'] + '</p><div class="hero-actions"><a class="btn light" href="#c1">' + t['b1'] + '</a>' + _book_btn(lang, t['b2'], 'btn ghost-light') + '</div></div></div>'
+            + stage + '<div class="cs-facts">' + facts + '</div></div></section>')
+def _cs_close(lang, t):
+    cnt = ''.join('<div data-rv style="--rv:' + str(i) + '"><b>' + n + '</b><span>' + l + '</span></div>' for i, (n, l) in enumerate(t['counts']))
+    nx = ''.join('<a href="' + href(lang, k) + '"><span><small>' + a + '</small><b>' + b + '</b><em>' + c + '</em></span><i aria-hidden="true">→</i></a>' for k, a, b, c in t['next'])
+    return ('<section class="cs-sec dark cs-close"><div class="wrap">' + _chap(t['close_n'], t['close_l']) + _cs_head(t['close_h'], t['close_p'])
+            + '<div class="cs-counts">' + cnt + '</div><div class="cs-next">' + nx + '</div></div></section>'
+            + '<section class="band"><div class="wrap"><p class="band-eye"><span class="dot"></span>' + t['band_eye'] + '</p><div><h2>' + t['band_h'] + '</h2><p>' + t['band_p'] + '</p></div>'
+            + '<div class="band-actions">' + _book_btn(lang, S[lang]['band_b']) + '<a class="btn ghost-light" href="https://wa.me/' + WA + '" target="_blank" rel="noopener">' + I['wa'] + S[lang]['wa_label'] + '</a></div>'
+            + '<div class="band-trust">' + ''.join('<span>' + y + '</span>' for y in S[lang]['band_trust']) + '</div></div></section>')
+
+def p_tbrand(lang, t):
+    L = t['L']
+    stage = ('<div class="cs-stage brand" data-rv>' + _timg('pattern', 1600, 900, '', 'bg', False) + '<div class="glow" aria-hidden="true"></div>'
+             + _orb('#FBFBF9', _PESCA, 'cs-draw') + _timg('lockup-white', 1725, 250, 'Dott.ssa Laura Tessieri — Gastroenterologa · Roma', 'lk', False)
+             + ''.join('<span class="cn c' + str(i) + '">' + x + '</span>' for i, x in enumerate(L['corners'])) + '</div>')
+    # 01 manifesto
+    stp = ''.join('<div data-rv style="--rv:' + str(i) + '"><b></b><small>0' + str(i+1) + '</small><strong>' + a + '</strong><span>' + b + '</span></div>' for i, (a, b) in enumerate(t['steps']))
+    s1 = ('<section class="cs-sec" id="c1"><div class="wrap">' + _chap('01', L['c1']) + '<div class="cs-mani" data-rv><h2>' + t['mani_h'] + '</h2><p>' + t['mani_p'] + '</p></div>'
+          '<div class="cs-path"><i data-rv></i>' + stp + '</div></div></section>')
+    # 02 concept
+    line = '<svg class="cs-orb cs-draw" viewBox="0 0 100 100" aria-hidden="true"><path class="d" pathLength="1" d="M42 26 V57 A12 13 0 0 0 66 57 V47" fill="none" stroke="' + _PET + '" stroke-width="6.5" stroke-linecap="round"/></svg>'
+    dot = '<svg class="cs-orb" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="9" fill="' + _PESCA + '"/><circle cx="50" cy="50" r="24" fill="none" stroke="' + _PESCA + '" stroke-width=".6" stroke-dasharray="2 2"/></svg>'
+    arts = (line, dot, _orb('#FBFBF9', _PESCA, 'cs-draw'))
+    eq = ''
+    for i, (k, h, d) in enumerate(t['eq']):
+        eq += ('<div class="cs-eq-c' + (' on' if i == 2 else '') + '" data-rv style="--rv:' + str(i) + '"><p>' + k + '</p><div class="a">' + arts[i] + '</div><div><strong>' + h + '</strong><span>' + d + '</span></div></div>')
+        if i < 2: eq += '<span class="cs-op" aria-hidden="true">' + ('+' if i == 0 else '=') + '</span>'
+    s2 = '<section class="cs-sec tint"><div class="wrap">' + _chap('02', L['c2']) + _cs_head(t['con_h'], t['con_p']) + '<div class="cs-eq">' + eq + '</div></div></section>'
+    # 03 costruzione
+    gl = ''.join('<path d="M' + str(v) + ' 0V100M0 ' + str(v) + 'H100" stroke="rgba(255,255,255,' + ('.16' if v % 50 == 0 else '.07') + ')" stroke-width=".2"/>' for v in range(0, 101, 10))
+    def an(x1, y1, x2, y2, tx, ty, txt, anc):
+        return ('<path d="M' + str(x1) + ' ' + str(y1) + 'L' + str(x2) + ' ' + str(y2) + '" stroke="#8CC3CF" stroke-width=".25" fill="none"/><circle cx="' + str(x1) + '" cy="' + str(y1) + '" r=".7" fill="#8CC3CF"/>'
+                '<text x="' + str(tx) + '" y="' + str(ty) + '" font-size="2.5" fill="#C9E1E6" text-anchor="' + anc + '" letter-spacing=".12">' + txt + '</text>')
+    bp = ('<svg class="cs-bp cs-draw" viewBox="0 0 100 100" role="img" aria-label="' + esc(L['bp_alt']) + '">' + gl
+          + '<path class="d" pathLength="1" d="M42 26 V57 A12 13 0 0 0 66 57 V47" fill="none" stroke="#FBFBF9" stroke-width="6.5" stroke-linecap="round"/><circle cx="70" cy="38" r="4.6" fill="' + _PESCA + '"/>'
+          + '<path d="M42 26 V57 A12 13 0 0 0 66 57 V47" fill="none" stroke="' + _PESCA + '" stroke-width=".3" stroke-dasharray="1 1"/>'
+          + an(42, 26, 22, 20, 21, 19, L['bp'][0], 'end') + an(54, 70, 54, 84, 54, 88, L['bp'][1], 'middle') + an(70, 38, 84, 26, 97, 24.6, L['bp'][2], 'end') + an(66, 52, 84, 64, 97, 67.6, L['bp'][3], 'end') + '</svg>')
+    rules = ''.join('<div data-rv style="--rv:' + str(i) + '"><b>' + str(i+1) + '</b><div><strong>' + h + '</strong><span>' + d + '</span></div></div>' for i, (h, d) in enumerate(t['rules']))
+    sizes = ''.join('<div><div class="s" style="--s:' + str(sz) + 'px">' + _orb('#FBFBF9') + '</div><span>' + l + '</span></div>' for sz, l in zip((96, 64, 40, 24), L['sizes']))
+    s3 = ('<section class="cs-sec dark"><div class="wrap">' + _chap('03', L['c3'])
+          + '<div class="cs-build"><div class="cs-bp-box" data-rv>' + bp + '</div><div><h2 data-rv>' + t['bld_h'] + '</h2><div class="cs-rules">' + rules + '</div></div></div>'
+          + '<div class="cs-specs"><div data-rv><p>' + L['clear_k'] + '</p><div class="cs-clear"><div>' + _orb('#FBFBF9') + '</div><em class="x1">x</em><em class="x2">x</em></div><span>' + t['clear'] + '</span></div>'
+          + '<div data-rv style="--rv:1"><p>' + L['size_k'] + '</p><div class="cs-sizes">' + sizes + '</div><span>' + t['sizes_p'] + '</span></div></div></div></section>')
+    # 04 logo
+    lk = lambda n, a='': _timg('lockup-' + n, 1725, 250, a)
+    tiles = ('<div class="t w" data-rv>' + lk('color') + '<span>' + L['tiles'][0] + '</span></div><div class="t p" data-rv style="--rv:1">' + lk('white') + '<span>' + L['tiles'][1] + '</span></div>'
+             '<div class="t o" data-rv style="--rv:2">' + _orb('#FBFBF9', '#14222A') + '<span>' + L['tiles'][2] + '</span></div><div class="t i" data-rv style="--rv:3">' + lk('dark') + '<span>' + L['tiles'][3] + '</span></div>')
+    s4 = ('<section class="cs-sec"><div class="wrap">' + _chap('04', L['c4']) + _cs_head(t['logo_h'], t['logo_p'])
+          + '<div class="cs-logo" data-rv><span>' + L['logo_a'] + '</span><span>' + L['logo_b'] + '</span>' + lk('color', 'Dott.ssa Laura Tessieri — Gastroenterologa · Roma') + '</div><div class="cs-tiles">' + tiles + '</div></div></section>')
+    # 05 colori
+    cols = (('Petrolio', _PET, 'l'), ('Acqua', '#E3EFF2', 'd'), ('Inchiostro', '#14222A', 'l'), ('Grigio', '#5A6672', 'l'), ('Pesca', _PESCA, 'd'))
+    sw = ''.join('<div class="' + fg + '" data-rv style="--rv:' + str(i) + ';--c:' + c + '"><small>' + L['roles'][i] + '</small><div><b>' + n + '</b><span>' + c + '</span></div></div>' for i, (n, c, fg) in enumerate(cols))
+    s5 = '<section class="cs-sec tint"><div class="wrap">' + _chap('05', L['c5']) + _cs_head(t['col_h'], t['col_p']) + '<div class="cs-colors">' + sw + '</div></div></section>'
+    # 06 tipografia + 07 texture
+    wg = ''.join('<div data-rv style="--rv:' + str(i) + '"><b style="font-weight:' + str(w) + '">Cura</b><span>' + n + '</span></div>' for i, (n, w) in enumerate((('Light', 300), ('Regular', 400), ('Bold', 500))))
+    s6 = ('<section class="cs-sec inch"><div class="wrap">' + _chap('06', L['c6'])
+          + '<div class="cs-type"><span class="aa" data-rv aria-hidden="true">Aa</span><div data-rv><h2>Lufga.</h2><p>' + t['type_p'] + '</p><p class="abc">ABCDEFGHIJKLMNOPQRSTUVWXYZ<br>abcdefghijklmnopqrstuvwxyz<br>0123456789</p></div></div>'
+          + '<div class="cs-weights">' + wg + '</div>'
+          + '<div class="cs-tex" data-rv>' + _timg('pattern', 1600, 900) + '<div class="sh" aria-hidden="true"></div><div class="top">' + _chap('07', L['c7']) + '</div><div class="bot"><h2>' + t['tex_h'] + '</h2><p>' + t['tex_p'] + '</p></div></div></div></section>')
+    # 08 applicazioni
+    def shot(k, cls, i):
+        a, b = t['apps'][i]
+        return ('<figure class="' + cls + '" data-rv><div>' + _timg(k, 1600, 900, a) + '</div><figcaption><small>' + 'ABCDE'[i] + '</small><b>' + a + '</b><i></i><span>' + b + '</span></figcaption></figure>')
+    s8 = ('<section class="cs-sec"><div class="wrap">' + _chap('08', L['c8']) + _cs_head(t['app_h'], t['app_p'])
+          + '<div class="cs-gal">' + shot('cards', 'w12', 0) + shot('targa', 'w6', 1) + shot('stationery', 'w6', 2) + shot('digital', 'w12', 3) + shot('camice', 'w7', 4)
+          + '<div class="cs-one w5" data-rv>' + _orb('#FBFBF9') + '<div><strong>' + t['one_h'] + '</strong><span>Studio Dott.ssa Laura Tessieri · ' + L['one_s'] + '</span></div></div></div></div></section>')
+    # 09 uso corretto
+    yes_art = (_orb(), '<div class="cs-dash">' + _orb() + '</div>', _orb('#FBFBF9'), lk('color'))
+    no_art = (_orb('#7A4FB5', '#3FA66B'), '<div class="cs-skew">' + _orb() + '</div>', '<div class="cs-shadow">' + _orb() + '</div>', _orb('#CFE0E5', '#E8D3C4'))
+    ycls = ('', '', ' p', ''); ncls = ('', '', '', ' a')
+    yes = ''.join('<div><div class="b' + ycls[i] + '">' + yes_art[i] + '<em>✓</em></div><span>' + x + '</span></div>' for i, x in enumerate(t['yes']))
+    no = ''.join('<div><div class="b' + ncls[i] + '">' + no_art[i] + '<em>✕</em></div><span>' + x + '</span></div>' for i, x in enumerate(t['no']))
+    s9 = ('<section class="cs-sec tint"><div class="wrap">' + _chap('09', L['c9']) + _cs_head(t['use_h'], t['use_p'])
+          + '<div class="cs-use"><div class="y" data-rv><strong>' + L['yes'] + '</strong><div>' + yes + '</div></div><div class="n" data-rv style="--rv:1"><strong>' + L['no'] + '</strong><div>' + no + '</div></div></div></div></section>')
+    body = '<div class="pp nutri cs">' + _cs_hero(lang, t, stage) + s1 + s2 + s3 + s4 + s5 + s6 + s8 + s9 + _cs_close(lang, t) + '</div>'
+    return shell(lang, 'tbrand', t, body)
+
+def p_tsite(lang, t):
+    L = t['L']; A = t['alts']
+    chips = ''.join('<div class="hm-chip c' + str(i+1) + '"><span class="ic">' + _CHIP_SVG[i] + '</span><span><b>' + h + '</b><small>' + d + '</small></span></div>' for i, (h, d) in enumerate(t['chips']))
+    stage = ('<div class="cs-stage site" data-rv><div class="grid" aria-hidden="true"></div><div class="glow" aria-hidden="true"></div>'
+             '<div class="l">' + _lap('index', A[0], False) + '</div><div class="pa">' + _ph('index', A[1], '', False) + '</div><div class="pb">' + _ph('menu', A[2], '', False) + '</div>' + chips + '</div>')
+    grp = ''.join('<div class="' + ('on' if i == 0 else '') + '" data-rv style="--rv:' + str(i) + '"><p><b>' + n + '</b><span>' + h + '</span></p><div>' + ''.join('<span>' + x + '</span>' for x in items) + '</div></div>' for i, (n, h, items) in enumerate(t['map']))
+    s1 = ('<section class="cs-sec" id="c1"><div class="wrap">' + _chap('01', L['c1']) + _cs_head(t['map_h'], t['map_p'])
+          + '<div class="cs-map"><div class="box" data-rv>' + _lap('index', A[0]) + '</div><div class="g">' + grp + '</div></div></div></section>')
+    wins = ''.join('<figure data-rv style="--rv:' + str(i % 2) + '">' + _lap(k, a) + '<figcaption><b>' + a + '</b><i></i><span>' + b + '</span></figcaption></figure>' for i, (k, (a, b)) in enumerate(zip(('chi-sono', 'aree', 'app', 'sedi'), t['wins'])))
+    s2 = '<section class="cs-sec tint"><div class="wrap">' + _chap('02', L['c2']) + _cs_head(t['desk_h'], t['desk_p']) + '<div class="cs-wins">' + wins + '</div></div></section>'
+    phs = ''.join('<div data-rv style="--rv:' + str(i) + '">' + _ph(k, c) + '<span>' + c + '</span></div>' for i, (k, c) in enumerate(zip(('index', 'menu', 'chi-sono', 'aree', 'app', 'sedi'), t['phones'])))
+    s3 = ('<section class="cs-sec dark"><div class="wrap">' + _chap('03', L['c3']) + _cs_head(t['tel_h'], t['tel_p'])
+          + '<div class="cs-phones"><div class="grid" aria-hidden="true"></div><div class="glow" aria-hidden="true"></div><div class="row">' + phs + '</div></div></div></section>')
+    fic = ('<rect x="3.5" y="5" width="17" height="15.5" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4"/>', '<circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c3 3 3 14 0 17M12 3.5c-3 3-3 14 0 17"/>',
+           '<path d="M5 19l1.2-3.6A7.5 7.5 0 1 1 9 18.2z"/>', '<circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/>',
+           '<path d="M12 3.5l7 2.8v5.2c0 4.3-2.9 7.6-7 9-4.1-1.4-7-4.7-7-9V6.3z"/>', '<path d="M9 5.5V12a3 3 0 0 0 6 0V9.500"/><circle cx="16.5" cy="6.5" r="1.4"/>')
+    fc = ''.join('<div class="' + ('on' if i == 0 else '') + '" data-rv style="--rv:' + str(i % 3) + '"><p><span class="ic">' + icon(fic[i], 21, 1.7) + '</span><small>0' + str(i+1) + '</small></p><h3>' + h + '</h3><span>' + d + '</span></div>' for i, (h, d) in enumerate(t['feats']))
+    s4 = '<section class="cs-sec"><div class="wrap">' + _chap('04', L['c4']) + _cs_head(t['do_h'], t['do_p']) + '<div class="cs-feats">' + fc + '</div></div></section>'
+    pins = ''.join('<div data-rv style="--rv:' + str(i) + '"><b>' + str(i+1) + '</b><div><strong>' + h + '</strong><span>' + d + '</span></div></div>' for i, (h, d) in enumerate(t['pins']))
+    s5 = ('<section class="cs-sec tint"><div class="wrap">' + _chap('05', L['c5']) + _cs_head(t['home_h'], t['home_p'])
+          + '<div class="cs-long"><div class="win" data-rv><div class="nx-bar" aria-hidden="true"><i></i><i></i><i></i></div>' + _timg('d-long', 1440, 1545, A[0]) + '<b class="p1">1</b><b class="p2">2</b><b class="p3">3</b></div><div class="pins">' + pins + '</div></div></div></section>')
+    body = '<div class="pp nutri cs">' + _cs_hero(lang, t, stage) + s1 + s2 + s3 + s4 + s5 + _cs_close(lang, t) + '</div>'
+    return shell(lang, 'tsite', t, body)
+
+C['it']['tbrand'] = dict(
+ title='Studio Laura Tessieri · Brand identity — Chiarea', desc='L’identità dello studio della Dott.ssa Laura Tessieri, gastroenterologa a Roma: manifesto, logo, colori, carattere e materiali. Un progetto Chiarea.',
+ crumb='Progetti', case_n='Caso 03', kind='Brand identity',
+ h1='Curare è<br><span>un percorso.</span>', lead='L’identità dello studio della Dott.ssa Laura Tessieri, gastroenterologa a Roma. Una linea che accompagna e un punto, la persona, sempre al centro.',
+ b1='Guardi il marchio', b2='Parliamone',
+ facts=[('Cliente','Studio Dott.ssa Laura Tessieri'),('Settore','Gastroenterologia · Roma'),('Il nostro lavoro','Concept, logo, sistema, materiali'),('Anno','2026')],
+ L=dict(corners=('Simbolo · Orbita','Griglia 100 × 100','Petrolio #0E5B6B','Lufga · Light / Regular / Bold'), c1='Manifesto', c2='Il concept', c3='Costruzione', c4='Il logo', c5='Colori', c6='Tipografia', c7='Linguaggio grafico', c8='Applicazioni', c9='Uso corretto',
+        bp_alt='Il simbolo costruito su una griglia 100 × 100', bp=('ASTA 26 → 57','ARCO · RAGGI 12 × 13','PUNTO r 4,6','SPESSORE 6,5'), sizes=('96 px','64 px','40 px','24 px · minimo'), clear_k='Spazio di rispetto', size_k='Misure',
+        tiles=('Su bianco','Su petrolio','Simbolo su pesca','Su inchiostro'), logo_a='Logo principale', logo_b='Lockup orizzontale', roles=('Primario · 60%','Sfondi','Testo','Secondario','Accento'), one_s='Gastroenterologa · Roma', yes='Sì', no='No'),
+ mani_h='Ogni paziente è un cammino: <span>ascolto, diagnosi, cura.</span>', mani_p='Il marchio racconta questo. Non un organo, non una croce: un percorso, e chi lo percorre.',
+ steps=[('Ascolto','Si parte da chi arriva, non dalla malattia.'),('Diagnosi','Si dà un nome a quello che succede.'),('Cura','Si cammina insieme, nel tempo.')],
+ con_h='Da un percorso<br>nasce un segno.', con_p='Una curva che ricorda, con discrezione, l’apparato digerente. Chi lo sa lo vede; chi non lo sa vede una strada.',
+ eq=[('La linea','Il percorso di cura','Scende, gira, risale.'),('Il punto','La persona al centro','L’unico colore caldo del sistema.'),('Il simbolo','Orbita','Linea e punto: la sigla dello studio.')],
+ bld_h='Costruito<br>su una griglia.',
+ rules=[('Un unico tratto','Su griglia 100 × 100: asta sinistra, arco ellittico, asta destra più corta.'),('Il punto non tocca mai la linea','Le sta accanto: è separato, come la persona dalla sua cura.'),('Il nome in Lufga','Convertito in tracciati, per restare nitido ovunque.')],
+ clear='Almeno l’altezza del simbolo, su ogni lato.', sizes_p='Simbolo minimo 24 px o 8 mm. Lockup minimo 120 px di larghezza.',
+ logo_h='Simbolo e nome,<br>una cosa sola.', logo_p='Il lockup orizzontale è la forma da usare per prima. Le altre versioni esistono per non doverlo mai forzare.',
+ col_h='Petrolio guida.<br><span class="pe">Pesca accende.</span>', col_p='Un colore solo fa quasi tutto il lavoro. Il pesca compare in un punto soltanto: per questo si nota.',
+ type_p='Un sans geometrico, pulito e caldo: clinico senza essere freddo.',
+ tex_h='Il segno<br>diventa texture.', tex_p='Ripetuto e ruotato, il simbolo veste buste, cartelline, pareti e sfondi digitali.',
+ app_h='Il marchio<br>prende vita.', app_p='Dalla targa sulla porta all’app in tasca al paziente: lo stesso segno, la stessa calma.',
+ apps=[('Biglietti da visita','Petrolio, bianco e pesca'),('Targa dello studio','«Riceve su appuntamento»'),('Carta intestata, ricettario, busta','Una sola famiglia di carta'),('Gestionale e app pazienti','Lo stesso marchio, dentro il software'),('Camice e badge','Logo sul petto, badge al collo')],
+ one_h='Una sola identità, in ogni punto di contatto.',
+ use_h='Poche regole,<br>sempre.', use_p='Un marchio dura se chiunque lo usa allo stesso modo. Otto esempi bastano.',
+ yes=('Colori originali: petrolio e punto pesca','Spazio di rispetto su ogni lato','Versione bianca sugli sfondi scuri','Proporzioni del lockup invariate'),
+ no=('Ricolorare il simbolo o il punto','Deformare, inclinare, allungare','Aggiungere ombre, contorni, effetti','Usarlo su fondi a basso contrasto'),
+ close_n='10', close_l='Cosa abbiamo consegnato', close_h='Non un logo.<br><span>Un sistema pronto all’uso.</span>', close_p='Tutto quello che serve allo studio per usare il marchio da solo, dal primo giorno.',
+ counts=[('18','tavole di linee guida'),('5','colori, con il loro ruolo'),('4','versioni del logo'),('5','applicazioni disegnate')],
+ next=[('tsite','Stesso cliente · Sito web','Il sito dello studio','Lo stesso marchio, in ventuno pagine e due lingue.'),('nutri','Stesso cliente · Software','KAYAN Nutri','Il gestionale e l’app, vestiti con questo marchio.')],
+ band_eye='Brand identity', band_h='Le serve un marchio <span class="acc">che si riconosce?</span>', band_p='Nome, logo, colori e materiali: partiamo da chi è la sua azienda e da chi deve riconoscerla.')
+C['en']['tbrand'] = dict(
+ title='Studio Laura Tessieri · Brand identity — Chiarea', desc='The identity of Dr Laura Tessieri’s practice, a gastroenterologist in Rome: manifesto, logo, colours, typeface and materials. A Chiarea project.',
+ crumb='Projects', case_n='Case 03', kind='Brand identity',
+ h1='Care is<br><span>a journey.</span>', lead='The identity of Dr Laura Tessieri’s practice, a gastroenterologist in Rome. A line that walks alongside and a dot, the person, always at the centre.',
+ b1='See the brand', b2='Let’s talk',
+ facts=[('Client','Studio Dott.ssa Laura Tessieri'),('Sector','Gastroenterology · Rome'),('Our work','Concept, logo, system, materials'),('Year','2026')],
+ L=dict(corners=('Symbol · Orbita','Grid 100 × 100','Petrol #0E5B6B','Lufga · Light / Regular / Bold'), c1='Manifesto', c2='The concept', c3='Construction', c4='The logo', c5='Colours', c6='Typography', c7='Graphic language', c8='Applications', c9='Correct use',
+        bp_alt='The symbol built on a 100 × 100 grid', bp=('STEM 26 → 57','ARC · RADII 12 × 13','DOT r 4.6','STROKE 6.5'), sizes=('96 px','64 px','40 px','24 px · minimum'), clear_k='Clear space', size_k='Sizes',
+        tiles=('On white','On petrol','Symbol on peach','On ink'), logo_a='Primary logo', logo_b='Horizontal lockup', roles=('Primary · 60%','Backgrounds','Text','Secondary','Accent'), one_s='Gastroenterologist · Rome', yes='Do', no='Don’t'),
+ mani_h='Every patient is a journey: <span>listening, diagnosis, care.</span>', mani_p='That is what the brand says. Not an organ, not a cross: a path, and the person walking it.',
+ steps=[('Listening','It starts from who arrives, not from the illness.'),('Diagnosis','What is happening gets a name.'),('Care','You walk together, over time.')],
+ con_h='From a journey,<br>a sign is born.', con_p='A curve that quietly recalls the digestive system. Those who know see it; everyone else sees a road.',
+ eq=[('The line','The path of care','It goes down, turns, comes back up.'),('The dot','The person at the centre','The only warm colour in the system.'),('The symbol','Orbita','Line and dot: the practice’s signature.')],
+ bld_h='Built<br>on a grid.',
+ rules=[('A single stroke','On a 100 × 100 grid: left stem, elliptical arc, shorter right stem.'),('The dot never touches the line','It sits beside it: separate, like the person and their care.'),('The name in Lufga','Converted to outlines, to stay sharp everywhere.')],
+ clear='At least the height of the symbol, on every side.', sizes_p='Minimum symbol 24 px or 8 mm. Minimum lockup width 120 px.',
+ logo_h='Symbol and name,<br>one single thing.', logo_p='The horizontal lockup is the form to use first. The other versions exist so it never has to be forced.',
+ col_h='Petrol leads.<br><span class="pe">Peach lights up.</span>', col_p='One colour does almost all the work. Peach appears in one spot only: that is why you notice it.',
+ type_p='A geometric sans, clean and warm: clinical without being cold.',
+ tex_h='The sign<br>becomes texture.', tex_p='Repeated and rotated, the symbol dresses envelopes, folders, walls and digital backgrounds.',
+ app_h='The brand<br>comes to life.', app_p='From the plaque on the door to the app in the patient’s pocket: the same sign, the same calm.',
+ apps=[('Business cards','Petrol, white and peach'),('Practice plaque','“By appointment”'),('Letterhead, prescription pad, envelope','One family of paper'),('Management system and patient app','The same brand, inside the software'),('Coat and badge','Logo on the chest, badge around the neck')],
+ one_h='One identity, at every point of contact.',
+ use_h='A few rules,<br>always.', use_p='A brand lasts when everyone uses it the same way. Eight examples are enough.',
+ yes=('Original colours: petrol and the peach dot','Clear space on every side','White version on dark backgrounds','Lockup proportions unchanged'),
+ no=('Recolouring the symbol or the dot','Distorting, slanting, stretching','Adding shadows, outlines, effects','Using it on low-contrast backgrounds'),
+ close_n='10', close_l='What we delivered', close_h='Not a logo.<br><span>A system ready to use.</span>', close_p='Everything the practice needs to use the brand on its own, from day one.',
+ counts=[('18','guideline boards'),('5','colours, each with its role'),('4','logo versions'),('5','applications designed')],
+ next=[('tsite','Same client · Website','The practice website','The same brand, across twenty-one pages and two languages.'),('nutri','Same client · Software','KAYAN Nutri','The management system and the app, dressed in this brand.')],
+ band_eye='Brand identity', band_h='Need a brand <span class="acc">people recognise?</span>', band_p='Name, logo, colours and materials: we start from who your company is and who needs to recognise it.')
+
+C['it']['tsite'] = dict(
+ title='Studio Laura Tessieri · Sito web — Chiarea', desc='Il nuovo sito dello studio della Dott.ssa Laura Tessieri: ventuno pagine in due lingue, con la prenotazione collegata al gestionale. Un progetto Chiarea.',
+ crumb='Progetti', case_n='Caso 04', kind='Sito web',
+ h1='Un sito che<br><span>porta alla visita.</span>', lead='Il nuovo sito dello studio della Dott.ssa Laura Tessieri: chi è, di cosa si occupa, dove riceve. E un solo invito, in ogni pagina: prenotare.',
+ b1='Guardi le pagine', b2='Parliamone',
+ facts=[('Cliente','Studio Dott.ssa Laura Tessieri'),('Pagine','21, in due lingue'),('Prenotazione','Collegata al gestionale'),('Stato','In anteprima · 2026')],
+ alts=('Home del sito dello studio','Home del sito sul telefono','Menu del sito sul telefono'),
+ chips=[('Prenota una visita','modulo collegato al gestionale'),('Italiano · English','un tocco per cambiare lingua')],
+ L=dict(c1='La mappa del sito', c2='Sul computer', c3='Sul telefono', c4='Cosa fa', c5='La home, dall’alto in basso'),
+ map_h='Ventuno pagine,<br>una sola domanda.', map_p='Il paziente arriva chiedendosi: è il medico giusto per me? Ogni pagina risponde a un pezzo, e porta alla prenotazione.',
+ map=[('6','pagine principali',('Home','Chi sono','Aree','Cura e benessere','L’app','Sedi e contatti')),('11','schede di disturbi ed esami',('Reflusso','Gastrite e ulcera','Celiachia','Gastroscopia','Colonscopia','Polipi','e altre 5')),('4','articoli del blog',('Intestino e fegato','Pancia gonfia','Steatosi','Una ricetta'))],
+ desk_h='Molto bianco,<br>un solo colore.', desk_p='Testi brevi, titoli grandi, tanto spazio: il sito non chiede attenzione, la lascia a chi legge.',
+ wins=[('Chi sono','Formazione e metodo'),('Aree di specializzazione','Tre colonne, undici schede'),('L’app per i pazienti','Tra una visita e l’altra'),('Sedi e contatti','Tre sedi, orari, domande frequenti')],
+ tel_h='Pensato prima<br>per il pollice.', tel_p='La maggior parte dei pazienti arriva dal telefono. «Prenota una visita» è il primo pulsante; WhatsApp è sempre a un tocco.',
+ phones=('Home','Menu','Chi sono','Aree','L’app','Contatti'),
+ do_h='Non solo bello:<br>lavora per lo studio.', do_p='Sei scelte che non si vedono subito, ma fanno la differenza tra un sito vetrina e uno che porta pazienti.',
+ feats=[('Prenotazione','Ogni «Prenota una visita» apre un modulo di due minuti: la richiesta arriva nel gestionale dello studio.'),('Due lingue','Italiano e inglese, con la scelta che resta salvata.'),('WhatsApp a un tocco','Un pulsante fisso su ogni pagina, con lo stato dello studio: aperto o chiuso.'),
+        ('Trovabile','Ogni pagina ha titolo e descrizione propri; la home dice a Google chi è il medico e dove riceve.'),('Leggero','Nessun cookie di tracciamento: le mappe sono un link, non un riquadro.'),('Lo stesso marchio','Colori, carattere e segno vengono dall’identità dello studio.')],
+ home_h='Tre risposte,<br>prima di scorrere troppo.', home_p='Cosa fa, dove riceve, di cosa si occupa: in quest’ordine, senza giri di parole.',
+ pins=[('La promessa e l’invito','Una frase dice cosa fa lo studio. Subito sotto, il pulsante per prenotare.'),('Dove riceve','Le tre sedi di Roma, con l’indirizzo, senza dover cercare.'),('Di cosa si occupa','Tre aree, ognuna porta alle schede dei disturbi e degli esami.')],
+ close_n='06', close_l='In numeri', close_h='Un sito piccolo.<br><span>Che fa una cosa bene.</span>', close_p='Ora è in anteprima: lo studio sta completando i testi prima di metterlo online.',
+ counts=[('21','pagine'),('2','lingue'),('3','sedi a Roma'),('2′','per chiedere una visita')],
+ next=[('tbrand','Stesso cliente · Brand identity','Il marchio dello studio','Il segno, i colori e i materiali da cui nasce il sito.'),('nutri','Stesso cliente · Software','KAYAN Nutri','Il gestionale che riceve le prenotazioni del sito.')],
+ band_eye='Siti web', band_h='Le serve un sito <span class="acc">che lavora per lei?</span>', band_p='Chiaro, veloce, in più lingue, collegato a come prende gli appuntamenti.')
+C['en']['tsite'] = dict(
+ title='Studio Laura Tessieri · Website — Chiarea', desc='The new website of Dr Laura Tessieri’s practice: twenty-one pages in two languages, with booking connected to the management system. A Chiarea project.',
+ crumb='Projects', case_n='Case 04', kind='Website',
+ h1='A website that<br><span>leads to the visit.</span>', lead='The new website of Dr Laura Tessieri’s practice: who she is, what she treats, where she sees patients. And one invitation on every page: book.',
+ b1='See the pages', b2='Let’s talk',
+ facts=[('Client','Studio Dott.ssa Laura Tessieri'),('Pages','21, in two languages'),('Booking','Connected to the management system'),('Status','In preview · 2026')],
+ alts=('Home page of the practice website','The website home on a phone','The website menu on a phone'),
+ chips=[('Book a visit','form connected to the management system'),('Italiano · English','one tap to switch language')],
+ L=dict(c1='The site map', c2='On a computer', c3='On a phone', c4='What it does', c5='The home page, top to bottom'),
+ map_h='Twenty-one pages,<br>one single question.', map_p='The patient arrives asking: is this the right doctor for me? Every page answers one part, and leads to booking.',
+ map=[('6','main pages',('Home','About','Areas','Care and wellbeing','The app','Locations and contact')),('11','pages on conditions and exams',('Reflux','Gastritis and ulcer','Coeliac disease','Gastroscopy','Colonoscopy','Polyps','and 5 more')),('4','blog articles',('Gut and liver','Bloating','Fatty liver','A recipe'))],
+ desk_h='Lots of white,<br>one single colour.', desk_p='Short texts, large headings, plenty of space: the site does not ask for attention, it leaves it to the reader.',
+ wins=[('About','Training and method'),('Areas of specialisation','Three columns, eleven pages'),('The patient app','Between one visit and the next'),('Locations and contact','Three locations, hours, frequent questions')],
+ tel_h='Designed first<br>for the thumb.', tel_p='Most patients arrive from a phone. “Book a visit” is the first button; WhatsApp is always one tap away.',
+ phones=('Home','Menu','About','Areas','The app','Contact'),
+ do_h='Not just good-looking:<br>it works for the practice.', do_p='Six choices you don’t see at first, but they make the difference between a brochure site and one that brings patients.',
+ feats=[('Booking','Every “Book a visit” opens a two-minute form: the request lands in the practice’s management system.'),('Two languages','Italian and English, and the choice is remembered.'),('WhatsApp one tap away','A fixed button on every page, showing the practice’s status: open or closed.'),
+        ('Findable','Every page has its own title and description; the home page tells Google who the doctor is and where she works.'),('Light','No tracking cookies: maps are a link, not an embedded frame.'),('The same brand','Colours, typeface and sign come from the practice’s identity.')],
+ home_h='Three answers,<br>before scrolling too far.', home_p='What she does, where she works, what she treats: in this order, no detours.',
+ pins=[('The promise and the invitation','One sentence says what the practice does. Right below, the button to book.'),('Where she works','The three locations in Rome, with the address, no searching.'),('What she treats','Three areas, each leading to pages on conditions and exams.')],
+ close_n='06', close_l='In numbers', close_h='A small website.<br><span>That does one thing well.</span>', close_p='It is in preview for now: the practice is finishing the texts before it goes online.',
+ counts=[('21','pages'),('2','languages'),('3','locations in Rome'),('2′','to request a visit')],
+ next=[('tbrand','Same client · Brand identity','The practice’s brand','The sign, colours and materials the site grows from.'),('nutri','Same client · Software','KAYAN Nutri','The management system that receives the site’s bookings.')],
+ band_eye='Websites', band_h='Need a website <span class="acc">that works for you?</span>', band_p='Clear, fast, multilingual, connected to how you take appointments.')
+
+
+BUILDERS = {'tbrand':p_tbrand,'tsite':p_tsite,'home':p_home,'fitness':p_fitness,'nutri':p_nutri,'projects':p_projects,'custom':p_custom,'about':p_about,'contact':p_contact,'privacy':p_privacy}
 
 import sys, re as _re
 def relativize(htmltext, depth):
